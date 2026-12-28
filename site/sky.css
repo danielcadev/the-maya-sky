@@ -46,6 +46,9 @@ h1{font-size:min(5.15vw,4.48rem);letter-spacing:-.042em;line-height:1.015;text-w
 .cta{width:max-content;gap:17px;color:#102432;background:var(--sun);font-size:.98rem;padding:14px 23px;border-radius:42px;font-weight:700}
 .cta:hover{color:#081720;background:#ffda9e}
 .cta .icon{width:20px;height:20px;stroke-width:2}
+.explore{display:flex;align-items:center;gap:12px 25px;flex-wrap:wrap}
+.cta.secondary{color:var(--paper);background:none;gap:8px;padding-inline:0;font-weight:550}
+.cta.secondary:hover,.cta.secondary .icon{color:var(--sun)}
 .manuscript{position:relative;display:grid;place-items:center;isolation:isolate;aspect-ratio:1.73;width:100%}
 .orbits{position:absolute;overflow:visible;width:120%;height:120%;color:#eec88765;z-index:-1;pointer-events:none}
 .foldout{display:flex;width:88%;aspect-ratio:1.46;transform:perspective(1550px) rotateX(8deg) rotateY(-9deg) rotateZ(-6deg);filter:drop-shadow(1px 15px 12px #0007);transition:transform .32s ease}
@@ -158,6 +161,52 @@ select{width:100%;border-radius:7px;padding:12px;background:var(--deep);border:1
 .group-marks i.blocked{border:1px dashed #a2b8c3;background:transparent}
 .stretch button{display:flex;align-items:center;gap:7px}
 .sum{text-align:center;border-top:1px solid var(--line);padding-top:1.1rem;font:450 2rem/1.2 var(--serif);color:var(--sun)}
+/* Other tables, using the same two-column reading order as the eclipse study */
+#tables .tabs .wrap{grid-template-columns:repeat(4,1fr)}
+#tables .copy a{color:var(--sun);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#f2c47c77}
+#tables .copy a:hover{text-decoration-color:currentColor}
+#tables .copy,#tables .chart{min-width:0}
+#tables .switch label{font-size:.93rem}
+#tables .chart{font-variant-numeric:tabular-nums}
+#tables .takeaway{max-width:81ch;margin-bottom:1.1em}
+#tables .chart .takeaway{margin:1.45rem 0 0;border-top:1px solid var(--line);padding-top:1rem}
+.shortcuts{display:grid;gap:8px;margin:26px 0 18px}
+.shortcuts button{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;text-align:left;padding:13px 17px;border-radius:8px;background:var(--deep);border:1px solid var(--line);font-weight:550}
+.shortcuts button[aria-pressed=true]{border-color:var(--sun);background:#f2c47c0d}
+.shortcuts strong{color:var(--sun)}
+.shortcuts span{color:var(--muted);font-size:.9rem}
+.shortcuts button[aria-pressed=true] span{color:var(--sun)}
+.equation{text-align:center;color:var(--muted);font-size:.92rem}
+#v-days,.chart-result b{color:var(--sun);font:450 2.4rem/1 var(--serif);font-variant-numeric:lining-nums}
+#v-days{font-size:clamp(2.25rem,3.6vw,3.1rem);display:block;margin:25px 0 4px}
+#venus-chart fieldset{margin:21px 0 16px}
+#venus-chart legend{font-size:.9rem;color:var(--muted)}
+.measure{margin-block:14px}
+.measure>div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:0 10px;flex-wrap:wrap;font-size:.92rem}
+.measure b{font-weight:650;color:var(--ink)}
+.scale{height:13px;display:flex;align-items:center;position:relative;margin-top:6px;background:repeating-linear-gradient(90deg,#4d6671 0 1px,transparent 1px 5%);border-right:1px solid #4d6671}
+.scale:before{content:"";position:absolute;inset:6px 0;background:#4d6671}
+.scale i{position:relative;height:3px;background:var(--ink)}
+.scale i:after{content:"";position:absolute;width:10px;height:10px;right:0;top:50%;transform:translate(50%,-50%);background:var(--ink);border-radius:50%}
+#v-caption{border-top:1px solid var(--line);padding-top:13px;margin-top:18px}
+.chart-result{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-top:15px}
+#retro-dots{display:grid;grid-template-columns:repeat(41,1fr);gap:4px;margin-top:18px}
+#retro-dots i{aspect-ratio:1;border-radius:50%;border:1px solid #8298a2}
+#retro-dots .hit{background:var(--jade);border-color:var(--jade)}
+#mars-chart p+h3{border-top:1px solid var(--line);margin-top:24px;padding-top:24px}
+#mars-plot{display:block;width:100%;margin:16px 0 0}
+#mars-plot text{fill:var(--muted);font-size:14px}
+#mars-plot path{stroke:#435d68;stroke-dasharray:2 4}
+#mars-plot circle{fill:var(--jade)}
+#mars-plot .current{fill:var(--sun);stroke:var(--deep);stroke-width:1.5}
+#lunar-sample{margin:1em 0 1.5em}
+#lunar-bars .measure{margin-top:22px}
+#drift{margin:20px 0 24px}
+#drift>div{display:grid;grid-template-columns:3.5em repeat(12,1fr);align-items:center;text-align:center;gap:2px;font-size:.9rem}
+#drift span:first-child{text-align:left}
+#drift>div:first-child{color:var(--muted);margin-bottom:8px}
+#drift i{font-style:normal;line-height:2.25;color:var(--sun);background:var(--soft);height:2.25em;margin-bottom:2px}
+#drift .inside{background:#7fd3bf26;color:var(--jade)}
 /* Manuscript and notes */
 dialog{color:var(--paper);background:#102735;border:1px solid #3a5361;border-radius:16px;width:min(calc(100% - 28px),600px);padding:clamp(22px,4vw,45px);max-height:91dvh;overscroll-behavior:contain}
 dialog::backdrop{background:#030d14db}
@@ -193,6 +242,10 @@ dialog>.close{position:absolute;top:14px;right:14px}
   .segments span{font-size:.73rem}
   .dots{grid-template-columns:repeat(32,1fr)}
   .switch small{font-size:.74rem}
+  .explore{gap:12px 18px}
+  .explore .cta{font-size:.88rem;gap:7px}
+  .explore .cta:first-child{padding-inline:17px}
+  #retro-dots{grid-template-columns:repeat(33,1fr);gap:3px}
 }
 @media(max-width:800px){
   .mast nav{gap:20px;font-size:.88rem}
@@ -233,7 +286,10 @@ dialog>.close{position:absolute;top:14px;right:14px}
   .intro{text-align:center}
   h1{font-size:clamp(2rem,10.1vw,3.65rem)}
   .intro p{width:min(100%,420px);margin:12px auto 0;line-height:1.48}
-  .cta{display:none}
+  .explore{justify-content:center;margin-top:16px;gap:6px 16px}
+  .explore .cta{min-height:44px;padding:9px 0;font-size:.83rem}
+  .explore .cta:first-child{padding-inline:14px}
+  .explore .icon{width:16px;height:16px}
   .manuscript{width:min(88%,390px);aspect-ratio:1.92}
   .foldout{width:82%}
   .orbits{width:120%;height:auto}
@@ -276,6 +332,9 @@ dialog>.close{position:absolute;top:14px;right:14px}
   .scan.large .sheet{width:175%}
 }
 @media(max-width:370px){
+  #interval{padding:12px 4px;font-size:.83rem}
+  #tables .switch label{font-size:.82rem}
+  #drift>div{font-size:.8rem;grid-template-columns:3em repeat(12,1fr)}
   .brand{font-size:1.22rem;gap:5px}
   .mast nav{gap:10px;font-size:.78rem}
   .tabs a{font-size:.79rem}

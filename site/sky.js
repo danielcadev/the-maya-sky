@@ -5,6 +5,7 @@ const $$ = selector => [...document.querySelectorAll(selector)];
 const fmt = n => n.toLocaleString('en-US');
 const motion = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
 const parts = ['months', 'warnings', 'groups'];
+const tables = ['venus', 'mars', 'moon', 'seasons'];
 const base = 'research/results/restarts/';
 
 // These research extracts contain plain fields with no embedded commas or quotes.
@@ -22,13 +23,14 @@ async function table(path) {
 }
 
 function showPart(name, scroll = false) {
-  for (const part of parts) {
+  const section = tables.includes(name) ? tables : parts;
+  for (const part of section) {
     const link = $('.tabs a[href="#' + part + '"]');
     $('#' + part).hidden = part !== name;
     if (part === name) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
   }
-  if (scroll) $('#findings').scrollIntoView({behavior:motion});
+  if (scroll) $('#' + name).closest('section').scrollIntoView({behavior:motion});
 }
 for (const link of $$('.tabs a, .next, .cta')) {
   link.addEventListener('click', e => {
@@ -37,12 +39,12 @@ for (const link of $$('.tabs a, .next, .cta')) {
     const name = link.hash === '#findings' ? 'months' : link.hash.slice(1);
     if (location.hash !== '#' + name) history.pushState(null, '', '#' + name);
     showPart(name, true);
-    $('.tabs a[aria-current]').focus({preventScroll:true});
+    $('.tabs a[href="#' + name + '"]').focus({preventScroll:true});
   });
 }
 function fromUrl() {
   const name = location.hash.slice(1);
-  if (parts.includes(name)) showPart(name, true);
+  if (parts.includes(name) || tables.includes(name)) showPart(name, true);
   else showPart('months');
 }
 window.addEventListener('hashchange', fromUrl);
@@ -311,7 +313,8 @@ async function load() {
     compare(events, pairs, differences);
     calendar(stations, upper);
     $('#status').hidden = true;
-    if (parts.includes(location.hash.slice(1))) $('#findings').scrollIntoView();
+    const name = location.hash.slice(1);
+    if (parts.includes(name) || tables.includes(name)) $('#' + name).closest('section').scrollIntoView();
   } catch (error) {
     console.error(error);
     $('#status').innerHTML = 'The research tables could not load. <a href="">Try again</a> or <a href="https://github.com/danielcadev/the-maya-sky#three-findings">read the findings on GitHub</a>.';

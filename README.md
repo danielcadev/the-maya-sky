@@ -2,13 +2,38 @@
 
 **[Explore The Maya Sky in your browser](https://danielcadev.github.io/the-maya-sky/)**
 
-Explore the [month wheel](https://danielcadev.github.io/the-maya-sky/#months), compare [127 eclipses](https://danielcadev.github.io/the-maya-sky/#warnings) or [move one calendar date](https://danielcadev.github.io/the-maya-sky/#groups). Select a page number in the calendar experiment to see the original dots and bars. No installation or download is needed.
-
-**Can solar eclipses tell us how Maya calendar specialists reused the Dresden Codex eclipse table?** Several schedules predict the same eclipses. The calendar totals impose a tighter constraint on how the months can be grouped.
+What can the dates in the Dresden Codex tell us about the sky? Try [147 Venus intervals](https://danielcadev.github.io/the-maya-sky/#venus), [move the Mars table](https://danielcadev.github.io/the-maya-sky/#mars) or inspect the [original eclipse pages](https://danielcadev.github.io/the-maya-sky/#groups). The experiments run in your browser.
 
 Independent, noncommercial research by Daniel Castrillón. [Download the complete study](https://github.com/danielcadev/the-maya-sky/archive/refs/heads/main.zip) · [Research index](research/README.md) · [Reproduction guide](research/RESTART_METHODS.md)
 
+## Four tables, five tests
+
+The eclipse table has two rows below because a warning month can be tested against both solar and lunar events. The last column reports our computational checks. The underlying historical interpretations come from the cited studies.
+
+| Table and experiment | Earlier work | What this audit measures |
+| --- | --- | --- |
+| [Eclipses · Sun](https://danielcadev.github.io/the-maya-sky/#months), D51–58 | [Justeson & Lowry (2025)](https://doi.org/10.1126/sciadv.adt9039) reconstructed overlapping schedules. | Only **8/1,655** months distinguish five orders. A recalculated 405-month control matches the 358-month hits with **five fewer warnings**. Exact boundaries at Copán force **38 groups** under the stated assumptions. |
+| [Eclipses · Moon](https://danielcadev.github.io/the-maya-sky/#moon), D51–58 | [Bricker & Bricker (1983)](https://doi.org/10.1086/202931) studied eclipse warnings. [Iwaniszewski (2023)](https://doi.org/10.5377/ce.v14i2.17083) examined lunar intervals. | **117/470** solar misses have a possible local lunar eclipse. Holding worldwide opportunities fixed gives **112 expected** (p = 0.196). **9/14** extra stations match at least once. The added months give **58 vs 59.69** expected. |
+| [Venus](https://danielcadev.github.io/the-maya-sky/#venus), D24, D46–50 | John E. Teeple identified the 1 Ahau corrections. Floyd G. Lounsbury and Gerardo Aldana studied their interpretation and dating. | **61 × 584 − 4** ranks **#1** (0.88 days) and **57 × 584 − 8** ranks **#2** (3.44 days) among **147** allowed intervals against the mean. Both ranks hold for matched modeled dawns. Starting from D24, uncorrected 584 wins all four absolute tests. |
+| [Mars](https://danielcadev.github.io/the-maya-sky/#mars), D43b–45b | [Bricker, Aveni & Bricker (2001)](https://doi.org/10.1073/pnas.98.4.2107) linked the +78 entry to retrograde motion. | In **162/163** later 780-day runs Mars appears to move backward at +78. For internal marks **71/78** alternative placements, including the original, tie or beat its timing. |
+| [Seasons](https://danielcadev.github.io/the-maya-sky/#seasons), D61–69 | [Bricker & Bricker (1988)](https://articles.adsabs.harvard.edu/pdf/1988JHAS...19....1B) and [Bricker & Aveni (2014)](https://www.mesoweb.com/pari/publications/journal/1501/Bricker-Aveni.pdf#page=3) proposed dates and seasonal windows. | Both the reading and equal quarters go from **6/20 to 0/20**. Zeniths give **5/20** vs **5.38 expected**. Resets give **2/100** vs **0/100** continued. **61/182** rotations match or exceed the gain. |
+
+**Venus and priority.** The corrections were described by [John E. Teeple (1926)](https://www.jstor.org/stable/661554) and in his [*Maya Astronomy* (1930), pp. 94–98](https://www.mesoweb.com/publications/CAA/CAA02.pdf#page=69). See Floyd G. Lounsbury ([1978, note 12](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/maya-numeration-computation-and-calendrical-astronomy), [1983](https://as.amphilsoc.org/repositories/2/top_containers/30899)) and [Gerardo Aldana (2016), pp. 65–69](https://escholarship.org/uc/item/6cr1s6jd). In Aldana’s reading the 61-cycle span is inferred by subtraction. We enumerate all whole-day adjustments within ±292 days over 1–65 cycles that preserve the 260-day ritual date. We compare their lengths with 583.92 days per cycle and, separately, with 61 common dawn starts modeled using [NASA/JPL Horizons DE441](https://ssd.jpl.nasa.gov/horizons/manual.html). No modeled start itself coincides with 1 Ahau. The ranking is conditional on the search range and cannot establish historical use.
+
+[Phase 2 report](phase2/PHASE2_DRESDEN_TABLES.md) · [Phase 2 verifier](phase2/verify_phase2.py) · [Phase 3 report](phase3/PHASE3_SEASONAL_TABLE.md) · [Phase 3 verifier](phase3/verify_phase3.py)
+
+## Reproduce the new comparisons
+
+From the repository root, run Python 3.10 or later with internet access for the public Horizons queries. Phase 2 also needs NumPy. The verifiers use the CPU and leave the original study unchanged.
+
+```bash
+python3 -B phase2/verify_phase2.py
+python3 -B phase3/verify_phase3.py
+```
+
 ## What we tested
+
+Explore the [month wheel](https://danielcadev.github.io/the-maya-sky/#months), compare [127 eclipses](https://danielcadev.github.io/the-maya-sky/#warnings) or [move one calendar date](https://danielcadev.github.io/the-maya-sky/#groups). Select a page number in the calendar experiment to see the original dots and bars.
 
 John Justeson and Justin Lowry propose overlapping uses of a 405-month table in [*The design and reconstructible history of the Mayan eclipse table of the Dresden Codex*](https://doi.org/10.1126/sciadv.adt9039), *Science Advances* 11 (2025). Their [2026 erratum](https://doi.org/10.1126/sciadv.aem8465) concerns Figure 7. We use their Figure 1 reconstruction and distinguish its 55 proposed warning stations from the full set of 69.
 
@@ -57,7 +82,7 @@ The exclusion is exact under those assumptions. Moving the reconstructed boundar
 
 ## Check the results offline
 
-Download and extract the ZIP, or clone this repository. From its top directory, use Python 3.10 or later and GNU `sha256sum`. The numerical tests use the standard library and run on the CPU.
+Download and extract the ZIP, or clone this repository. From its top directory, use Python 3.10 or later and GNU `sha256sum`. The original eclipse tests below use the standard library and run on the CPU.
 
 ```bash
 sha256sum --quiet -c SHA256SUMS
@@ -81,6 +106,6 @@ Open `research/explore.html` locally for the restart experiments and station 65.
 
 The [source notes](research/REPRODUCE.md) and [restart audit](research/RESTART_SOURCES.md) identify the numerical extracts, transformations and rights information. The original paper and supplement are credited to Justeson and Lowry under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The website uses eight unmodified scans from [SLUB Dresden, Mscr.Dresd.R.310](https://katalog.slub-dresden.de/id/0-1646762169), identified with the Public Domain Mark. The [IIIF manifest](https://iiif.slub-dresden.de/iiif/2/280742827/manifest.json) numbers the scans 54–61, corresponding to conventional pages 51–58. The opening spread displays details of three pages. The viewer draws the highlights separately over the scans.
 
-The website reads the study’s existing CSV files directly. To preview it locally, run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open the address printed in the terminal. There is no build step. Local fonts are [Newsreader](site/newsreader-OFL.txt) and [DM Sans](site/dmsans-OFL.txt).
+The original eclipse viewer reads the study’s CSV files directly. [The other views](site/tables.js) enumerate the Venus intervals in the browser and use compact numerical results from the Python scripts. The Venus arrays store dawn dates relative to the 584-day schedule. The Mars array stores the error sums for the 78 shifts. To preview the site locally, run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root. There is no build step. Local fonts are [Newsreader](site/newsreader-OFL.txt) and [DM Sans](site/dmsans-OFL.txt).
 
 The `research/` directory preserves the study, all 12 `verify*.py` files and all 64 original SHA-256 manifests byte for byte. Run the original guides from that directory. [English search notes](SEARCH.md) explain the source-language titles and verbatim search terms retained as evidence. [SHA256SUMS](SHA256SUMS) covers every distributed file except itself.
