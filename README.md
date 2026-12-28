@@ -1,5 +1,9 @@
 # The Maya Sky
 
+**[Explore The Maya Sky in your browser](https://danielcadev.github.io/the-maya-sky/)**
+
+Explore the [month wheel](https://danielcadev.github.io/the-maya-sky/#months), compare [127 eclipses](https://danielcadev.github.io/the-maya-sky/#warnings) or [move one calendar date](https://danielcadev.github.io/the-maya-sky/#groups). Select a page number in the calendar experiment to see the original dots and bars. No installation or download is needed.
+
 **Can solar eclipses tell us how Maya calendar specialists reused the Dresden Codex eclipse table?** Several schedules predict the same eclipses. The calendar totals impose a tighter constraint on how the months can be grouped.
 
 Independent, noncommercial research by Daniel Castrillón. [Download the complete study](https://github.com/danielcadev/the-maya-sky/archive/refs/heads/main.zip) · [Research index](research/README.md) · [Reproduction guide](research/RESTART_METHODS.md)
@@ -75,6 +79,8 @@ Open `research/explore.html` locally for the restart experiments and station 65.
 
 ## Sources and preservation
 
-The [source notes](research/REPRODUCE.md) and [restart audit](research/RESTART_SOURCES.md) identify the numerical extracts, transformations and rights information. The original paper and supplement are credited to Justeson and Lowry under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The manuscript scans and full articles remain with their providers.
+The [source notes](research/REPRODUCE.md) and [restart audit](research/RESTART_SOURCES.md) identify the numerical extracts, transformations and rights information. The original paper and supplement are credited to Justeson and Lowry under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The website uses eight unmodified scans from [SLUB Dresden, Mscr.Dresd.R.310](https://katalog.slub-dresden.de/id/0-1646762169), identified with the Public Domain Mark. The [IIIF manifest](https://iiif.slub-dresden.de/iiif/2/280742827/manifest.json) numbers the scans 54–61, corresponding to conventional pages 51–58. The opening spread displays details of three pages. The viewer draws the highlights separately over the scans.
+
+The website reads the study’s existing CSV files directly. To preview it locally, run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open the address printed in the terminal. There is no build step. Local fonts are [Newsreader](site/newsreader-OFL.txt) and [DM Sans](site/dmsans-OFL.txt).
 
 The `research/` directory preserves the study, all 12 `verify*.py` files and all 64 original SHA-256 manifests byte for byte. Run the original guides from that directory. [English search notes](SEARCH.md) explain the source-language titles and verbatim search terms retained as evidence. [SHA256SUMS](SHA256SUMS) covers every distributed file except itself.

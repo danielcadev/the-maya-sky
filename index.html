@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Maya Sky · Exploring the Dresden Codex</title>
+  <meta name="description" content="Explore an original Maya eclipse table. Compare five calendar orders, test eclipse warnings and see how one day changes a count of lunar months.">
+  <meta name="theme-color" content="#081b26">
+  <link rel="icon" href="site/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="site/newsreader.woff2" crossorigin>
+  <link rel="stylesheet" href="site/sky.css">
+  <script src="site/sky.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#findings">Skip to the findings</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="page" viewBox="0 0 24 24"><path d="M3 4q4-2 9 1 5-3 9-1v15q-4-2-9 1-5-3-9-1Zm9 1v15"/></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap mast">
+    <a class="brand" href="#top"><img src="site/mark.svg" alt="" width="40" height="40">The Maya Sky</a>
+    <nav aria-label="Study">
+      <button data-open="about">About<span class="long"> the study</span></button>
+      <button data-open="sources">Sources</button>
+      <a class="repo" href="https://github.com/danielcadev/the-maya-sky" aria-label="Project on GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="19" height="19" aria-hidden="true"><path d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.58.1.79-.25.79-.56v-2.15c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.71 1.27 3.37.97.1-.75.41-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.7 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.44-2.7 5.41-5.28 5.7.42.36.79 1.06.79 2.15v3.15c0 .31.21.67.8.55A11.55 11.55 0 0 0 12 .7Z"/></svg>
+        <span class="long">GitHub</span><svg class="icon long"><use href="#external"/></svg>
+      </a>
+    </nav>
+  </div>
+  <div class="wrap hero">
+    <div class="intro">
+      <h1>When did the Maya<br>expect eclipses?</h1>
+      <p>The Dresden Codex contains a table spanning 405 lunar months. Try three experiments to see how it might have helped predict eclipses.</p>
+      <a class="cta" href="#findings">Explore the findings <svg class="icon down"><use href="#arrow"/></svg></a>
+    </div>
+    <button class="manuscript" data-folio="53" aria-label="Open the manuscript viewer at page 53 of the Dresden Codex">
+      <svg class="orbits" viewBox="0 0 760 446" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width=".85">
+          <circle cx="384" cy="228" r="204" stroke-dasharray="1 6"/>
+          <circle cx="384" cy="228" r="227"/>
+          <ellipse cx="384" cy="228" rx="374" ry="132" transform="rotate(-20 384 228)"/>
+          <ellipse cx="384" cy="228" rx="348" ry="168" transform="rotate(16 384 228)" stroke-dasharray="2 5"/>
+        </g>
+        <g fill="currentColor"><circle cx="157" cy="228" r="4"/><circle cx="608" cy="192" r="3"/><path d="M65 108q1 11 10 12-9 1-10 12-1-11-10-12 9-1 10-12m562 221q1 11 10 12-9 1-10 12-1-11-10-12 9-1 10-12"/></g>
+      </svg>
+      <span class="foldout" aria-hidden="true">
+        <span><img src="site/d53.jpg" fetchpriority="high" alt=""></span>
+        <span><img src="site/d54.jpg" alt=""></span>
+        <span><img src="site/d55.jpg" alt=""></span>
+      </span>
+      <span class="zoom"><svg class="icon"><use href="#lens"/></svg> View manuscript</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <nav class="tabs" id="findings" aria-label="Explore the three findings">
+    <div class="wrap">
+      <a href="#months" aria-current="location">
+        <svg viewBox="0 0 38 38" class="icon" aria-hidden="true"><circle cx="19" cy="19" r="14.5"/><circle cx="19" cy="19" r="9"/><circle cx="19" cy="19" r="3" fill="currentColor"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/><circle cx="12" cy="25" r="2" fill="currentColor"/></svg>
+        <span>Eight key months</span>
+      </a>
+      <a href="#warnings">
+        <svg viewBox="0 0 38 38" class="icon" aria-hidden="true"><path d="M14 9a11 11 0 1 1 0 20 12 12 0 0 0 0-20Z" fill="currentColor"/><circle cx="19" cy="19" r="11.2"/><path d="M19 1v3m0 30v3M1 19h3m30 0h3M6 6l2.5 2.5m21 21L32 32M6 32l2.5-2.5m21-21L32 6M12 3l1 2m12 28 1 2M3 12l2 1m28 12 2 1M3 26l2-1m28-12 2-1M12 35l1-2M25 5l1-2"/></svg>
+        <span>Five fewer warnings</span>
+      </a>
+      <a href="#groups">
+        <svg viewBox="0 0 38 38" class="icon" aria-hidden="true"><g fill="currentColor" stroke="none"><circle cx="10" cy="10" r="3"/><circle cx="19" cy="10" r="3"/><circle cx="28" cy="10" r="3"/></g><rect x="5" y="17" width="28" height="4.5" rx="2"/><rect x="5" y="26" width="28" height="4.5" rx="2"/></svg>
+        <span>38 or 39 groups?</span>
+      </a>
+    </div>
+  </nav>
+  <div class="wrap">
+    <p id="status" role="status">Loading the research tables…</p>
+    <noscript><p>Enable JavaScript to use the controls or <a href="https://github.com/danielcadev/the-maya-sky#three-findings">read the three findings</a>.</p></noscript>
+    <article id="months" class="study">
+      <div class="copy">
+        <h2>Only 8 months out of 1,655 make a difference.</h2>
+        <p>Suppose the table starts over before it ends. Four times you wait 358 lunar months. Once you wait just 223. The shorter interval can go in any of five places.</p>
+        <p>All five orders agree on whether to warn of an eclipse in <strong>1,647 months</strong>. Pick a gold point to compare the eight months when they disagree.</p>
+        <div class="controls" id="month-controls">
+          <div class="stepper">
+            <button class="round" aria-label="Previous differing month" data-change="-1"><svg class="icon back"><use href="#arrow"/></svg></button>
+            <label class="month">Month <input id="month" aria-label="Month in the cycle" type="number" min="1" max="1655" value="153"></label>
+            <button class="round" aria-label="Next differing month" data-change="1"><svg class="icon"><use href="#arrow"/></svg></button>
+          </div>
+          <div id="orders"></div>
+          <p class="readout" aria-live="polite" id="month-note"></p>
+        </div>
+      </div>
+      <figure class="wheel-box">
+        <svg id="wheel" viewBox="-250 -250 500 500" role="group" aria-label="Five rings show when each order gives a warning. Select a gold month to compare the orders."></svg>
+        <figcaption>
+          <span class="key jade">Shared warning</span><span class="key gold">Orders differ</span>
+          <span class="wheel-hint">Read clockwise from the top. The outer ring is order 1.</span>
+        </figcaption>
+      </figure>
+      <div class="notes">
+        <details>
+          <summary>Could actual eclipses tell the orders apart?</summary>
+          <p>We checked 127 eclipses in 1151–1500. From a proposed start in 1083, only two eclipses in the regional sample fall in the eight changing positions. They separate the five orders into three sets of predictions. From 1116, none do. All five orders then catch exactly the same eclipses.</p>
+          <p class="actions"><button data-month="1450">12 July 1200 · Month 1,450</button><button data-month="734">4 April 1410 · Month 734</button></p>
+          <p>Each order uses 55 proposed warning positions from the reconstructed table. Older tables remain active until they finish. Each order marks 227 months, 223 of them shared. Together the orders mark 231 different months. The difference is 231 − 223 = 8. Counting all 69 positions as warnings instead would give 40 differences.</p>
+        </details>
+        <div class="links"><a href="https://github.com/danielcadev/the-maya-sky/blob/main/research/RESTARTS.md#3-only-eight-months-carry-phase-information">Read the analysis</a><a href="https://github.com/danielcadev/the-maya-sky/blob/main/research/results/restarts/phase_offsets.csv">View month data</a></div>
+      </div>
+      <a class="next" href="#warnings">Next <span>Five fewer warnings</span> <svg class="icon"><use href="#arrow"/></svg></a>
+    </article>
+
+    <article id="warnings" class="study" hidden>
+      <div class="copy">
+        <h2>Can fewer warnings catch the same eclipses?</h2>
+        <p>A warning flags a lunar month. We count a hit if an eclipse occurs in that month. Compare three ways of using the table against <strong>127 solar eclipses</strong> in the Yucatán region from 1151 to 1500.</p>
+        <fieldset>
+          <legend>Proposed starting year</legend>
+          <div class="switch">
+            <label><input type="radio" name="start" value="1083" checked>1083</label>
+            <label><input type="radio" name="start" value="1116">1116</label>
+          </div>
+        </fieldset>
+        <label for="spacing">Time between eclipse season centers</label>
+        <select id="spacing">
+          <option value="173.31000">173.31000 days · Comparison</option>
+          <option value="173.30906">173.30906 days · Published value</option>
+        </select>
+        <p class="readout" aria-live="polite" id="warning-note"></p>
+      </div>
+      <figure class="chart">
+        <h3>Which eclipses did each rule catch?</h3>
+        <figcaption><span class="key jade">Hit</span><span class="key empty">Miss</span><span class="key gold">Selected eclipse</span></figcaption>
+        <div id="plots"></div>
+        <label for="event">Inspect an eclipse <span class="muted">(Julian dates)</span></label>
+        <div class="stepper">
+          <button class="round" data-event="-1" aria-label="Previous eclipse"><svg class="icon back"><use href="#arrow"/></svg></button>
+          <select id="event"></select>
+          <button class="round" data-event="1" aria-label="Next eclipse"><svg class="icon"><use href="#arrow"/></svg></button>
+        </div>
+        <p id="event-note" class="fine" aria-live="polite"></p>
+      </figure>
+      <div class="notes">
+        <details>
+          <summary>What does recalculating the table mean?</summary>
+          <p>The first rule reuses the same 405-month list. The second starts a fresh copy after 358 months and finishes the older one. The third makes a new list of 55 warnings every 405 months. Each warning month counts once, even if two copies flag it.</p>
+          <p>A solar eclipse needs a new moon during an <a href="https://eclipse.gsfc.nasa.gov/SEsaros/SEperiodicity.html">eclipse season</a>, when the Sun is near a crossing of the Moon’s orbit. The new list picks new moons closest to the centers of these seasons. It assumes a 29.53059-day month and always includes the block’s last month. Try switching from <a href="https://mariuscomper.uk/dresden-eclipse-table/">Comper’s comparison value</a> to the value used by Justeson and Lowry.</p>
+          <p>The sample includes any solar overlap above a 3° horizon at Chichén Itzá, Uxmal, Tulum or Cozumel, with the S5 model of Earth’s rotation. An event at multiple sites counts once. These are possible sightings. We do not know what anyone saw.</p>
+          <p>Recalculation is a modern test. The tie also breaks in the later 1501–1900 test. The experiment cannot establish how Maya calendar specialists worked.</p>
+        </details>
+        <div class="links"><a href="https://github.com/danielcadev/the-maya-sky/blob/main/research/BLOCK_CONTROL.md">Read the method</a><a href="https://github.com/danielcadev/the-maya-sky/blob/main/research/results/restarts/block_pairs.csv">View comparisons</a></div>
+      </div>
+      <a class="next" href="#groups">Next <span>38 or 39 groups?</span> <svg class="icon"><use href="#arrow"/></svg></a>
+    </article>
+
+    <article id="groups" class="study" hidden>
+      <div class="copy">
+        <h2>Can 39 groups fit into 223 months?</h2>
+        <p>Imagine packing lunar months into groups of five or six. A five-month group takes 148 days. A six-month group takes 177 or 178 days.</p>
+        <p>Both 38 and 39 groups can fit the month count alone. Now require a group to end at months <strong>94, 211 and 223</strong>, using the day totals below.</p>
+        <fieldset>
+          <legend>Choose the day at month 211</legend>
+          <div class="switch" id="dates">
+            <label><input type="radio" name="reading" value="upper">6,230<small>Upper total</small></label>
+            <label><input type="radio" name="reading" value="fig" checked>6,231<small>Reconstruction</small></label>
+            <label><input type="radio" name="reading" value="shift">6,232<small>What if?</small></label>
+          </div>
+        </fieldset>
+        <p class="readout" aria-live="polite" id="group-note"></p>
+      </div>
+      <figure class="chart">
+        <h3>How many groups fit?</h3>
+        <figcaption>Each solid mark is one group. A dashed outline shows where another group would exceed the limit.</figcaption>
+        <div id="stretches"></div>
+        <p class="sum" id="total"></p>
+      </figure>
+      <div class="notes">
+        <details>
+          <summary>Why does one day matter, and where does Stela N come in?</summary>
+          <p>The middle stretch lasts 117 months. To split it into 21 groups you need nine groups of five months and twelve of six. Even at their shortest, they take 9 × 148 + 12 × 177 = 3,456 days. The two readings allow just 3,454 or 3,455.</p>
+          <p>The upper totals give days 2,776, 6,230 and 6,585. The reconstruction gives 2,776, 6,231 and 6,586. Both readings come from the same manuscript. Moving only the middle date of the reconstruction to 6,232 is a hypothetical test.</p>
+          <p>A separate line of research uses a disputed lunar age on Stela N, a carved monument at Copán. This calculation needs neither that age nor the date at month 65. It rules out 39 only with the stated lengths and exact boundaries. It cannot show that people used this grouping.</p>
+        </details>
+        <div class="links"><a href="https://github.com/danielcadev/the-maya-sky/blob/main/research/STELA_N.md#can-39-be-excluded-without-choosing-n">Read the proof</a><a href="https://github.com/danielcadev/the-maya-sky/blob/main/research/data/stations.csv">View the reconstruction</a></div>
+      </div>
+      <a class="next" href="#months">Return to <span>Eight key months</span> <svg class="icon"><use href="#arrow"/></svg></a>
+    </article>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <span>Independent research by Daniel Castrillón</span>
+  <button data-open="sources">Sources and credits</button>
+  <a href="#top">Back to top <svg class="icon up"><use href="#arrow"/></svg></a>
+</div></footer>
+
+<dialog id="about" aria-labelledby="about-title">
+  <button class="close round" aria-label="Close"><svg class="icon"><use href="#x"/></svg></button>
+  <h2 id="about-title">About the study</h2>
+  <p>The Dresden Codex is a Maya folding book. A lunar month runs from one new moon to the next. Pages 51–58 include a table of dates and intervals linked to eclipses. Dots and bars represent numbers. A dot adds one and a bar adds five.</p>
+  <p>In 2025, John Justeson and Justin Lowry proposed how calendar specialists might have reused this table. The Maya Sky tests what we can learn from that reconstruction, simulated eclipses and a separate question about grouping months at Copán.</p>
+  <p>We can check the arithmetic. No surviving record here tells us which warnings anyone actually gave. The three experiments keep those questions separate.</p>
+  <div class="actions"><button data-folio="53">View manuscript</button><button data-open="sources">See sources</button></div>
+  <h3>Explore the full data</h3>
+  <p>Open the original research viewers for <a href="research/explore.html">restart rules</a>, <a href="research/evidence.html">eclipse visibility</a>, <a href="research/stations.html">individual stations</a> or <a href="research/five.html">consecutive warnings</a>.</p>
+</dialog>
+<dialog id="sources" aria-labelledby="sources-title">
+  <button class="close round" aria-label="Close"><svg class="icon"><use href="#x"/></svg></button>
+  <h2 id="sources-title">Sources and credits</h2>
+  <h3>Original manuscript</h3>
+  <p><a href="https://katalog.slub-dresden.de/id/0-1646762169">SLUB Dresden, Mscr.Dresd.R.310</a>. The eight scans are from the library’s <a href="https://iiif.slub-dresden.de/iiif/2/280742827/manifest.json">digital collection</a>, identified with the Public Domain Mark. The opening spread shows details from pages 53–55.</p>
+  <h3>Interpretation and data</h3>
+  <p>John Justeson and Justin Lowry, <a href="https://doi.org/10.1126/sciadv.adt9039">The design and reconstructible history of the Mayan eclipse table of the Dresden Codex</a>, <i>Science Advances</i> (2025), <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. We use Figure 1. The <a href="https://doi.org/10.1126/sciadv.aem8465">2026 correction</a> concerns Figure 7.</p>
+  <p>The upper day totals follow <a href="https://www.gutenberg.org/files/42346/42346-h/42346-h.htm#table_2">Guthe’s 1921 transcription, Table II</a>. Letters a and b refer to the upper and lower halves of a page.</p>
+  <p>See the <a href="https://github.com/danielcadev/the-maya-sky/blob/main/research/RESTART_METHODS.md">eclipse data and methods</a>, the <a href="https://github.com/danielcadev/the-maya-sky/blob/main/research/PRIORITY.md">Copán literature review</a> and the <a href="https://github.com/danielcadev/the-maya-sky">complete reproducible study</a> by Daniel Castrillón. This is independent, noncommercial research.</p>
+</dialog>
+<dialog id="viewer" aria-labelledby="scan-title">
+  <div class="toolbar">
+    <h2 id="scan-title">Dresden Codex</h2>
+    <button id="magnify"><svg class="icon"><use href="#lens"/></svg><span>Zoom in</span></button>
+    <button class="round close" aria-label="Close manuscript"><svg class="icon"><use href="#x"/></svg></button>
+  </div>
+  <div class="scan"><div class="sheet"><img alt="" id="folio" width="1000" height="2024"><span id="number-mark" hidden></span></div></div>
+  <div class="stepper">
+    <button class="round" data-page="-1" aria-label="Previous page"><svg class="icon back"><use href="#arrow"/></svg></button>
+    <span id="page-number" aria-live="polite"></span>
+    <button class="round" data-page="1" aria-label="Next page"><svg class="icon"><use href="#arrow"/></svg></button>
+  </div>
+  <p id="page-note"></p>
+  <a href="https://digital.slub-dresden.de/id280742827/56" id="original">Open at SLUB Dresden <svg class="icon"><use href="#external"/></svg></a>
+</dialog>
+</body>
+</html>
