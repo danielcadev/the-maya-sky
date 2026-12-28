@@ -110,7 +110,13 @@ Open `research/explore.html` locally for the restart experiments and station 65.
 
 ## Sources and preservation
 
-The [source notes](research/REPRODUCE.md) and [restart audit](research/RESTART_SOURCES.md) identify the numerical extracts, transformations and rights information. The original paper and supplement are credited to Justeson and Lowry under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The website uses eight unmodified scans from [SLUB Dresden, Mscr.Dresd.R.310](https://katalog.slub-dresden.de/id/0-1646762169), identified with the Public Domain Mark. The [IIIF manifest](https://iiif.slub-dresden.de/iiif/2/280742827/manifest.json) numbers the scans 54–61, corresponding to conventional pages 51–58. The opening spread displays details of three pages. The viewer draws the highlights separately over the scans.
+The [source notes](research/REPRODUCE.md) and [restart audit](research/RESTART_SOURCES.md) identify the numerical extracts, transformations and rights information.
+
+This archive is based on [commit c4e38e6](https://github.com/danielcadev/the-maya-sky/tree/c4e38e67ed25c91ccd3fb7d3814991214b32129b). It corrects the article credit in this README and the website, and updates their checksums. All research files and results are unchanged.
+
+**Source credit.** John Justeson and Justin Lowry, [*The design and reconstructible history of the Mayan eclipse table of the Dresden Codex*](https://doi.org/10.1126/sciadv.adt9039), *Science Advances* 11 (2025), eadt9039. The [article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13141895/) states [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This supersedes the article license label in the archived `research/REPRODUCE.md`. That file documents the numerical extracts and transformations, including those from supplementary Tables S1 and S2. The [2026 correction](https://doi.org/10.1126/sciadv.aem8465) concerns Figure 7. Each source retains its own terms.
+
+**Manuscript.** The website uses eight unmodified scans from [SLUB Dresden, Mscr.Dresd.R.310](https://katalog.slub-dresden.de/id/0-1646762169), identified with the Public Domain Mark. The [IIIF manifest](https://iiif.slub-dresden.de/iiif/2/280742827/manifest.json) numbers the scans 54–61, corresponding to conventional pages 51–58. The opening spread displays details of three pages. The viewer draws the highlights separately over the scans.
 
 The original eclipse viewer reads the study’s CSV files directly. [The other views](site/tables.js) enumerate the Venus intervals in the browser and use compact numerical results from the Python scripts. The Venus arrays store dawn dates relative to the 584-day schedule. The Mars array stores the error sums for the 78 shifts. To preview the site locally, run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root. There is no build step. Local fonts are [Newsreader](site/newsreader-OFL.txt) and [DM Sans](site/dmsans-OFL.txt).
 
