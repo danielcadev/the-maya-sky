@@ -1,0 +1,6 @@
+event,pass,row,marker_page,marker_col_min,marker_col_max,table3_page,table3_col,table3_tzolkin,table3_gap,table4_page,table4_col,table4_gap
+1,1,1,13,7,7,13,7,7,,14,1,
+2,1,4,12,,,12,,184,177,12,,177
+3,2,2,17,1,2,16,9,101,177,17,2,178
+4,3,1,12,,,12,,249,148,12,,147
+5,3,3,17,1,2,16,9,166,177,17,1,178

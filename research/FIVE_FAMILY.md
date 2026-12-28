@@ -1,0 +1,9 @@
+# Family check after the Madrid chronology
+
+*27 December 2026 · Selection disclosed*
+
+Milbrath's 2017 Table 2 supplies eight Julian dates assigned to 1 Cimi, 2 Manik and 3 Lamat. These are the three names in the D53a series at month 23. They were selected after seeing the 1412 date and the June 1452 and March 1485 match. In the 405 replay from 1083 and 1116 their positions are 340, 23 or 111, neighbors along the +88 chain. Compare their coverage under the named fixed and mixed schedules. Include the unmarked March 1494 example separately. Do not turn a selection on names into a likelihood of independent confirmation.
+
+1. Compare all dates in 1301–1520 at Uxmal above 0.25 linear magnitude. Keep any overlap, four-site union and 25% area as different tests. Use the same calendar and report how many of the three-name dates belong to each residue. Check the three common correlations, 584284 and the 790-based shift. Count each of the 260 successive triplets and each of the 69 written starts. Check the complete 1151–1500 sample, including unselected low-area dates.
+2. Enumerate every cyclic placement of 405 with its center at each written position, and every eligible start at one of the four-site eclipses from 1000–1150. A center is the middle of a family of three 88-spaced positions. Test which templates can include the entire family when all positions must be written and active. Examine the fit to 1 Cimi in the base triad and after shifts by ±88 months.
+3. Compare the source of the one-day split around column 23 and the consequences for restart ambiguity, the September 1048 example, and the earlier 931 proposal. Report what happens under alternate clocks, starts, lifetime, season and target. Use a control preserving the spacing of real eclipses. Distinguish new explorations from tests already covered by the earlier project.

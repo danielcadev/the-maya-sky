@@ -1,0 +1,6 @@
+# Follow-up on the two day discrepancies from 1116
+
+Exploratory note, 27 December 2026. The first day sweep identified 29 April 580 and 30 September 981 at offset 1649, and 18 March 1010 carrying the opposite error necessary to test a common shift. All three appear in our transcriptions of both published lists. This is a post hoc search for sufficient counterexamples to a deterministic rule. No statistical discovery test is intended.
+
+Test all five periodic phases ending in 1116 and a control ending in 1083. Repeat for Figure 1 and Guthe's edited cumulative intervals, holding intended months fixed. Enumerate the ten pairs of constant step lengths supported separately by the S2 simulated intervals, including both 6,585 and 6,586 days for a short step. Allow any one constant integer shift. Require the three dates to fall within ±1 day, then try exact agreement and ±2 days. Give the rule the benefit of any overlapping warning. Add July 790 and September 1048 and test the high-obscuration set 580, 1010 and 29 May 1025. The last is the earliest of six additional large candidates with a nonnegative M5 residual under the literal clock in both lists. Verify all three high events exceed 50% for all 72 northern scenarios individually. Check whether one exceptional step can overturn a rejection. Do not read the constant-clock condition into the manuscript.
+

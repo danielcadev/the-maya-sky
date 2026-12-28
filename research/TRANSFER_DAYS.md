@@ -1,0 +1,8 @@
+# Additional event check for clocks
+
+27 December 2026. The six-date test used to explore M5 already shows a counterexample under sunset-binned conjunctions. Before evaluating full event sets under the new clocks, compare them outside those six dates. The data are known from earlier month and day analyses. This is a transfer diagnostic within the same data, not a blind sample.
+
+Use the shared 25-step interval from 405 months after the later left endpoint through the month before 1083. This lets prior overlapping warnings expire at the left edge. Restrict to events visible somewhere at the four northern points. Fix S5, 3° and the altitude-dependent area rule at peak. Also test events in both published lists that have at least 50% solar area at all four points under all six rotation cases and all three horizon settings. Exclude all six case dates from both samples. Compare all phases at 1083 and 1116, both station readings, all 24 site and rotation combinations for each local day rule and the earlier literal and rounded clocks. Use one constant shift per hypothesis, with a ±1 day window.
+
+For each rule give the best possible transfer result and also the result when the same shift has to satisfy all six original dates. The latter test applies to 1116 because 1083 already fails the 1048 month test. Where multiple shifts pass, show the range across them. No optimal new shift on the six dates can be called an independent prediction. Keep counts of targets missing at the month level. Report the two base case studies separately. No frequencies from this comparison should be interpreted as probabilities.
+

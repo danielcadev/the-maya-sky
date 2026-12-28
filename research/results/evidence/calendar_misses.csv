@@ -1,0 +1,800 @@
+anchor,phase,site,curve,rule,reading,sample,shift,admits_six,missed,dates
+1083,M1,Chichen,S5,JL_absolute,figure,linear,0,0,2,0778-08-26 0880-03-14
+1083,M1,Chichen,S5,JL_absolute,figure,strict,0,0,0,
+1083,M1,Chichen,S5,JL_absolute,Guthe,linear,0,0,2,0856-01-11 1077-02-25
+1083,M1,Chichen,S5,JL_absolute,Guthe,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,JL_signed,figure,linear,0,0,0,
+1083,M1,Chichen,S5,JL_signed,figure,strict,0,0,0,
+1083,M1,Chichen,S5,JL_signed,Guthe,linear,1,0,1,0554-09-12
+1083,M1,Chichen,S5,JL_signed,Guthe,strict,1,0,1,0554-09-12
+1083,M1,all,NASA,NASA_UT,figure,linear,-1,0,1,0856-01-11
+1083,M1,all,NASA,NASA_UT,figure,strict,-1,0,1,0619-03-21
+1083,M1,all,NASA,NASA_UT,figure,strict,0,0,1,0584-08-11
+1083,M1,all,NASA,NASA_UT,Guthe,linear,0,0,1,0856-01-11
+1083,M1,all,NASA,NASA_UT,Guthe,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,Odeh_A,figure,linear,-1,0,1,0856-01-11
+1083,M1,Chichen,S5,Odeh_A,figure,strict,-1,0,1,0619-03-21
+1083,M1,Chichen,S5,Odeh_A,figure,strict,0,0,1,0584-08-11
+1083,M1,Chichen,S5,Odeh_A,Guthe,linear,0,0,1,0856-01-11
+1083,M1,Chichen,S5,Odeh_A,Guthe,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,Odeh_AB,figure,linear,0,0,0,
+1083,M1,Chichen,S5,Odeh_AB,figure,strict,0,0,0,
+1083,M1,Chichen,S5,Odeh_AB,Guthe,linear,0,0,2,0856-01-11 1077-02-25
+1083,M1,Chichen,S5,Odeh_AB,Guthe,linear,1,0,2,0554-09-12 0630-08-14
+1083,M1,Chichen,S5,Odeh_AB,Guthe,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,Odeh_AB,Guthe,strict,1,0,1,0554-09-12
+1083,M1,Chichen,S5,Yallop_A,figure,linear,-1,0,1,0856-01-11
+1083,M1,Chichen,S5,Yallop_A,figure,strict,-1,0,1,0619-03-21
+1083,M1,Chichen,S5,Yallop_A,figure,strict,0,0,1,0584-08-11
+1083,M1,Chichen,S5,Yallop_A,Guthe,linear,0,0,1,0856-01-11
+1083,M1,Chichen,S5,Yallop_A,Guthe,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,Yallop_AB,figure,linear,0,0,0,
+1083,M1,Chichen,S5,Yallop_AB,figure,strict,0,0,0,
+1083,M1,Chichen,S5,Yallop_AB,Guthe,linear,0,0,1,0856-01-11
+1083,M1,Chichen,S5,Yallop_AB,Guthe,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,last_Odeh_A,figure,linear,0,0,0,
+1083,M1,Chichen,S5,last_Odeh_A,figure,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,last_Odeh_A,Guthe,linear,1,0,1,0554-09-12
+1083,M1,Chichen,S5,last_Odeh_A,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M1,Chichen,S5,last_Odeh_AB,figure,linear,0,0,0,
+1083,M1,Chichen,S5,last_Odeh_AB,figure,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,last_Odeh_AB,Guthe,linear,1,0,2,0554-09-12 0630-08-14
+1083,M1,Chichen,S5,last_Odeh_AB,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M1,Chichen,S5,last_Yallop_A,figure,linear,0,0,0,
+1083,M1,Chichen,S5,last_Yallop_A,figure,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,last_Yallop_A,Guthe,linear,1,0,2,0554-09-12 0630-08-14
+1083,M1,Chichen,S5,last_Yallop_A,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M1,Chichen,S5,last_Yallop_AB,figure,linear,0,0,0,
+1083,M1,Chichen,S5,last_Yallop_AB,figure,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,last_Yallop_AB,Guthe,linear,1,0,2,0554-09-12 0630-08-14
+1083,M1,Chichen,S5,last_Yallop_AB,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M1,Chichen,S5,midnight,figure,linear,0,0,0,
+1083,M1,Chichen,S5,midnight,figure,strict,0,0,0,
+1083,M1,Chichen,S5,midnight,Guthe,linear,0,0,3,0798-02-20 0815-03-14 0856-01-11
+1083,M1,Chichen,S5,midnight,Guthe,linear,1,0,3,0526-03-28 0554-09-12 0630-08-14
+1083,M1,Chichen,S5,midnight,Guthe,strict,1,0,2,0526-03-28 0554-09-12
+1083,M1,Chichen,S5,sunrise,figure,linear,0,0,1,0856-01-11
+1083,M1,Chichen,S5,sunrise,figure,strict,0,0,1,0619-03-21
+1083,M1,Chichen,S5,sunrise,Guthe,linear,1,0,2,0554-09-12 0856-01-11
+1083,M1,Chichen,S5,sunrise,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M1,Chichen,S5,sunset,figure,linear,-1,0,1,0856-01-11
+1083,M1,Chichen,S5,sunset,figure,strict,-1,0,1,0619-03-21
+1083,M1,Chichen,S5,sunset,figure,strict,0,0,1,0584-08-11
+1083,M1,Chichen,S5,sunset,Guthe,linear,0,0,1,0856-01-11
+1083,M1,Chichen,S5,sunset,Guthe,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,JL_absolute,figure,linear,0,0,2,0778-08-26 0880-03-14
+1083,M2,Chichen,S5,JL_absolute,figure,strict,0,0,0,
+1083,M2,Chichen,S5,JL_absolute,Guthe,linear,0,0,1,1077-02-25
+1083,M2,Chichen,S5,JL_absolute,Guthe,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,JL_signed,figure,linear,0,0,0,
+1083,M2,Chichen,S5,JL_signed,figure,strict,0,0,0,
+1083,M2,Chichen,S5,JL_signed,Guthe,linear,1,0,1,0554-09-12
+1083,M2,Chichen,S5,JL_signed,Guthe,strict,1,0,1,0554-09-12
+1083,M2,all,NASA,NASA_UT,figure,linear,-1,0,0,
+1083,M2,all,NASA,NASA_UT,figure,strict,0,0,0,
+1083,M2,all,NASA,NASA_UT,Guthe,linear,0,0,0,
+1083,M2,all,NASA,NASA_UT,Guthe,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,Odeh_A,figure,linear,-1,0,0,
+1083,M2,Chichen,S5,Odeh_A,figure,strict,-1,0,1,0619-03-21
+1083,M2,Chichen,S5,Odeh_A,figure,strict,0,0,1,0968-01-02
+1083,M2,Chichen,S5,Odeh_A,Guthe,linear,0,0,0,
+1083,M2,Chichen,S5,Odeh_A,Guthe,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,Odeh_AB,figure,linear,0,0,0,
+1083,M2,Chichen,S5,Odeh_AB,figure,strict,0,0,0,
+1083,M2,Chichen,S5,Odeh_AB,Guthe,linear,0,0,1,1077-02-25
+1083,M2,Chichen,S5,Odeh_AB,Guthe,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,Odeh_AB,Guthe,strict,1,0,1,0554-09-12
+1083,M2,Chichen,S5,Yallop_A,figure,linear,-1,0,0,
+1083,M2,Chichen,S5,Yallop_A,figure,strict,-1,0,1,0619-03-21
+1083,M2,Chichen,S5,Yallop_A,figure,strict,0,0,1,0968-01-02
+1083,M2,Chichen,S5,Yallop_A,Guthe,linear,0,0,0,
+1083,M2,Chichen,S5,Yallop_A,Guthe,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,Yallop_AB,figure,linear,0,0,0,
+1083,M2,Chichen,S5,Yallop_AB,figure,strict,0,0,0,
+1083,M2,Chichen,S5,Yallop_AB,Guthe,linear,0,0,0,
+1083,M2,Chichen,S5,Yallop_AB,Guthe,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,last_Odeh_A,figure,linear,0,0,0,
+1083,M2,Chichen,S5,last_Odeh_A,figure,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,last_Odeh_A,Guthe,linear,1,0,1,0554-09-12
+1083,M2,Chichen,S5,last_Odeh_A,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M2,Chichen,S5,last_Odeh_AB,figure,linear,0,0,0,
+1083,M2,Chichen,S5,last_Odeh_AB,figure,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,last_Odeh_AB,Guthe,linear,1,0,2,0554-09-12 0630-08-14
+1083,M2,Chichen,S5,last_Odeh_AB,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M2,Chichen,S5,last_Yallop_A,figure,linear,0,0,0,
+1083,M2,Chichen,S5,last_Yallop_A,figure,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,last_Yallop_A,Guthe,linear,1,0,2,0554-09-12 0630-08-14
+1083,M2,Chichen,S5,last_Yallop_A,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M2,Chichen,S5,last_Yallop_AB,figure,linear,0,0,0,
+1083,M2,Chichen,S5,last_Yallop_AB,figure,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,last_Yallop_AB,Guthe,linear,1,0,2,0554-09-12 0630-08-14
+1083,M2,Chichen,S5,last_Yallop_AB,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M2,Chichen,S5,midnight,figure,linear,0,0,0,
+1083,M2,Chichen,S5,midnight,figure,strict,0,0,0,
+1083,M2,Chichen,S5,midnight,Guthe,linear,1,0,3,0526-03-28 0554-09-12 0630-08-14
+1083,M2,Chichen,S5,midnight,Guthe,strict,1,0,2,0526-03-28 0554-09-12
+1083,M2,Chichen,S5,sunrise,figure,linear,0,0,0,
+1083,M2,Chichen,S5,sunrise,figure,strict,0,0,1,0619-03-21
+1083,M2,Chichen,S5,sunrise,Guthe,linear,1,0,1,0554-09-12
+1083,M2,Chichen,S5,sunrise,Guthe,strict,1,0,2,0554-09-12 0619-03-21
+1083,M2,Chichen,S5,sunset,figure,linear,-1,0,0,
+1083,M2,Chichen,S5,sunset,figure,strict,0,0,0,
+1083,M2,Chichen,S5,sunset,Guthe,linear,0,0,0,
+1083,M2,Chichen,S5,sunset,Guthe,strict,0,0,1,0619-03-21
+1083,M3,Chichen,S5,JL_absolute,figure,linear,0,0,1,0778-08-26
+1083,M3,Chichen,S5,JL_absolute,figure,strict,0,0,0,
+1083,M3,Chichen,S5,JL_absolute,Guthe,linear,0,0,2,0736-06-13 1077-02-25
+1083,M3,Chichen,S5,JL_absolute,Guthe,strict,1,0,1,0554-09-12
+1083,M3,Chichen,S5,JL_signed,figure,linear,0,0,0,
+1083,M3,Chichen,S5,JL_signed,figure,strict,0,0,0,
+1083,M3,Chichen,S5,JL_signed,Guthe,linear,1,0,2,0554-09-12 0880-03-14
+1083,M3,Chichen,S5,JL_signed,Guthe,strict,1,0,1,0554-09-12
+1083,M3,all,NASA,NASA_UT,figure,linear,-1,0,0,
+1083,M3,all,NASA,NASA_UT,figure,linear,0,0,0,
+1083,M3,all,NASA,NASA_UT,figure,strict,-1,0,0,
+1083,M3,all,NASA,NASA_UT,figure,strict,0,0,0,
+1083,M3,all,NASA,NASA_UT,Guthe,linear,0,0,0,
+1083,M3,all,NASA,NASA_UT,Guthe,strict,0,0,0,
+1083,M3,Chichen,S5,Odeh_A,figure,linear,-1,0,0,
+1083,M3,Chichen,S5,Odeh_A,figure,strict,-1,0,1,0619-03-21
+1083,M3,Chichen,S5,Odeh_A,figure,strict,0,0,1,0968-01-02
+1083,M3,Chichen,S5,Odeh_A,Guthe,linear,0,0,0,
+1083,M3,Chichen,S5,Odeh_A,Guthe,strict,0,0,1,0619-03-21
+1083,M3,Chichen,S5,Odeh_AB,figure,linear,0,0,0,
+1083,M3,Chichen,S5,Odeh_AB,figure,strict,0,0,0,
+1083,M3,Chichen,S5,Odeh_AB,Guthe,linear,0,0,2,0736-06-13 1077-02-25
+1083,M3,Chichen,S5,Odeh_AB,Guthe,linear,1,0,2,0554-09-12 0880-03-14
+1083,M3,Chichen,S5,Odeh_AB,Guthe,strict,1,0,1,0554-09-12
+1083,M3,Chichen,S5,Yallop_A,figure,linear,-1,0,0,
+1083,M3,Chichen,S5,Yallop_A,figure,strict,-1,0,1,0619-03-21
+1083,M3,Chichen,S5,Yallop_A,figure,strict,0,0,1,0968-01-02
+1083,M3,Chichen,S5,Yallop_A,Guthe,linear,0,0,0,
+1083,M3,Chichen,S5,Yallop_A,Guthe,strict,0,0,1,0619-03-21
+1083,M3,Chichen,S5,Yallop_AB,figure,linear,0,0,0,
+1083,M3,Chichen,S5,Yallop_AB,figure,strict,0,0,0,
+1083,M3,Chichen,S5,Yallop_AB,Guthe,linear,0,0,1,0736-06-13
+1083,M3,Chichen,S5,Yallop_AB,Guthe,strict,0,0,2,0619-03-21 0736-06-13
+1083,M3,Chichen,S5,Yallop_AB,Guthe,strict,1,0,2,0526-03-28 0554-09-12
+1083,M3,Chichen,S5,last_Odeh_A,figure,linear,0,0,0,
+1083,M3,Chichen,S5,last_Odeh_A,figure,strict,0,0,0,
+1083,M3,Chichen,S5,last_Odeh_A,Guthe,linear,1,0,1,0554-09-12
+1083,M3,Chichen,S5,last_Odeh_A,Guthe,strict,1,0,1,0554-09-12
+1083,M3,Chichen,S5,last_Odeh_AB,figure,linear,0,0,0,
+1083,M3,Chichen,S5,last_Odeh_AB,figure,strict,0,0,0,
+1083,M3,Chichen,S5,last_Odeh_AB,Guthe,linear,1,0,1,0554-09-12
+1083,M3,Chichen,S5,last_Odeh_AB,Guthe,strict,1,0,1,0554-09-12
+1083,M3,Chichen,S5,last_Yallop_A,figure,linear,0,0,0,
+1083,M3,Chichen,S5,last_Yallop_A,figure,strict,0,0,0,
+1083,M3,Chichen,S5,last_Yallop_A,Guthe,linear,1,0,1,0554-09-12
+1083,M3,Chichen,S5,last_Yallop_A,Guthe,strict,1,0,1,0554-09-12
+1083,M3,Chichen,S5,last_Yallop_AB,figure,linear,0,0,0,
+1083,M3,Chichen,S5,last_Yallop_AB,figure,strict,0,0,0,
+1083,M3,Chichen,S5,last_Yallop_AB,Guthe,linear,1,0,1,0554-09-12
+1083,M3,Chichen,S5,last_Yallop_AB,Guthe,strict,1,0,1,0554-09-12
+1083,M3,Chichen,S5,midnight,figure,linear,0,0,0,
+1083,M3,Chichen,S5,midnight,figure,strict,0,0,0,
+1083,M3,Chichen,S5,midnight,Guthe,linear,1,0,2,0526-03-28 0554-09-12
+1083,M3,Chichen,S5,midnight,Guthe,strict,1,0,2,0526-03-28 0554-09-12
+1083,M3,Chichen,S5,sunrise,figure,linear,0,0,0,
+1083,M3,Chichen,S5,sunrise,figure,strict,0,0,0,
+1083,M3,Chichen,S5,sunrise,Guthe,linear,1,0,1,0554-09-12
+1083,M3,Chichen,S5,sunrise,Guthe,strict,1,0,1,0554-09-12
+1083,M3,Chichen,S5,sunset,figure,linear,-1,0,0,
+1083,M3,Chichen,S5,sunset,figure,linear,0,0,0,
+1083,M3,Chichen,S5,sunset,figure,strict,-1,0,0,
+1083,M3,Chichen,S5,sunset,figure,strict,0,0,0,
+1083,M3,Chichen,S5,sunset,Guthe,linear,0,0,0,
+1083,M3,Chichen,S5,sunset,Guthe,strict,0,0,0,
+1083,M4,Chichen,S5,JL_absolute,figure,linear,0,0,0,
+1083,M4,Chichen,S5,JL_absolute,figure,strict,0,0,0,
+1083,M4,Chichen,S5,JL_absolute,Guthe,linear,0,0,3,0631-08-03 0736-06-13 1077-02-25
+1083,M4,Chichen,S5,JL_absolute,Guthe,strict,1,0,2,0554-09-12 0642-07-02
+1083,M4,Chichen,S5,JL_signed,figure,linear,0,0,0,
+1083,M4,Chichen,S5,JL_signed,figure,strict,0,0,0,
+1083,M4,Chichen,S5,JL_signed,Guthe,linear,1,0,4,0554-09-12 0642-07-02 0880-03-14 1043-06-09
+1083,M4,Chichen,S5,JL_signed,Guthe,strict,1,0,2,0554-09-12 0642-07-02
+1083,M4,all,NASA,NASA_UT,figure,linear,0,0,0,
+1083,M4,all,NASA,NASA_UT,figure,strict,0,0,0,
+1083,M4,all,NASA,NASA_UT,Guthe,linear,0,0,0,
+1083,M4,all,NASA,NASA_UT,Guthe,strict,0,0,0,
+1083,M4,Chichen,S5,Odeh_A,figure,linear,0,0,1,0968-01-02
+1083,M4,Chichen,S5,Odeh_A,figure,strict,0,0,1,0968-01-02
+1083,M4,Chichen,S5,Odeh_A,Guthe,linear,0,0,1,0631-08-03
+1083,M4,Chichen,S5,Odeh_A,Guthe,strict,0,0,2,0619-03-21 0631-08-03
+1083,M4,Chichen,S5,Odeh_AB,figure,linear,0,0,0,
+1083,M4,Chichen,S5,Odeh_AB,figure,strict,0,0,0,
+1083,M4,Chichen,S5,Odeh_AB,Guthe,linear,0,0,3,0631-08-03 0736-06-13 1077-02-25
+1083,M4,Chichen,S5,Odeh_AB,Guthe,strict,1,0,2,0554-09-12 0642-07-02
+1083,M4,Chichen,S5,Yallop_A,figure,linear,0,0,1,0968-01-02
+1083,M4,Chichen,S5,Yallop_A,figure,strict,0,0,1,0968-01-02
+1083,M4,Chichen,S5,Yallop_A,Guthe,linear,0,0,1,0631-08-03
+1083,M4,Chichen,S5,Yallop_A,Guthe,strict,0,0,2,0619-03-21 0631-08-03
+1083,M4,Chichen,S5,Yallop_AB,figure,linear,0,0,0,
+1083,M4,Chichen,S5,Yallop_AB,figure,strict,0,0,0,
+1083,M4,Chichen,S5,Yallop_AB,Guthe,linear,0,0,2,0631-08-03 0736-06-13
+1083,M4,Chichen,S5,Yallop_AB,Guthe,strict,1,0,2,0554-09-12 0642-07-02
+1083,M4,Chichen,S5,last_Odeh_A,figure,linear,0,0,0,
+1083,M4,Chichen,S5,last_Odeh_A,figure,strict,0,0,0,
+1083,M4,Chichen,S5,last_Odeh_A,Guthe,linear,1,0,2,0554-09-12 1043-06-09
+1083,M4,Chichen,S5,last_Odeh_A,Guthe,strict,1,0,1,0554-09-12
+1083,M4,Chichen,S5,last_Odeh_AB,figure,linear,0,0,0,
+1083,M4,Chichen,S5,last_Odeh_AB,figure,strict,0,0,0,
+1083,M4,Chichen,S5,last_Odeh_AB,Guthe,linear,1,0,3,0554-09-12 0642-07-02 1043-06-09
+1083,M4,Chichen,S5,last_Odeh_AB,Guthe,strict,1,0,2,0554-09-12 0642-07-02
+1083,M4,Chichen,S5,last_Yallop_A,figure,linear,0,0,0,
+1083,M4,Chichen,S5,last_Yallop_A,figure,strict,0,0,0,
+1083,M4,Chichen,S5,last_Yallop_A,Guthe,linear,1,0,2,0554-09-12 1043-06-09
+1083,M4,Chichen,S5,last_Yallop_A,Guthe,strict,1,0,1,0554-09-12
+1083,M4,Chichen,S5,last_Yallop_AB,figure,linear,0,0,0,
+1083,M4,Chichen,S5,last_Yallop_AB,figure,strict,0,0,0,
+1083,M4,Chichen,S5,last_Yallop_AB,Guthe,linear,1,0,3,0554-09-12 0642-07-02 1043-06-09
+1083,M4,Chichen,S5,last_Yallop_AB,Guthe,strict,1,0,2,0554-09-12 0642-07-02
+1083,M4,Chichen,S5,midnight,figure,linear,0,0,0,
+1083,M4,Chichen,S5,midnight,figure,strict,0,0,0,
+1083,M4,Chichen,S5,midnight,Guthe,linear,1,0,3,0554-09-12 0642-07-02 1043-06-09
+1083,M4,Chichen,S5,midnight,Guthe,strict,1,0,2,0554-09-12 0642-07-02
+1083,M4,Chichen,S5,sunrise,figure,linear,0,0,0,
+1083,M4,Chichen,S5,sunrise,figure,strict,0,0,0,
+1083,M4,Chichen,S5,sunrise,Guthe,linear,1,0,2,0554-09-12 1043-06-09
+1083,M4,Chichen,S5,sunrise,Guthe,strict,1,0,1,0554-09-12
+1083,M4,Chichen,S5,sunset,figure,linear,0,0,0,
+1083,M4,Chichen,S5,sunset,figure,strict,0,0,0,
+1083,M4,Chichen,S5,sunset,Guthe,linear,0,0,0,
+1083,M4,Chichen,S5,sunset,Guthe,strict,0,0,0,
+1083,M5,Chichen,S5,JL_absolute,figure,linear,0,0,0,
+1083,M5,Chichen,S5,JL_absolute,figure,strict,0,0,0,
+1083,M5,Chichen,S5,JL_absolute,Guthe,linear,0,0,4,0631-08-03 0736-06-13 0924-05-06 1064-04-19
+1083,M5,Chichen,S5,JL_absolute,Guthe,strict,1,0,1,0642-07-02
+1083,M5,Chichen,S5,JL_signed,figure,linear,0,0,0,
+1083,M5,Chichen,S5,JL_signed,figure,strict,0,0,0,
+1083,M5,Chichen,S5,JL_signed,Guthe,linear,1,0,4,0537-08-21 0642-07-02 0880-03-14 1043-06-09
+1083,M5,Chichen,S5,JL_signed,Guthe,strict,1,0,1,0642-07-02
+1083,M5,all,NASA,NASA_UT,figure,linear,0,0,0,
+1083,M5,all,NASA,NASA_UT,figure,strict,0,0,0,
+1083,M5,all,NASA,NASA_UT,Guthe,linear,0,0,2,0793-11-08 1064-04-19
+1083,M5,all,NASA,NASA_UT,Guthe,strict,0,0,0,
+1083,M5,Chichen,S5,Odeh_A,figure,linear,0,0,1,0968-01-02
+1083,M5,Chichen,S5,Odeh_A,figure,strict,0,0,1,0968-01-02
+1083,M5,Chichen,S5,Odeh_A,Guthe,linear,0,0,3,0631-08-03 0924-05-06 1064-04-19
+1083,M5,Chichen,S5,Odeh_A,Guthe,strict,0,0,3,0619-03-21 0631-08-03 0924-05-06
+1083,M5,Chichen,S5,Odeh_A,Guthe,strict,1,0,3,0584-08-11 0642-07-02 0968-01-02
+1083,M5,Chichen,S5,Odeh_AB,figure,linear,0,0,0,
+1083,M5,Chichen,S5,Odeh_AB,figure,strict,0,0,0,
+1083,M5,Chichen,S5,Odeh_AB,Guthe,linear,1,0,4,0537-08-21 0642-07-02 0880-03-14 1043-06-09
+1083,M5,Chichen,S5,Odeh_AB,Guthe,strict,1,0,1,0642-07-02
+1083,M5,Chichen,S5,Yallop_A,figure,linear,0,0,1,0968-01-02
+1083,M5,Chichen,S5,Yallop_A,figure,strict,0,0,1,0968-01-02
+1083,M5,Chichen,S5,Yallop_A,Guthe,linear,0,0,3,0631-08-03 0924-05-06 1064-04-19
+1083,M5,Chichen,S5,Yallop_A,Guthe,strict,0,0,3,0619-03-21 0631-08-03 0924-05-06
+1083,M5,Chichen,S5,Yallop_A,Guthe,strict,1,0,3,0584-08-11 0642-07-02 0968-01-02
+1083,M5,Chichen,S5,Yallop_AB,figure,linear,0,0,0,
+1083,M5,Chichen,S5,Yallop_AB,figure,strict,0,0,0,
+1083,M5,Chichen,S5,Yallop_AB,Guthe,linear,0,0,4,0631-08-03 0736-06-13 0924-05-06 1064-04-19
+1083,M5,Chichen,S5,Yallop_AB,Guthe,strict,1,0,1,0642-07-02
+1083,M5,Chichen,S5,last_Odeh_A,figure,linear,0,0,0,
+1083,M5,Chichen,S5,last_Odeh_A,figure,strict,0,0,0,
+1083,M5,Chichen,S5,last_Odeh_A,Guthe,linear,1,0,1,1043-06-09
+1083,M5,Chichen,S5,last_Odeh_A,Guthe,strict,1,0,0,
+1083,M5,Chichen,S5,last_Odeh_AB,figure,linear,0,0,0,
+1083,M5,Chichen,S5,last_Odeh_AB,figure,strict,0,0,0,
+1083,M5,Chichen,S5,last_Odeh_AB,Guthe,linear,1,0,3,0537-08-21 0642-07-02 1043-06-09
+1083,M5,Chichen,S5,last_Odeh_AB,Guthe,strict,1,0,1,0642-07-02
+1083,M5,Chichen,S5,last_Yallop_A,figure,linear,0,0,0,
+1083,M5,Chichen,S5,last_Yallop_A,figure,strict,0,0,0,
+1083,M5,Chichen,S5,last_Yallop_A,Guthe,linear,1,0,1,1043-06-09
+1083,M5,Chichen,S5,last_Yallop_A,Guthe,strict,1,0,0,
+1083,M5,Chichen,S5,last_Yallop_AB,figure,linear,0,0,0,
+1083,M5,Chichen,S5,last_Yallop_AB,figure,strict,0,0,0,
+1083,M5,Chichen,S5,last_Yallop_AB,Guthe,linear,1,0,3,0537-08-21 0642-07-02 1043-06-09
+1083,M5,Chichen,S5,last_Yallop_AB,Guthe,strict,1,0,1,0642-07-02
+1083,M5,Chichen,S5,midnight,figure,linear,0,0,0,
+1083,M5,Chichen,S5,midnight,figure,strict,0,0,0,
+1083,M5,Chichen,S5,midnight,Guthe,linear,1,0,3,0537-08-21 0642-07-02 1043-06-09
+1083,M5,Chichen,S5,midnight,Guthe,strict,1,0,1,0642-07-02
+1083,M5,Chichen,S5,sunrise,figure,linear,0,0,0,
+1083,M5,Chichen,S5,sunrise,figure,strict,0,0,0,
+1083,M5,Chichen,S5,sunrise,Guthe,linear,1,0,1,1043-06-09
+1083,M5,Chichen,S5,sunrise,Guthe,strict,1,0,0,
+1083,M5,Chichen,S5,sunset,figure,linear,0,0,0,
+1083,M5,Chichen,S5,sunset,figure,strict,0,0,0,
+1083,M5,Chichen,S5,sunset,Guthe,linear,0,0,2,0793-11-08 1064-04-19
+1083,M5,Chichen,S5,sunset,Guthe,strict,0,0,0,
+1116,M1,Chichen,S5,JL_absolute,figure,linear,-1,1,8,0490-08-31 0552-05-09 0554-09-12 0565-02-16 0662-11-16 0664-05-01 0856-01-11 1064-04-19
+1116,M1,Chichen,S5,JL_absolute,figure,linear,0,1,0,
+1116,M1,Chichen,S5,JL_absolute,figure,strict,-1,1,7,0490-08-31 0552-05-09 0554-09-12 0565-02-16 0577-07-01 0662-11-16 0664-05-01
+1116,M1,Chichen,S5,JL_absolute,figure,strict,0,1,0,
+1116,M1,Chichen,S5,JL_absolute,Guthe,linear,0,1,2,0490-08-31 0565-02-16
+1116,M1,Chichen,S5,JL_absolute,Guthe,linear,1,1,6,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 1035-11-02
+1116,M1,Chichen,S5,JL_absolute,Guthe,strict,0,1,3,0490-08-31 0565-02-16 0577-07-01
+1116,M1,Chichen,S5,JL_absolute,Guthe,strict,1,1,3,0634-06-01 0797-08-26 0826-02-10
+1116,M1,Chichen,S5,JL_signed,figure,linear,-1,1,10,0490-08-31 0552-05-09 0554-09-12 0565-02-16 0662-11-16 0664-05-01 0718-06-03 0777-04-12 0856-01-11 1064-04-19
+1116,M1,Chichen,S5,JL_signed,figure,linear,0,1,0,
+1116,M1,Chichen,S5,JL_signed,figure,strict,-1,1,10,0490-08-31 0552-05-09 0554-09-12 0565-02-16 0577-07-01 0662-11-16 0664-05-01 0765-11-17 0783-06-04 0877-05-16
+1116,M1,Chichen,S5,JL_signed,figure,strict,0,1,0,
+1116,M1,Chichen,S5,JL_signed,Guthe,linear,0,1,3,0490-08-31 0565-02-16 0777-04-12
+1116,M1,Chichen,S5,JL_signed,Guthe,linear,1,1,6,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 1035-11-02
+1116,M1,Chichen,S5,JL_signed,Guthe,strict,0,1,5,0490-08-31 0565-02-16 0577-07-01 0783-06-04 0877-05-16
+1116,M1,Chichen,S5,JL_signed,Guthe,strict,1,1,3,0634-06-01 0797-08-26 0826-02-10
+1116,M1,all,NASA,NASA_UT,figure,linear,-1,1,5,0565-02-16 0662-11-16 0664-05-01 0718-06-03 1064-04-19
+1116,M1,all,NASA,NASA_UT,figure,linear,0,1,0,
+1116,M1,all,NASA,NASA_UT,figure,strict,-1,1,4,0565-02-16 0577-07-01 0662-11-16 0664-05-01
+1116,M1,all,NASA,NASA_UT,figure,strict,0,1,0,
+1116,M1,all,NASA,NASA_UT,Guthe,linear,0,1,1,0565-02-16
+1116,M1,all,NASA,NASA_UT,Guthe,linear,1,1,7,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 0899-09-08 1035-11-02
+1116,M1,all,NASA,NASA_UT,Guthe,strict,0,1,2,0565-02-16 0577-07-01
+1116,M1,all,NASA,NASA_UT,Guthe,strict,1,1,4,0530-07-10 0634-06-01 0797-08-26 0826-02-10
+1116,M1,Chichen,S5,Odeh_A,figure,linear,-1,1,5,0565-02-16 0662-11-16 0664-05-01 0856-01-11 1064-04-19
+1116,M1,Chichen,S5,Odeh_A,figure,linear,0,1,2,1035-11-02 1043-06-09
+1116,M1,Chichen,S5,Odeh_A,figure,strict,-1,1,4,0565-02-16 0577-07-01 0662-11-16 0664-05-01
+1116,M1,Chichen,S5,Odeh_A,figure,strict,0,1,0,
+1116,M1,Chichen,S5,Odeh_A,Guthe,linear,0,1,2,0565-02-16 1035-11-02
+1116,M1,Chichen,S5,Odeh_A,Guthe,linear,1,1,8,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 0899-09-08 1035-11-02 1043-06-09
+1116,M1,Chichen,S5,Odeh_A,Guthe,strict,0,1,2,0565-02-16 0577-07-01
+1116,M1,Chichen,S5,Odeh_A,Guthe,strict,1,1,4,0530-07-10 0634-06-01 0797-08-26 0826-02-10
+1116,M1,Chichen,S5,Odeh_AB,figure,linear,-1,1,10,0490-08-31 0552-05-09 0554-09-12 0565-02-16 0662-11-16 0664-05-01 0718-06-03 0777-04-12 0856-01-11 1064-04-19
+1116,M1,Chichen,S5,Odeh_AB,figure,linear,0,1,0,
+1116,M1,Chichen,S5,Odeh_AB,figure,strict,-1,1,9,0490-08-31 0552-05-09 0554-09-12 0565-02-16 0577-07-01 0662-11-16 0664-05-01 0765-11-17 0783-06-04
+1116,M1,Chichen,S5,Odeh_AB,figure,strict,0,1,0,
+1116,M1,Chichen,S5,Odeh_AB,Guthe,linear,0,1,3,0490-08-31 0565-02-16 0777-04-12
+1116,M1,Chichen,S5,Odeh_AB,Guthe,linear,1,1,6,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 1035-11-02
+1116,M1,Chichen,S5,Odeh_AB,Guthe,strict,0,1,4,0490-08-31 0565-02-16 0577-07-01 0783-06-04
+1116,M1,Chichen,S5,Odeh_AB,Guthe,strict,1,1,3,0634-06-01 0797-08-26 0826-02-10
+1116,M1,Chichen,S5,Yallop_A,figure,linear,-1,1,5,0565-02-16 0662-11-16 0664-05-01 0856-01-11 1064-04-19
+1116,M1,Chichen,S5,Yallop_A,figure,linear,0,1,2,1035-11-02 1043-06-09
+1116,M1,Chichen,S5,Yallop_A,figure,strict,-1,1,4,0565-02-16 0577-07-01 0662-11-16 0664-05-01
+1116,M1,Chichen,S5,Yallop_A,figure,strict,0,1,0,
+1116,M1,Chichen,S5,Yallop_A,Guthe,linear,0,1,2,0565-02-16 1035-11-02
+1116,M1,Chichen,S5,Yallop_A,Guthe,linear,1,1,8,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 0899-09-08 1035-11-02 1043-06-09
+1116,M1,Chichen,S5,Yallop_A,Guthe,strict,0,1,2,0565-02-16 0577-07-01
+1116,M1,Chichen,S5,Yallop_A,Guthe,strict,1,1,4,0530-07-10 0634-06-01 0797-08-26 0826-02-10
+1116,M1,Chichen,S5,Yallop_AB,figure,linear,-1,1,6,0490-08-31 0565-02-16 0662-11-16 0664-05-01 0856-01-11 1064-04-19
+1116,M1,Chichen,S5,Yallop_AB,figure,linear,0,1,0,
+1116,M1,Chichen,S5,Yallop_AB,figure,strict,-1,1,5,0490-08-31 0565-02-16 0577-07-01 0662-11-16 0664-05-01
+1116,M1,Chichen,S5,Yallop_AB,figure,strict,0,1,0,
+1116,M1,Chichen,S5,Yallop_AB,Guthe,linear,0,1,2,0490-08-31 0565-02-16
+1116,M1,Chichen,S5,Yallop_AB,Guthe,linear,1,1,6,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 1035-11-02
+1116,M1,Chichen,S5,Yallop_AB,Guthe,strict,0,1,3,0490-08-31 0565-02-16 0577-07-01
+1116,M1,Chichen,S5,Yallop_AB,Guthe,strict,1,1,4,0530-07-10 0634-06-01 0797-08-26 0826-02-10
+1116,M1,Chichen,S5,last_Odeh_A,figure,linear,-1,1,1,1064-04-19
+1116,M1,Chichen,S5,last_Odeh_A,figure,linear,0,1,8,0500-08-11 0505-11-11 0696-08-03 0704-03-10 0797-08-26 0805-09-26 1035-11-02 1043-06-09
+1116,M1,Chichen,S5,last_Odeh_A,figure,strict,-1,1,0,
+1116,M1,Chichen,S5,last_Odeh_A,figure,strict,0,1,3,0696-08-03 0797-08-26 0805-09-26
+1116,M1,Chichen,S5,last_Odeh_A,Guthe,linear,-1,1,11,0490-08-31 0565-02-16 0650-02-06 0744-01-19 0761-02-09 0777-04-12 0847-12-11 0964-03-16 1064-04-19 1077-02-25 1079-07-01
+1116,M1,Chichen,S5,last_Odeh_A,Guthe,linear,0,1,3,0500-08-11 0797-08-26 1035-11-02
+1116,M1,Chichen,S5,last_Odeh_A,Guthe,strict,-1,1,9,0490-08-31 0565-02-16 0577-07-01 0650-02-06 0744-01-19 0783-06-04 0847-12-11 0877-05-16 0964-03-16
+1116,M1,Chichen,S5,last_Odeh_A,Guthe,strict,0,1,1,0797-08-26
+1116,M1,Chichen,S5,last_Odeh_AB,figure,linear,0,1,0,
+1116,M1,Chichen,S5,last_Odeh_AB,figure,strict,0,1,0,
+1116,M1,Chichen,S5,last_Odeh_AB,Guthe,linear,0,1,5,0490-08-31 0565-02-16 0650-02-06 0744-01-19 0761-02-09
+1116,M1,Chichen,S5,last_Odeh_AB,Guthe,linear,1,1,5,0500-08-11 0587-12-05 0797-08-26 0826-02-10 1035-11-02
+1116,M1,Chichen,S5,last_Odeh_AB,Guthe,strict,0,1,5,0490-08-31 0565-02-16 0577-07-01 0650-02-06 0744-01-19
+1116,M1,Chichen,S5,last_Odeh_AB,Guthe,strict,1,1,2,0797-08-26 0826-02-10
+1116,M1,Chichen,S5,last_Yallop_A,figure,linear,-1,1,1,1064-04-19
+1116,M1,Chichen,S5,last_Yallop_A,figure,linear,0,1,8,0500-08-11 0505-11-11 0696-08-03 0704-03-10 0797-08-26 0805-09-26 1035-11-02 1043-06-09
+1116,M1,Chichen,S5,last_Yallop_A,figure,strict,-1,1,0,
+1116,M1,Chichen,S5,last_Yallop_A,figure,strict,0,1,3,0696-08-03 0797-08-26 0805-09-26
+1116,M1,Chichen,S5,last_Yallop_A,Guthe,linear,-1,1,11,0490-08-31 0565-02-16 0650-02-06 0744-01-19 0761-02-09 0777-04-12 0847-12-11 0964-03-16 1064-04-19 1077-02-25 1079-07-01
+1116,M1,Chichen,S5,last_Yallop_A,Guthe,linear,0,1,3,0500-08-11 0797-08-26 1035-11-02
+1116,M1,Chichen,S5,last_Yallop_A,Guthe,strict,-1,1,9,0490-08-31 0565-02-16 0577-07-01 0650-02-06 0744-01-19 0783-06-04 0847-12-11 0877-05-16 0964-03-16
+1116,M1,Chichen,S5,last_Yallop_A,Guthe,strict,0,1,1,0797-08-26
+1116,M1,Chichen,S5,last_Yallop_AB,figure,linear,0,1,0,
+1116,M1,Chichen,S5,last_Yallop_AB,figure,strict,0,1,0,
+1116,M1,Chichen,S5,last_Yallop_AB,Guthe,linear,0,1,7,0490-08-31 0565-02-16 0650-02-06 0744-01-19 0761-02-09 0777-04-12 0847-12-11
+1116,M1,Chichen,S5,last_Yallop_AB,Guthe,linear,1,1,4,0500-08-11 0587-12-05 0797-08-26 1035-11-02
+1116,M1,Chichen,S5,last_Yallop_AB,Guthe,strict,0,1,7,0490-08-31 0565-02-16 0577-07-01 0650-02-06 0744-01-19 0783-06-04 0847-12-11
+1116,M1,Chichen,S5,last_Yallop_AB,Guthe,strict,1,1,1,0797-08-26
+1116,M1,Chichen,S5,midnight,figure,linear,-1,1,12,0552-05-09 0554-09-12 0565-02-16 0631-08-03 0635-11-15 0650-02-06 0662-11-16 0664-05-01 0718-06-03 0777-04-12 0856-01-11 1064-04-19
+1116,M1,Chichen,S5,midnight,figure,linear,0,1,0,
+1116,M1,Chichen,S5,midnight,figure,strict,-1,1,10,0552-05-09 0554-09-12 0565-02-16 0577-07-01 0631-08-03 0650-02-06 0662-11-16 0664-05-01 0765-11-17 0783-06-04
+1116,M1,Chichen,S5,midnight,figure,strict,0,1,0,
+1116,M1,Chichen,S5,midnight,Guthe,linear,0,1,3,0565-02-16 0650-02-06 0777-04-12
+1116,M1,Chichen,S5,midnight,Guthe,linear,1,1,5,0500-08-11 0587-12-05 0797-08-26 0826-02-10 1035-11-02
+1116,M1,Chichen,S5,midnight,Guthe,strict,0,1,4,0565-02-16 0577-07-01 0650-02-06 0783-06-04
+1116,M1,Chichen,S5,midnight,Guthe,strict,1,1,2,0797-08-26 0826-02-10
+1116,M1,Chichen,S5,sunrise,figure,linear,0,1,0,
+1116,M1,Chichen,S5,sunrise,figure,linear,1,1,10,0500-08-11 0505-11-11 0696-08-03 0704-03-10 0797-08-26 0805-09-26 0941-11-21 1035-11-02 1043-06-09 1076-03-07
+1116,M1,Chichen,S5,sunrise,figure,strict,0,1,0,
+1116,M1,Chichen,S5,sunrise,figure,strict,1,1,3,0696-08-03 0797-08-26 0805-09-26
+1116,M1,Chichen,S5,sunrise,Guthe,linear,0,1,8,0490-08-31 0565-02-16 0650-02-06 0744-01-19 0761-02-09 0777-04-12 0847-12-11 0964-03-16
+1116,M1,Chichen,S5,sunrise,Guthe,linear,1,1,3,0500-08-11 0797-08-26 1035-11-02
+1116,M1,Chichen,S5,sunrise,Guthe,strict,0,1,9,0490-08-31 0565-02-16 0577-07-01 0650-02-06 0744-01-19 0783-06-04 0847-12-11 0877-05-16 0964-03-16
+1116,M1,Chichen,S5,sunrise,Guthe,strict,1,1,1,0797-08-26
+1116,M1,Chichen,S5,sunset,figure,linear,-1,1,5,0565-02-16 0662-11-16 0664-05-01 0718-06-03 1064-04-19
+1116,M1,Chichen,S5,sunset,figure,linear,0,1,0,
+1116,M1,Chichen,S5,sunset,figure,strict,-1,1,4,0565-02-16 0577-07-01 0662-11-16 0664-05-01
+1116,M1,Chichen,S5,sunset,figure,strict,0,1,0,
+1116,M1,Chichen,S5,sunset,Guthe,linear,0,1,1,0565-02-16
+1116,M1,Chichen,S5,sunset,Guthe,linear,1,1,7,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 0899-09-08 1035-11-02
+1116,M1,Chichen,S5,sunset,Guthe,strict,0,1,2,0565-02-16 0577-07-01
+1116,M1,Chichen,S5,sunset,Guthe,strict,1,1,4,0530-07-10 0634-06-01 0797-08-26 0826-02-10
+1116,M2,Chichen,S5,JL_absolute,figure,linear,0,1,0,
+1116,M2,Chichen,S5,JL_absolute,figure,strict,0,1,0,
+1116,M2,Chichen,S5,JL_absolute,Guthe,linear,0,0,1,0565-02-16
+1116,M2,Chichen,S5,JL_absolute,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,JL_absolute,Guthe,strict,0,0,2,0565-02-16 0577-07-01
+1116,M2,Chichen,S5,JL_absolute,Guthe,strict,1,1,3,0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,JL_signed,figure,linear,0,1,0,
+1116,M2,Chichen,S5,JL_signed,figure,strict,0,1,0,
+1116,M2,Chichen,S5,JL_signed,Guthe,linear,0,0,3,0565-02-16 0736-06-13 0777-04-12
+1116,M2,Chichen,S5,JL_signed,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,JL_signed,Guthe,strict,1,1,3,0797-08-26 0826-02-10 0884-06-26
+1116,M2,all,NASA,NASA_UT,figure,linear,-1,1,7,0565-02-16 0662-11-16 0664-05-01 0718-06-03 0736-06-13 0744-01-19 1064-04-19
+1116,M2,all,NASA,NASA_UT,figure,linear,0,1,0,
+1116,M2,all,NASA,NASA_UT,figure,strict,-1,1,7,0565-02-16 0577-07-01 0619-03-21 0662-11-16 0664-05-01 0736-06-13 0744-01-19
+1116,M2,all,NASA,NASA_UT,figure,strict,0,1,0,
+1116,M2,all,NASA,NASA_UT,Guthe,linear,0,1,2,0565-02-16 0736-06-13
+1116,M2,all,NASA,NASA_UT,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,all,NASA,NASA_UT,Guthe,strict,0,1,3,0565-02-16 0577-07-01 0736-06-13
+1116,M2,all,NASA,NASA_UT,Guthe,strict,1,1,4,0530-07-10 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,Odeh_A,figure,linear,0,1,0,
+1116,M2,Chichen,S5,Odeh_A,figure,strict,0,1,0,
+1116,M2,Chichen,S5,Odeh_A,Guthe,linear,0,0,1,0565-02-16
+1116,M2,Chichen,S5,Odeh_A,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,Odeh_A,Guthe,strict,0,0,2,0565-02-16 0577-07-01
+1116,M2,Chichen,S5,Odeh_A,Guthe,strict,1,1,4,0530-07-10 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,Odeh_AB,figure,linear,0,1,0,
+1116,M2,Chichen,S5,Odeh_AB,figure,strict,0,1,0,
+1116,M2,Chichen,S5,Odeh_AB,Guthe,linear,0,0,3,0565-02-16 0736-06-13 0777-04-12
+1116,M2,Chichen,S5,Odeh_AB,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,Odeh_AB,Guthe,strict,1,1,3,0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,Yallop_A,figure,linear,0,1,0,
+1116,M2,Chichen,S5,Yallop_A,figure,strict,0,1,0,
+1116,M2,Chichen,S5,Yallop_A,Guthe,linear,0,0,1,0565-02-16
+1116,M2,Chichen,S5,Yallop_A,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,Yallop_A,Guthe,strict,0,0,2,0565-02-16 0577-07-01
+1116,M2,Chichen,S5,Yallop_A,Guthe,strict,1,1,4,0530-07-10 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,Yallop_AB,figure,linear,0,1,0,
+1116,M2,Chichen,S5,Yallop_AB,figure,strict,0,1,0,
+1116,M2,Chichen,S5,Yallop_AB,Guthe,linear,0,0,1,0565-02-16
+1116,M2,Chichen,S5,Yallop_AB,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,Yallop_AB,Guthe,strict,0,0,2,0565-02-16 0577-07-01
+1116,M2,Chichen,S5,Yallop_AB,Guthe,strict,1,1,4,0530-07-10 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,last_Odeh_A,figure,linear,-1,1,1,1064-04-19
+1116,M2,Chichen,S5,last_Odeh_A,figure,linear,0,1,5,0696-08-03 0704-03-10 0797-08-26 0805-09-26 0884-06-26
+1116,M2,Chichen,S5,last_Odeh_A,figure,strict,-1,1,0,
+1116,M2,Chichen,S5,last_Odeh_A,figure,strict,0,1,4,0696-08-03 0797-08-26 0805-09-26 0884-06-26
+1116,M2,Chichen,S5,last_Odeh_A,Guthe,linear,0,1,2,0797-08-26 0884-06-26
+1116,M2,Chichen,S5,last_Odeh_A,Guthe,strict,0,1,2,0797-08-26 0884-06-26
+1116,M2,Chichen,S5,last_Odeh_AB,figure,linear,0,1,0,
+1116,M2,Chichen,S5,last_Odeh_AB,figure,strict,0,1,0,
+1116,M2,Chichen,S5,last_Odeh_AB,Guthe,linear,0,0,3,0565-02-16 0650-02-06 0736-06-13
+1116,M2,Chichen,S5,last_Odeh_AB,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,last_Odeh_AB,Guthe,strict,1,1,3,0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,last_Yallop_A,figure,linear,-1,1,1,1064-04-19
+1116,M2,Chichen,S5,last_Yallop_A,figure,linear,0,1,5,0696-08-03 0704-03-10 0797-08-26 0805-09-26 0884-06-26
+1116,M2,Chichen,S5,last_Yallop_A,figure,strict,-1,1,0,
+1116,M2,Chichen,S5,last_Yallop_A,figure,strict,0,1,4,0696-08-03 0797-08-26 0805-09-26 0884-06-26
+1116,M2,Chichen,S5,last_Yallop_A,Guthe,linear,0,1,2,0797-08-26 0884-06-26
+1116,M2,Chichen,S5,last_Yallop_A,Guthe,strict,0,1,2,0797-08-26 0884-06-26
+1116,M2,Chichen,S5,last_Yallop_AB,figure,linear,0,1,0,
+1116,M2,Chichen,S5,last_Yallop_AB,figure,strict,0,1,0,
+1116,M2,Chichen,S5,last_Yallop_AB,Guthe,linear,1,1,3,0587-12-05 0797-08-26 0884-06-26
+1116,M2,Chichen,S5,last_Yallop_AB,Guthe,strict,1,1,2,0797-08-26 0884-06-26
+1116,M2,Chichen,S5,midnight,figure,linear,0,1,0,
+1116,M2,Chichen,S5,midnight,figure,strict,0,1,0,
+1116,M2,Chichen,S5,midnight,Guthe,linear,0,0,4,0565-02-16 0650-02-06 0736-06-13 0777-04-12
+1116,M2,Chichen,S5,midnight,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,midnight,Guthe,strict,1,1,3,0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,sunrise,figure,linear,0,1,0,
+1116,M2,Chichen,S5,sunrise,figure,strict,0,1,0,
+1116,M2,Chichen,S5,sunrise,Guthe,linear,1,1,2,0797-08-26 0884-06-26
+1116,M2,Chichen,S5,sunrise,Guthe,strict,1,1,2,0797-08-26 0884-06-26
+1116,M2,Chichen,S5,sunset,figure,linear,-1,1,7,0565-02-16 0662-11-16 0664-05-01 0718-06-03 0736-06-13 0744-01-19 1064-04-19
+1116,M2,Chichen,S5,sunset,figure,linear,0,1,0,
+1116,M2,Chichen,S5,sunset,figure,strict,-1,1,7,0565-02-16 0577-07-01 0619-03-21 0662-11-16 0664-05-01 0736-06-13 0744-01-19
+1116,M2,Chichen,S5,sunset,figure,strict,0,1,0,
+1116,M2,Chichen,S5,sunset,Guthe,linear,0,1,2,0565-02-16 0736-06-13
+1116,M2,Chichen,S5,sunset,Guthe,linear,1,1,4,0587-12-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,Chichen,S5,sunset,Guthe,strict,0,1,3,0565-02-16 0577-07-01 0736-06-13
+1116,M2,Chichen,S5,sunset,Guthe,strict,1,1,4,0530-07-10 0797-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,JL_absolute,figure,linear,0,1,0,
+1116,M3,Chichen,S5,JL_absolute,figure,strict,0,1,0,
+1116,M3,Chichen,S5,JL_absolute,Guthe,linear,0,0,1,0565-02-16
+1116,M3,Chichen,S5,JL_absolute,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,JL_absolute,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,Chichen,S5,JL_signed,figure,linear,0,1,0,
+1116,M3,Chichen,S5,JL_signed,figure,strict,0,1,0,
+1116,M3,Chichen,S5,JL_signed,Guthe,linear,0,0,4,0565-02-16 0631-08-03 0635-11-15 0736-06-13
+1116,M3,Chichen,S5,JL_signed,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,JL_signed,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,all,NASA,NASA_UT,figure,linear,-1,1,11,0511-01-15 0515-04-29 0565-02-16 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0718-06-03 0736-06-13 0744-01-19 1064-04-19
+1116,M3,all,NASA,NASA_UT,figure,linear,0,1,0,
+1116,M3,all,NASA,NASA_UT,figure,strict,-1,1,10,0515-04-29 0565-02-16 0577-07-01 0619-03-21 0631-08-03 0662-11-16 0664-05-01 0736-06-13 0744-01-19 0765-11-17
+1116,M3,all,NASA,NASA_UT,figure,strict,0,1,0,
+1116,M3,all,NASA,NASA_UT,Guthe,linear,0,1,4,0565-02-16 0631-08-03 0635-11-15 0736-06-13
+1116,M3,all,NASA,NASA_UT,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,all,NASA,NASA_UT,Guthe,strict,0,1,5,0565-02-16 0577-07-01 0631-08-03 0736-06-13 0765-11-17
+1116,M3,all,NASA,NASA_UT,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,Chichen,S5,Odeh_A,figure,linear,0,1,0,
+1116,M3,Chichen,S5,Odeh_A,figure,strict,0,1,0,
+1116,M3,Chichen,S5,Odeh_A,Guthe,linear,0,0,1,0565-02-16
+1116,M3,Chichen,S5,Odeh_A,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,Odeh_A,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,Chichen,S5,Odeh_AB,figure,linear,0,1,0,
+1116,M3,Chichen,S5,Odeh_AB,figure,strict,0,1,0,
+1116,M3,Chichen,S5,Odeh_AB,Guthe,linear,0,0,4,0565-02-16 0631-08-03 0635-11-15 0736-06-13
+1116,M3,Chichen,S5,Odeh_AB,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,Odeh_AB,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,Chichen,S5,Yallop_A,figure,linear,0,1,0,
+1116,M3,Chichen,S5,Yallop_A,figure,strict,0,1,0,
+1116,M3,Chichen,S5,Yallop_A,Guthe,linear,0,0,1,0565-02-16
+1116,M3,Chichen,S5,Yallop_A,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,Yallop_A,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,Chichen,S5,Yallop_AB,figure,linear,0,1,0,
+1116,M3,Chichen,S5,Yallop_AB,figure,strict,0,1,0,
+1116,M3,Chichen,S5,Yallop_AB,Guthe,linear,0,0,1,0565-02-16
+1116,M3,Chichen,S5,Yallop_AB,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,Yallop_AB,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,Chichen,S5,last_Odeh_A,figure,linear,-1,1,1,1064-04-19
+1116,M3,Chichen,S5,last_Odeh_A,figure,linear,0,1,6,0696-08-03 0704-03-10 0778-08-26 0797-08-26 0805-09-26 0884-06-26
+1116,M3,Chichen,S5,last_Odeh_A,figure,strict,-1,1,0,
+1116,M3,Chichen,S5,last_Odeh_A,figure,strict,0,1,5,0696-08-03 0783-06-04 0797-08-26 0805-09-26 0884-06-26
+1116,M3,Chichen,S5,last_Odeh_A,Guthe,linear,0,1,2,0778-08-26 0884-06-26
+1116,M3,Chichen,S5,last_Odeh_A,Guthe,strict,0,1,1,0884-06-26
+1116,M3,Chichen,S5,last_Odeh_AB,figure,linear,0,1,0,
+1116,M3,Chichen,S5,last_Odeh_AB,figure,strict,0,1,0,
+1116,M3,Chichen,S5,last_Odeh_AB,Guthe,linear,0,0,4,0565-02-16 0631-08-03 0635-11-15 0736-06-13
+1116,M3,Chichen,S5,last_Odeh_AB,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,last_Odeh_AB,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,Chichen,S5,last_Yallop_A,figure,linear,-1,1,1,1064-04-19
+1116,M3,Chichen,S5,last_Yallop_A,figure,linear,0,1,6,0696-08-03 0704-03-10 0778-08-26 0797-08-26 0805-09-26 0884-06-26
+1116,M3,Chichen,S5,last_Yallop_A,figure,strict,-1,1,0,
+1116,M3,Chichen,S5,last_Yallop_A,figure,strict,0,1,5,0696-08-03 0783-06-04 0797-08-26 0805-09-26 0884-06-26
+1116,M3,Chichen,S5,last_Yallop_A,Guthe,linear,0,1,2,0778-08-26 0884-06-26
+1116,M3,Chichen,S5,last_Yallop_A,Guthe,strict,0,1,1,0884-06-26
+1116,M3,Chichen,S5,last_Yallop_AB,figure,linear,0,1,0,
+1116,M3,Chichen,S5,last_Yallop_AB,figure,strict,0,1,0,
+1116,M3,Chichen,S5,last_Yallop_AB,Guthe,linear,1,1,3,0587-12-05 0778-08-26 0884-06-26
+1116,M3,Chichen,S5,last_Yallop_AB,Guthe,strict,1,1,1,0884-06-26
+1116,M3,Chichen,S5,midnight,figure,linear,0,1,0,
+1116,M3,Chichen,S5,midnight,figure,strict,0,1,0,
+1116,M3,Chichen,S5,midnight,Guthe,linear,0,0,4,0565-02-16 0631-08-03 0635-11-15 0736-06-13
+1116,M3,Chichen,S5,midnight,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,midnight,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M3,Chichen,S5,sunrise,figure,linear,0,1,0,
+1116,M3,Chichen,S5,sunrise,figure,strict,0,1,0,
+1116,M3,Chichen,S5,sunrise,Guthe,linear,1,1,2,0778-08-26 0884-06-26
+1116,M3,Chichen,S5,sunrise,Guthe,strict,1,1,1,0884-06-26
+1116,M3,Chichen,S5,sunset,figure,linear,-1,1,11,0511-01-15 0515-04-29 0565-02-16 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0718-06-03 0736-06-13 0744-01-19 1064-04-19
+1116,M3,Chichen,S5,sunset,figure,linear,0,1,0,
+1116,M3,Chichen,S5,sunset,figure,strict,-1,1,10,0515-04-29 0565-02-16 0577-07-01 0619-03-21 0631-08-03 0662-11-16 0664-05-01 0736-06-13 0744-01-19 0765-11-17
+1116,M3,Chichen,S5,sunset,figure,strict,0,1,0,
+1116,M3,Chichen,S5,sunset,Guthe,linear,0,1,4,0565-02-16 0631-08-03 0635-11-15 0736-06-13
+1116,M3,Chichen,S5,sunset,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,Chichen,S5,sunset,Guthe,strict,0,1,5,0565-02-16 0577-07-01 0631-08-03 0736-06-13 0765-11-17
+1116,M3,Chichen,S5,sunset,Guthe,strict,1,1,2,0826-02-10 0884-06-26
+1116,M4,Chichen,S5,JL_absolute,figure,linear,0,1,1,1064-04-19
+1116,M4,Chichen,S5,JL_absolute,figure,strict,0,1,0,
+1116,M4,Chichen,S5,JL_absolute,Guthe,linear,0,0,5,0565-02-16 0662-11-16 0664-05-01 1064-04-19 1065-10-02
+1116,M4,Chichen,S5,JL_absolute,Guthe,linear,1,1,6,0587-12-05 0778-08-26 0805-09-26 0884-06-26 1064-04-19 1076-03-07
+1116,M4,Chichen,S5,JL_absolute,Guthe,strict,1,1,2,0805-09-26 0884-06-26
+1116,M4,Chichen,S5,JL_signed,figure,linear,0,1,1,1064-04-19
+1116,M4,Chichen,S5,JL_signed,figure,strict,0,1,0,
+1116,M4,Chichen,S5,JL_signed,Guthe,linear,1,1,5,0587-12-05 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M4,Chichen,S5,JL_signed,Guthe,strict,1,1,1,0884-06-26
+1116,M4,all,NASA,NASA_UT,figure,linear,-1,1,11,0511-01-15 0515-04-29 0565-02-16 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0718-06-03 0736-06-13 0744-01-19 1064-04-19
+1116,M4,all,NASA,NASA_UT,figure,linear,0,1,0,
+1116,M4,all,NASA,NASA_UT,figure,strict,-1,1,10,0515-04-29 0565-02-16 0577-07-01 0619-03-21 0631-08-03 0662-11-16 0664-05-01 0736-06-13 0744-01-19 0765-11-17
+1116,M4,all,NASA,NASA_UT,figure,strict,0,1,0,
+1116,M4,all,NASA,NASA_UT,Guthe,linear,0,1,7,0565-02-16 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0736-06-13 1064-04-19
+1116,M4,all,NASA,NASA_UT,Guthe,linear,1,1,6,0587-12-05 0778-08-26 0805-09-26 0884-06-26 0941-11-21 1076-03-07
+1116,M4,all,NASA,NASA_UT,Guthe,strict,0,1,7,0565-02-16 0577-07-01 0631-08-03 0662-11-16 0664-05-01 0736-06-13 0765-11-17
+1116,M4,all,NASA,NASA_UT,Guthe,strict,1,1,2,0805-09-26 0884-06-26
+1116,M4,Chichen,S5,Odeh_A,figure,linear,0,1,0,
+1116,M4,Chichen,S5,Odeh_A,figure,strict,0,1,0,
+1116,M4,Chichen,S5,Odeh_A,Guthe,linear,0,0,4,0565-02-16 0662-11-16 0664-05-01 1064-04-19
+1116,M4,Chichen,S5,Odeh_A,Guthe,linear,1,1,5,0587-12-05 0778-08-26 0805-09-26 0884-06-26 1076-03-07
+1116,M4,Chichen,S5,Odeh_A,Guthe,strict,1,1,2,0805-09-26 0884-06-26
+1116,M4,Chichen,S5,Odeh_AB,figure,linear,0,1,1,1064-04-19
+1116,M4,Chichen,S5,Odeh_AB,figure,strict,0,1,0,
+1116,M4,Chichen,S5,Odeh_AB,Guthe,linear,1,1,5,0587-12-05 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M4,Chichen,S5,Odeh_AB,Guthe,strict,1,1,1,0884-06-26
+1116,M4,Chichen,S5,Yallop_A,figure,linear,0,1,0,
+1116,M4,Chichen,S5,Yallop_A,figure,strict,0,1,0,
+1116,M4,Chichen,S5,Yallop_A,Guthe,linear,0,0,4,0565-02-16 0662-11-16 0664-05-01 1064-04-19
+1116,M4,Chichen,S5,Yallop_A,Guthe,linear,1,1,5,0587-12-05 0778-08-26 0805-09-26 0884-06-26 1076-03-07
+1116,M4,Chichen,S5,Yallop_A,Guthe,strict,1,1,2,0805-09-26 0884-06-26
+1116,M4,Chichen,S5,Yallop_AB,figure,linear,0,1,0,
+1116,M4,Chichen,S5,Yallop_AB,figure,strict,0,1,0,
+1116,M4,Chichen,S5,Yallop_AB,Guthe,linear,0,0,4,0565-02-16 0662-11-16 0664-05-01 1064-04-19
+1116,M4,Chichen,S5,Yallop_AB,Guthe,linear,1,1,5,0587-12-05 0778-08-26 0805-09-26 0884-06-26 1076-03-07
+1116,M4,Chichen,S5,Yallop_AB,Guthe,strict,1,1,2,0805-09-26 0884-06-26
+1116,M4,Chichen,S5,last_Odeh_A,figure,linear,-1,1,1,1064-04-19
+1116,M4,Chichen,S5,last_Odeh_A,figure,strict,-1,1,0,
+1116,M4,Chichen,S5,last_Odeh_A,Guthe,linear,0,1,4,0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M4,Chichen,S5,last_Odeh_A,Guthe,strict,0,1,1,0884-06-26
+1116,M4,Chichen,S5,last_Odeh_AB,figure,linear,0,1,1,1064-04-19
+1116,M4,Chichen,S5,last_Odeh_AB,figure,strict,0,1,0,
+1116,M4,Chichen,S5,last_Odeh_AB,Guthe,linear,1,1,5,0587-12-05 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M4,Chichen,S5,last_Odeh_AB,Guthe,strict,1,1,1,0884-06-26
+1116,M4,Chichen,S5,last_Yallop_A,figure,linear,-1,1,1,1064-04-19
+1116,M4,Chichen,S5,last_Yallop_A,figure,strict,-1,1,0,
+1116,M4,Chichen,S5,last_Yallop_A,Guthe,linear,0,1,4,0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M4,Chichen,S5,last_Yallop_A,Guthe,strict,0,1,1,0884-06-26
+1116,M4,Chichen,S5,last_Yallop_AB,figure,linear,0,1,1,1064-04-19
+1116,M4,Chichen,S5,last_Yallop_AB,figure,strict,0,1,0,
+1116,M4,Chichen,S5,last_Yallop_AB,Guthe,linear,1,1,5,0587-12-05 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M4,Chichen,S5,last_Yallop_AB,Guthe,strict,1,1,1,0884-06-26
+1116,M4,Chichen,S5,midnight,figure,linear,0,1,0,
+1116,M4,Chichen,S5,midnight,figure,strict,0,1,0,
+1116,M4,Chichen,S5,midnight,Guthe,linear,1,1,4,0587-12-05 0778-08-26 0884-06-26 1076-03-07
+1116,M4,Chichen,S5,midnight,Guthe,strict,1,1,1,0884-06-26
+1116,M4,Chichen,S5,sunrise,figure,linear,0,1,1,1064-04-19
+1116,M4,Chichen,S5,sunrise,figure,strict,0,1,0,
+1116,M4,Chichen,S5,sunrise,Guthe,linear,1,1,4,0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M4,Chichen,S5,sunrise,Guthe,strict,1,1,1,0884-06-26
+1116,M4,Chichen,S5,sunset,figure,linear,-1,1,11,0511-01-15 0515-04-29 0565-02-16 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0718-06-03 0736-06-13 0744-01-19 1064-04-19
+1116,M4,Chichen,S5,sunset,figure,linear,0,1,0,
+1116,M4,Chichen,S5,sunset,figure,strict,-1,1,10,0515-04-29 0565-02-16 0577-07-01 0619-03-21 0631-08-03 0662-11-16 0664-05-01 0736-06-13 0744-01-19 0765-11-17
+1116,M4,Chichen,S5,sunset,figure,strict,0,1,0,
+1116,M4,Chichen,S5,sunset,Guthe,linear,0,1,7,0565-02-16 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0736-06-13 1064-04-19
+1116,M4,Chichen,S5,sunset,Guthe,linear,1,1,6,0587-12-05 0778-08-26 0805-09-26 0884-06-26 0941-11-21 1076-03-07
+1116,M4,Chichen,S5,sunset,Guthe,strict,0,1,7,0565-02-16 0577-07-01 0631-08-03 0662-11-16 0664-05-01 0736-06-13 0765-11-17
+1116,M4,Chichen,S5,sunset,Guthe,strict,1,1,2,0805-09-26 0884-06-26
+1116,M5,Chichen,S5,JL_absolute,figure,linear,0,0,2,0713-03-01 1064-04-19
+1116,M5,Chichen,S5,JL_absolute,figure,strict,0,0,0,
+1116,M5,Chichen,S5,JL_absolute,Guthe,linear,0,0,5,0662-11-16 0664-05-01 0713-03-01 1064-04-19 1065-10-02
+1116,M5,Chichen,S5,JL_absolute,Guthe,strict,1,0,3,0568-12-04 0805-09-26 0884-06-26
+1116,M5,Chichen,S5,JL_signed,figure,linear,0,0,2,0713-03-01 1064-04-19
+1116,M5,Chichen,S5,JL_signed,figure,strict,0,0,0,
+1116,M5,Chichen,S5,JL_signed,Guthe,linear,1,0,5,0713-03-01 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M5,Chichen,S5,JL_signed,Guthe,strict,1,0,1,0884-06-26
+1116,M5,all,NASA,NASA_UT,figure,linear,-1,1,12,0511-01-15 0515-04-29 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0707-01-08 0713-03-01 0718-06-03 0736-06-13 0744-01-19 1064-04-19
+1116,M5,all,NASA,NASA_UT,figure,linear,0,0,1,0713-03-01
+1116,M5,all,NASA,NASA_UT,figure,strict,-1,1,8,0515-04-29 0619-03-21 0631-08-03 0662-11-16 0664-05-01 0736-06-13 0744-01-19 0765-11-17
+1116,M5,all,NASA,NASA_UT,figure,strict,0,0,0,
+1116,M5,all,NASA,NASA_UT,Guthe,linear,0,1,7,0631-08-03 0635-11-15 0662-11-16 0664-05-01 0713-03-01 0736-06-13 1064-04-19
+1116,M5,all,NASA,NASA_UT,Guthe,linear,1,0,7,0568-12-04 0713-03-01 0778-08-26 0805-09-26 0884-06-26 0941-11-21 1076-03-07
+1116,M5,all,NASA,NASA_UT,Guthe,strict,0,1,5,0631-08-03 0662-11-16 0664-05-01 0736-06-13 0765-11-17
+1116,M5,all,NASA,NASA_UT,Guthe,strict,1,0,3,0568-12-04 0805-09-26 0884-06-26
+1116,M5,Chichen,S5,Odeh_A,figure,linear,0,0,1,0713-03-01
+1116,M5,Chichen,S5,Odeh_A,figure,strict,0,0,0,
+1116,M5,Chichen,S5,Odeh_A,Guthe,linear,0,0,4,0662-11-16 0664-05-01 0713-03-01 1064-04-19
+1116,M5,Chichen,S5,Odeh_A,Guthe,strict,0,0,3,0662-11-16 0664-05-01 0765-11-17
+1116,M5,Chichen,S5,Odeh_A,Guthe,strict,1,0,3,0568-12-04 0805-09-26 0884-06-26
+1116,M5,Chichen,S5,Odeh_AB,figure,linear,0,0,2,0713-03-01 1064-04-19
+1116,M5,Chichen,S5,Odeh_AB,figure,strict,0,0,0,
+1116,M5,Chichen,S5,Odeh_AB,Guthe,linear,1,0,5,0713-03-01 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M5,Chichen,S5,Odeh_AB,Guthe,strict,1,0,1,0884-06-26
+1116,M5,Chichen,S5,Yallop_A,figure,linear,0,0,1,0713-03-01
+1116,M5,Chichen,S5,Yallop_A,figure,strict,0,0,0,
+1116,M5,Chichen,S5,Yallop_A,Guthe,linear,0,0,4,0662-11-16 0664-05-01 0713-03-01 1064-04-19
+1116,M5,Chichen,S5,Yallop_A,Guthe,strict,0,0,3,0662-11-16 0664-05-01 0765-11-17
+1116,M5,Chichen,S5,Yallop_A,Guthe,strict,1,0,3,0568-12-04 0805-09-26 0884-06-26
+1116,M5,Chichen,S5,Yallop_AB,figure,linear,0,0,1,0713-03-01
+1116,M5,Chichen,S5,Yallop_AB,figure,strict,0,0,0,
+1116,M5,Chichen,S5,Yallop_AB,Guthe,linear,0,0,4,0662-11-16 0664-05-01 0713-03-01 1064-04-19
+1116,M5,Chichen,S5,Yallop_AB,Guthe,strict,0,0,3,0662-11-16 0664-05-01 0765-11-17
+1116,M5,Chichen,S5,Yallop_AB,Guthe,strict,1,0,3,0568-12-04 0805-09-26 0884-06-26
+1116,M5,Chichen,S5,last_Odeh_A,figure,linear,-1,0,2,0713-03-01 1064-04-19
+1116,M5,Chichen,S5,last_Odeh_A,figure,strict,-1,0,0,
+1116,M5,Chichen,S5,last_Odeh_A,Guthe,linear,0,0,5,0713-03-01 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M5,Chichen,S5,last_Odeh_A,Guthe,strict,0,0,1,0884-06-26
+1116,M5,Chichen,S5,last_Odeh_AB,figure,linear,0,0,2,0713-03-01 1064-04-19
+1116,M5,Chichen,S5,last_Odeh_AB,figure,strict,0,0,0,
+1116,M5,Chichen,S5,last_Odeh_AB,Guthe,linear,1,0,5,0713-03-01 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M5,Chichen,S5,last_Odeh_AB,Guthe,strict,1,0,1,0884-06-26
+1116,M5,Chichen,S5,last_Yallop_A,figure,linear,-1,0,2,0713-03-01 1064-04-19
+1116,M5,Chichen,S5,last_Yallop_A,figure,strict,-1,0,0,
+1116,M5,Chichen,S5,last_Yallop_A,Guthe,linear,0,0,5,0713-03-01 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M5,Chichen,S5,last_Yallop_A,Guthe,strict,0,0,1,0884-06-26
+1116,M5,Chichen,S5,last_Yallop_AB,figure,linear,0,0,2,0713-03-01 1064-04-19
+1116,M5,Chichen,S5,last_Yallop_AB,figure,strict,0,0,0,
+1116,M5,Chichen,S5,last_Yallop_AB,Guthe,linear,1,0,5,0713-03-01 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M5,Chichen,S5,last_Yallop_AB,Guthe,strict,1,0,1,0884-06-26
+1116,M5,Chichen,S5,midnight,figure,linear,0,0,1,0713-03-01
+1116,M5,Chichen,S5,midnight,figure,strict,0,0,0,
+1116,M5,Chichen,S5,midnight,Guthe,linear,1,0,4,0713-03-01 0778-08-26 0884-06-26 1076-03-07
+1116,M5,Chichen,S5,midnight,Guthe,strict,1,0,1,0884-06-26
+1116,M5,Chichen,S5,sunrise,figure,linear,0,0,2,0713-03-01 1064-04-19
+1116,M5,Chichen,S5,sunrise,figure,strict,0,0,0,
+1116,M5,Chichen,S5,sunrise,Guthe,linear,1,0,5,0713-03-01 0778-08-26 0884-06-26 1064-04-19 1076-03-07
+1116,M5,Chichen,S5,sunrise,Guthe,strict,1,0,1,0884-06-26
+1116,M5,Chichen,S5,sunset,figure,linear,-1,1,12,0511-01-15 0515-04-29 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0707-01-08 0713-03-01 0718-06-03 0736-06-13 0744-01-19 1064-04-19
+1116,M5,Chichen,S5,sunset,figure,linear,0,0,1,0713-03-01
+1116,M5,Chichen,S5,sunset,figure,strict,-1,1,8,0515-04-29 0619-03-21 0631-08-03 0662-11-16 0664-05-01 0736-06-13 0744-01-19 0765-11-17
+1116,M5,Chichen,S5,sunset,figure,strict,0,0,0,
+1116,M5,Chichen,S5,sunset,Guthe,linear,0,1,7,0631-08-03 0635-11-15 0662-11-16 0664-05-01 0713-03-01 0736-06-13 1064-04-19
+1116,M5,Chichen,S5,sunset,Guthe,linear,1,0,7,0568-12-04 0713-03-01 0778-08-26 0805-09-26 0884-06-26 0941-11-21 1076-03-07
+1116,M5,Chichen,S5,sunset,Guthe,strict,0,1,5,0631-08-03 0662-11-16 0664-05-01 0736-06-13 0765-11-17
+1116,M5,Chichen,S5,sunset,Guthe,strict,1,0,3,0568-12-04 0805-09-26 0884-06-26
+1083,M1,all,fixed,literal,figure,linear,2,0,19,0490-08-31 0500-08-11 0502-01-24 0511-01-15 0515-04-29 0552-05-09 0565-02-16 0880-03-14 0934-04-16 0968-01-02 1003-07-31 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1065-10-02 1076-03-07 1079-07-01
+1083,M1,all,fixed,literal,figure,strict,2,0,11,0490-08-31 0502-01-24 0515-04-29 0552-05-09 0565-02-16 0619-03-21 0934-04-16 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M1,all,fixed,literal,Guthe,linear,2,0,18,0490-08-31 0500-08-11 0502-01-24 0505-11-11 0511-01-15 0515-04-29 0537-08-21 0552-05-09 0565-02-16 0587-12-05 0621-08-23 0623-01-06 0635-11-15 0650-02-06 0664-05-01 1003-07-31 1035-11-02 1043-06-09
+1083,M1,all,fixed,literal,Guthe,linear,3,0,18,0502-01-24 0511-01-15 0515-04-29 0565-02-16 0880-03-14 0899-09-08 0934-04-16 0968-01-02 1003-07-31 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1064-04-19 1065-10-02 1076-03-07 1079-07-01
+1083,M1,all,fixed,literal,Guthe,strict,3,0,9,0502-01-24 0515-04-29 0565-02-16 0619-03-21 0934-04-16 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M1,all,fixed,rounded,figure,linear,0,0,0,
+1083,M1,all,fixed,rounded,figure,strict,0,0,0,
+1083,M1,all,fixed,rounded,Guthe,linear,0,0,2,0856-01-11 1077-02-25
+1083,M1,all,fixed,rounded,Guthe,strict,0,0,1,0619-03-21
+1083,M2,all,fixed,literal,figure,linear,2,0,18,0490-08-31 0500-08-11 0502-01-24 0511-01-15 0515-04-29 0552-05-09 0565-02-16 0880-03-14 0934-04-16 0968-01-02 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1065-10-02 1076-03-07 1079-07-01
+1083,M2,all,fixed,literal,figure,strict,2,0,12,0490-08-31 0502-01-24 0515-04-29 0552-05-09 0565-02-16 0577-07-01 0619-03-21 0934-04-16 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M2,all,fixed,literal,figure,strict,3,0,12,0797-08-26 0805-09-26 0830-05-25 0859-10-29 0884-06-26 0931-06-18 0934-04-16 0964-03-16 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M2,all,fixed,literal,Guthe,linear,3,0,17,0502-01-24 0511-01-15 0515-04-29 0565-02-16 0880-03-14 0899-09-08 0934-04-16 0968-01-02 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1064-04-19 1065-10-02 1076-03-07 1079-07-01
+1083,M2,all,fixed,literal,Guthe,strict,3,0,9,0502-01-24 0515-04-29 0565-02-16 0619-03-21 0934-04-16 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M2,all,fixed,rounded,figure,linear,0,0,0,
+1083,M2,all,fixed,rounded,figure,strict,0,0,0,
+1083,M2,all,fixed,rounded,Guthe,linear,0,0,1,1077-02-25
+1083,M2,all,fixed,rounded,Guthe,strict,0,0,1,0619-03-21
+1083,M3,all,fixed,literal,figure,linear,2,0,17,0490-08-31 0500-08-11 0502-01-24 0511-01-15 0515-04-29 0552-05-09 0565-02-16 0608-10-14 0934-04-16 0968-01-02 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1065-10-02 1076-03-07 1079-07-01
+1083,M3,all,fixed,literal,figure,strict,2,0,12,0490-08-31 0502-01-24 0515-04-29 0552-05-09 0565-02-16 0577-07-01 0608-10-14 0619-03-21 0934-04-16 0968-01-02 1050-01-25 1065-10-02
+1083,M3,all,fixed,literal,figure,strict,3,0,12,0797-08-26 0805-09-26 0830-05-25 0859-10-29 0884-06-26 0931-06-18 0934-04-16 0964-03-16 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M3,all,fixed,literal,Guthe,linear,3,0,16,0502-01-24 0511-01-15 0515-04-29 0565-02-16 0880-03-14 0934-04-16 0968-01-02 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1064-04-19 1065-10-02 1076-03-07 1079-07-01
+1083,M3,all,fixed,literal,Guthe,strict,3,0,9,0502-01-24 0515-04-29 0565-02-16 0619-03-21 0934-04-16 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M3,all,fixed,rounded,figure,linear,0,0,0,
+1083,M3,all,fixed,rounded,figure,strict,-1,0,0,
+1083,M3,all,fixed,rounded,figure,strict,0,0,0,
+1083,M3,all,fixed,rounded,Guthe,linear,0,0,1,1077-02-25
+1083,M3,all,fixed,rounded,Guthe,strict,0,0,0,
+1083,M4,all,fixed,literal,figure,linear,2,0,18,0490-08-31 0500-08-11 0502-01-24 0505-11-11 0511-01-15 0515-04-29 0552-05-09 0565-02-16 0608-10-14 0631-08-03 0635-11-15 0968-01-02 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1076-03-07 1079-07-01
+1083,M4,all,fixed,literal,figure,strict,3,0,10,0502-01-24 0805-09-26 0830-05-25 0859-10-29 0884-06-26 0964-03-16 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M4,all,fixed,literal,Guthe,linear,3,0,16,0490-08-31 0500-08-11 0502-01-24 0511-01-15 0515-04-29 0565-02-16 0631-08-03 0880-03-14 0968-01-02 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1076-03-07 1079-07-01
+1083,M4,all,fixed,literal,Guthe,strict,3,0,9,0490-08-31 0502-01-24 0515-04-29 0565-02-16 0619-03-21 0631-08-03 0968-01-02 1011-08-31 1050-01-25
+1083,M4,all,fixed,rounded,figure,linear,0,0,0,
+1083,M4,all,fixed,rounded,figure,strict,-1,0,0,
+1083,M4,all,fixed,rounded,figure,strict,0,0,0,
+1083,M4,all,fixed,rounded,Guthe,linear,0,0,1,1077-02-25
+1083,M4,all,fixed,rounded,Guthe,strict,0,0,0,
+1083,M5,all,fixed,literal,figure,linear,3,0,17,0502-01-24 0511-01-15 0859-10-29 0880-03-14 0884-06-26 0968-01-02 1003-07-31 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1057-09-01 1065-10-02 1076-03-07 1077-02-25 1079-07-01
+1083,M5,all,fixed,literal,figure,strict,3,0,7,0502-01-24 0859-10-29 0884-06-26 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M5,all,fixed,literal,Guthe,linear,3,0,18,0490-08-31 0500-08-11 0502-01-24 0511-01-15 0515-04-29 0526-03-28 0565-02-16 0631-08-03 0662-11-16 0880-03-14 0968-01-02 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1076-03-07 1079-07-01
+1083,M5,all,fixed,literal,Guthe,strict,4,0,9,0797-08-26 0805-09-26 0859-10-29 0884-06-26 0931-06-18 0968-01-02 1011-08-31 1050-01-25 1065-10-02
+1083,M5,all,fixed,rounded,figure,linear,0,0,0,
+1083,M5,all,fixed,rounded,figure,strict,-1,0,0,
+1083,M5,all,fixed,rounded,figure,strict,0,0,0,
+1083,M5,all,fixed,rounded,Guthe,linear,0,0,1,1064-04-19
+1083,M5,all,fixed,rounded,Guthe,strict,0,0,0,
+1116,M1,all,fixed,literal,figure,linear,2,0,19,0490-08-31 0502-01-24 0511-01-15 0515-04-29 0552-05-09 0554-09-12 0565-02-16 0884-06-26 0941-11-21 0968-01-02 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1057-09-01 1065-10-02 1076-03-07 1077-02-25 1079-07-01
+1116,M1,all,fixed,literal,figure,strict,2,0,11,0490-08-31 0502-01-24 0515-04-29 0552-05-09 0554-09-12 0565-02-16 0577-07-01 0884-06-26 0968-01-02 1050-01-25 1065-10-02
+1116,M1,all,fixed,literal,Guthe,linear,2,0,22,0490-08-31 0502-01-24 0505-11-11 0511-01-15 0515-04-29 0537-08-21 0552-05-09 0565-02-16 0568-12-04 0596-01-05 0621-08-23 0623-01-06 0624-06-21 0650-02-06 0707-01-08 0710-05-03 0711-10-16 0713-03-01 1035-11-02 1043-06-09 1065-10-02 1076-03-07
+1116,M1,all,fixed,literal,Guthe,strict,3,0,13,0490-08-31 0515-04-29 0565-02-16 0577-07-01 0797-08-26 0826-02-10 0884-06-26 0924-05-06 0931-06-18 0934-04-16 0968-01-02 1050-01-25 1065-10-02
+1116,M1,all,fixed,rounded,figure,linear,0,1,0,
+1116,M1,all,fixed,rounded,figure,strict,-1,0,0,
+1116,M1,all,fixed,rounded,figure,strict,0,1,0,
+1116,M1,all,fixed,rounded,Guthe,linear,0,1,0,
+1116,M1,all,fixed,rounded,Guthe,linear,1,1,6,0500-08-11 0587-12-05 0634-06-01 0797-08-26 0826-02-10 1035-11-02
+1116,M1,all,fixed,rounded,Guthe,strict,0,1,0,
+1116,M1,all,fixed,rounded,Guthe,strict,1,1,4,0530-07-10 0634-06-01 0797-08-26 0826-02-10
+1116,M2,all,fixed,literal,figure,linear,2,0,18,0490-08-31 0502-01-24 0511-01-15 0515-04-29 0552-05-09 0554-09-12 0565-02-16 0608-10-14 0941-11-21 0968-01-02 1022-02-03 1035-11-02 1050-01-25 1057-09-01 1065-10-02 1076-03-07 1077-02-25 1079-07-01
+1116,M2,all,fixed,literal,figure,strict,2,0,12,0490-08-31 0502-01-24 0515-04-29 0552-05-09 0554-09-12 0565-02-16 0577-07-01 0608-10-14 0619-03-21 0968-01-02 1050-01-25 1065-10-02
+1116,M2,all,fixed,literal,Guthe,linear,2,0,22,0490-08-31 0502-01-24 0505-11-11 0511-01-15 0515-04-29 0537-08-21 0552-05-09 0565-02-16 0568-12-04 0596-01-05 0608-10-14 0621-08-23 0623-01-06 0624-06-21 0650-02-06 0707-01-08 0710-05-03 0711-10-16 0713-03-01 0736-06-13 1065-10-02 1076-03-07
+1116,M2,all,fixed,literal,Guthe,linear,3,0,22,0490-08-31 0511-01-15 0515-04-29 0565-02-16 0608-10-14 0797-08-26 0826-02-10 0884-06-26 0924-05-06 0931-06-18 0934-04-16 0941-11-21 0968-01-02 1022-02-03 1035-11-02 1050-01-25 1057-09-01 1064-04-19 1065-10-02 1076-03-07 1077-02-25 1079-07-01
+1116,M2,all,fixed,literal,Guthe,strict,3,0,14,0490-08-31 0515-04-29 0565-02-16 0577-07-01 0608-10-14 0797-08-26 0826-02-10 0884-06-26 0924-05-06 0931-06-18 0934-04-16 0968-01-02 1050-01-25 1065-10-02
+1116,M2,all,fixed,rounded,figure,linear,0,1,0,
+1116,M2,all,fixed,rounded,figure,strict,-1,0,0,
+1116,M2,all,fixed,rounded,figure,strict,0,1,0,
+1116,M2,all,fixed,rounded,Guthe,linear,0,0,0,
+1116,M2,all,fixed,rounded,Guthe,linear,1,1,6,0587-12-05 0750-03-12 0750-09-05 0797-08-26 0826-02-10 0884-06-26
+1116,M2,all,fixed,rounded,Guthe,strict,0,0,0,
+1116,M2,all,fixed,rounded,Guthe,strict,1,1,5,0530-07-10 0750-03-12 0797-08-26 0826-02-10 0884-06-26
+1116,M3,all,fixed,literal,figure,linear,2,0,20,0490-08-31 0500-08-11 0502-01-24 0505-11-11 0511-01-15 0515-04-29 0552-05-09 0554-09-12 0565-02-16 0608-10-14 0631-08-03 0635-11-15 0941-11-21 0968-01-02 1022-02-03 1035-11-02 1057-09-01 1076-03-07 1077-02-25 1079-07-01
+1116,M3,all,fixed,literal,figure,strict,2,0,11,0490-08-31 0502-01-24 0515-04-29 0552-05-09 0554-09-12 0565-02-16 0577-07-01 0608-10-14 0619-03-21 0631-08-03 0968-01-02
+1116,M3,all,fixed,literal,Guthe,linear,3,0,21,0490-08-31 0500-08-11 0502-01-24 0511-01-15 0515-04-29 0565-02-16 0608-10-14 0631-08-03 0635-11-15 0826-02-10 0884-06-26 0924-05-06 0941-11-21 0968-01-02 1022-02-03 1035-11-02 1050-01-25 1057-09-01 1076-03-07 1077-02-25 1079-07-01
+1116,M3,all,fixed,literal,Guthe,strict,3,0,12,0490-08-31 0502-01-24 0515-04-29 0565-02-16 0577-07-01 0608-10-14 0631-08-03 0826-02-10 0884-06-26 0924-05-06 0968-01-02 1050-01-25
+1116,M3,all,fixed,rounded,figure,linear,0,1,0,
+1116,M3,all,fixed,rounded,figure,strict,-1,0,0,
+1116,M3,all,fixed,rounded,figure,strict,0,1,0,
+1116,M3,all,fixed,rounded,Guthe,linear,0,0,0,
+1116,M3,all,fixed,rounded,Guthe,linear,1,1,7,0587-12-05 0638-09-13 0750-03-12 0750-09-05 0778-08-26 0826-02-10 0884-06-26
+1116,M3,all,fixed,rounded,Guthe,strict,0,0,0,
+1116,M3,all,fixed,rounded,Guthe,strict,1,1,4,0638-09-13 0750-03-12 0826-02-10 0884-06-26
+1116,M4,all,fixed,literal,figure,linear,3,0,19,0502-01-24 0511-01-15 0515-04-29 0837-07-06 0859-10-29 0884-06-26 0924-05-06 0941-11-21 1003-07-31 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1057-09-01 1065-10-02 1076-03-07 1077-02-25 1079-07-01
+1116,M4,all,fixed,literal,figure,strict,3,0,9,0502-01-24 0515-04-29 0837-07-06 0859-10-29 0884-06-26 0924-05-06 1011-08-31 1050-01-25 1065-10-02
+1116,M4,all,fixed,literal,Guthe,linear,3,0,21,0490-08-31 0500-08-11 0502-01-24 0511-01-15 0515-04-29 0526-03-28 0565-02-16 0608-10-14 0631-08-03 0635-11-15 0662-11-16 0664-05-01 0884-06-26 0941-11-21 1022-02-03 1035-11-02 1050-01-25 1057-09-01 1076-03-07 1077-02-25 1079-07-01
+1116,M4,all,fixed,literal,Guthe,strict,4,0,11,0502-01-24 0750-03-12 0805-09-26 0837-07-06 0859-10-29 0877-05-16 0884-06-26 0924-05-06 1011-08-31 1050-01-25 1065-10-02
+1116,M4,all,fixed,rounded,figure,linear,0,1,0,
+1116,M4,all,fixed,rounded,figure,strict,-1,0,0,
+1116,M4,all,fixed,rounded,figure,strict,0,1,0,
+1116,M4,all,fixed,rounded,Guthe,linear,0,0,1,1064-04-19
+1116,M4,all,fixed,rounded,Guthe,linear,1,1,9,0587-12-05 0638-09-13 0750-03-12 0750-09-05 0778-08-26 0805-09-26 0884-06-26 0941-11-21 1076-03-07
+1116,M4,all,fixed,rounded,Guthe,strict,0,0,0,
+1116,M4,all,fixed,rounded,Guthe,strict,1,1,4,0638-09-13 0750-03-12 0805-09-26 0884-06-26
+1116,M5,all,fixed,literal,figure,linear,3,0,19,0502-01-24 0511-01-15 0515-04-29 0565-02-16 0713-03-01 0884-06-26 0924-05-06 0941-11-21 1003-07-31 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1057-09-01 1065-10-02 1076-03-07 1077-02-25 1079-07-01
+1116,M5,all,fixed,literal,figure,strict,3,0,8,0502-01-24 0515-04-29 0565-02-16 0884-06-26 0924-05-06 1011-08-31 1050-01-25 1065-10-02
+1116,M5,all,fixed,literal,Guthe,linear,4,0,22,0502-01-24 0713-03-01 0750-03-12 0750-09-05 0778-08-26 0805-09-26 0837-07-06 0884-06-26 0924-05-06 0941-11-21 0964-03-16 1003-07-31 1011-08-31 1022-02-03 1035-11-02 1043-06-09 1050-01-25 1057-09-01 1065-10-02 1076-03-07 1077-02-25 1079-07-01
+1116,M5,all,fixed,literal,Guthe,strict,4,0,12,0502-01-24 0750-03-12 0805-09-26 0830-05-25 0837-07-06 0877-05-16 0884-06-26 0924-05-06 0964-03-16 1011-08-31 1050-01-25 1065-10-02
+1116,M5,all,fixed,rounded,figure,linear,0,0,1,0713-03-01
+1116,M5,all,fixed,rounded,figure,strict,-1,0,0,
+1116,M5,all,fixed,rounded,figure,strict,0,0,0,
+1116,M5,all,fixed,rounded,Guthe,linear,0,0,2,0713-03-01 1064-04-19
+1116,M5,all,fixed,rounded,Guthe,strict,0,0,0,

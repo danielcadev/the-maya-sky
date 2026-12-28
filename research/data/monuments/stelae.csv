@@ -1,0 +1,7 @@
+id,site,monument,lc,age_test,coefficient,length,teeple_no,teeple_age,teeple_c,vm_no,source_note
+M,Copan,Stela M,9.16.5.0.0,2,5,30,88,5,5,49,Age 2 or 5 uncertain. Calculation 76 uses 2.
+N,Copan,Stela N,9.16.10.0.0,1,1,30,91,1,1,50,Invisibility sign. Age 1 is a trial. First tying in the Manual. Linden prints 0C.
+T,Copan,Temple 11 panel 2,9.16.12.5.17,11,6,30,93,,6,52,Retrospective. C head uncertain. Only the numeric coefficient is used.
+S13,Naranjo,Stela 13,9.17.10.0.0,27,4,29,102,27,4,128,Age 27 from 7ED.
+S14,Naranjo,Stela 14,9.17.13.4.3,7,2,29,105,,3,129,Use the accession date. Coefficient 2 in VM and Iwaniszewski 2018. Compare Teeple 3.
+S8,Naranjo,Stela 8,9.18.10.0.0,21,2,29,110,21,2,130,Age 21 from 1ED.

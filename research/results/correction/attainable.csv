@@ -1,0 +1,622 @@
+register,rule,month,optimal_days,optimal_lengths
+upper,normal,6,177,177
+upper,normal,12,354,177
+upper,normal,17,502,148
+upper,normal,23,679,177
+upper,normal,29,856,177
+upper,normal,35,1033,177
+upper,normal,41,1211,178
+upper,normal,47,1388,177
+upper,normal,53,1565,177
+upper,normal,59,1742,177
+upper,normal,65,1919,177
+upper,normal,71,2096,177
+upper,normal,76,2244,148
+upper,normal,82,2421,177
+upper,normal,88,2598,177
+upper,normal,94,2776,178
+upper,normal,100,2953,177
+upper,normal,106,3130,177
+upper,normal,111,3278,148
+upper,normal,117,3455,177
+upper,normal,123,3632,177
+upper,normal,129,3809,177
+upper,normal,135,3986,177
+upper,normal,141,4163,177
+upper,normal,147,4340,177
+upper,normal,152,4488,148
+upper,normal,158,4665,177
+upper,normal,164,4842,177
+upper,normal,170,5020,178
+upper,normal,176,5197,177
+upper,normal,182,5374,177
+upper,normal,188,5551,177
+upper,normal,194,5728,177
+upper,normal,200,5905,177
+upper,normal,206,6082,177
+upper,normal,211,6230,148
+upper,normal,217,6408,178
+upper,normal,223,6585,177
+upper,normal,229,6762,177
+upper,normal,235,6939,177
+upper,normal,241,7116,177
+upper,normal,246,7264,148
+upper,normal,252,7441,177
+upper,normal,258,7618,177
+upper,normal,264,7795,177
+upper,normal,270,7972,177
+upper,normal,276,8149,177
+upper,normal,282,8326,177
+upper,normal,287,8474,148
+upper,normal,293,8651,177
+upper,normal,299,8828,177
+upper,normal,305,9006,178
+upper,normal,311,9183,177
+upper,normal,317,9360,177
+upper,normal,323,9537,177
+upper,normal,329,9714,177
+upper,normal,335,9891,177
+upper,normal,340,10039,148
+upper,normal,346,10216,177
+upper,normal,352,10394,178
+upper,normal,358,10571,177
+upper,normal,364,10748,177
+upper,normal,370,10925,177
+upper,normal,376,11102,177
+upper,normal,381,11250,148
+upper,normal,387,11427,177
+upper,normal,393,11604,177
+upper,normal,399,11781,177
+upper,normal,405,11958,177
+first,normal,6,177,177
+first,normal,12,354,177
+first,normal,17,502,148
+first,normal,23,679,177
+first,normal,29,856,177
+first,normal,35,1033,177
+first,normal,41,1211,178
+first,normal,47,1388,177
+first,normal,53,1565,177
+first,normal,59,1742,177
+first,normal,65,1919,177
+first,normal,71,2096,177
+first,normal,76,2244,148
+first,normal,82,2422,178
+first,normal,88,2599,177
+first,normal,94,2776,177
+first,normal,100,2953,177
+first,normal,106,3130,177
+first,normal,111,3278,148
+first,normal,117,3455,177
+first,normal,123,3632,177
+first,normal,129,3809,177
+first,normal,135,3987,178
+first,normal,141,4164,177
+first,normal,147,4341,177
+first,normal,152,4489,148
+first,normal,158,4666,177
+first,normal,164,4843,177
+first,normal,170,5021,178
+first,normal,176,5198,177
+first,normal,182,5375,177
+first,normal,188,5552,177
+first,normal,194,5729,177
+first,normal,200,5906,177
+first,normal,206,6083,177
+first,normal,211,6231,148
+first,normal,217,6409,178
+first,normal,223,6586,177
+first,normal,229,6763,177
+first,normal,235,6940,177
+first,normal,241,7117,177
+first,normal,246,7265,148
+first,normal,252,7442,177
+first,normal,258,7619,177
+first,normal,264,7796,177
+first,normal,270,7973,177
+first,normal,276,8150,177
+first,normal,282,8327,177
+first,normal,287,8475,148
+first,normal,293,8652,177
+first,normal,299,8829,177
+first,normal,305,9007,178
+first,normal,311,9184,177
+first,normal,317,9361,177
+first,normal,323,9538,177
+first,normal,329,9715,177
+first,normal,335,9892,177
+first,normal,340,10040,148
+first,normal,346,10217,177
+first,normal,352,10395,178
+first,normal,358,10572,177
+first,normal,364,10749,177
+first,normal,370,10926,177
+first,normal,376,11103,177
+first,normal,381,11251,148
+first,normal,387,11428,177
+first,normal,393,11605,177
+first,normal,399,11782,177
+first,normal,405,11959,177
+lower,normal,6,177,177
+lower,normal,12,354,177
+lower,normal,17,502,148
+lower,normal,23,679,177
+lower,normal,29,856,177
+lower,normal,35,1033,177
+lower,normal,41,1210,177
+lower,normal,47,1387,177
+lower,normal,53,1564,177
+lower,normal,59,1741,177
+lower,normal,65,1918,177
+lower,normal,71,2095,177
+lower,normal,76,2243,148
+lower,normal,82,2420,177
+lower,normal,88,2597,177
+lower,normal,94,2774,177
+lower,normal,100,2951,177
+lower,normal,106,3128,177
+lower,normal,111,3276,148
+lower,normal,117,3453,177
+lower,normal,123,3630,177
+lower,normal,129,3807,177
+lower,normal,135,3985,178
+lower,normal,141,4162,177
+lower,normal,147,4339,177
+lower,normal,152,4487,148
+lower,normal,158,4664,177
+lower,normal,164,4841,177
+lower,normal,170,5018,177
+lower,normal,176,5195,177
+lower,normal,182,5372,177
+lower,normal,188,5549,177
+lower,normal,194,5726,177
+lower,normal,200,5903,177
+lower,normal,206,6080,177
+lower,normal,211,6228,148
+lower,normal,217,6405,177
+lower,normal,223,6582,177
+lower,normal,229,6759,177
+lower,normal,235,6936,177
+lower,normal,241,7113,177
+lower,normal,246,7261,148
+lower,normal,252,7438,177
+lower,normal,258,7615,177
+lower,normal,264,7792,177
+lower,normal,270,7969,177
+lower,normal,276,8146,177
+lower,normal,282,8323,177
+lower,normal,287,8471,148
+lower,normal,293,8648 8649,177 178
+lower,normal,299,8825 8826,177
+lower,normal,305,9002 9003,177
+lower,normal,311,9179 9180,177
+lower,normal,317,9356 9357,177
+lower,normal,323,9533 9534,177
+lower,normal,329,9710 9711,177
+lower,normal,335,9887 9888,177
+lower,normal,340,10035 10036,148
+lower,normal,346,10212 10213,177
+lower,normal,352,10389 10390,177
+lower,normal,358,10566 10567,177
+lower,normal,364,10743 10744,177
+lower,normal,370,10920 10921,177
+lower,normal,376,11097 11098,177
+lower,normal,381,11245 11246,148
+lower,normal,387,11422 11423,177
+lower,normal,393,11599 11600,177
+lower,normal,399,11776 11777,177
+lower,normal,405,11953 11954,177
+upper,allow147,6,177 178,177 178
+upper,allow147,12,354 355,177 178
+upper,allow147,17,502,147 148
+upper,allow147,23,679,177
+upper,allow147,29,856,177
+upper,allow147,35,1033,177
+upper,allow147,41,1211,178
+upper,allow147,47,1388,177
+upper,allow147,53,1565,177
+upper,allow147,59,1742,177
+upper,allow147,65,1919,177
+upper,allow147,71,2096 2097,177 178
+upper,allow147,76,2244,147 148
+upper,allow147,82,2421,177
+upper,allow147,88,2598,177
+upper,allow147,94,2776,178
+upper,allow147,100,2953,177
+upper,allow147,106,3130,177
+upper,allow147,111,3278,148
+upper,allow147,117,3455,177
+upper,allow147,123,3632,177
+upper,allow147,129,3809,177
+upper,allow147,135,3986,177
+upper,allow147,141,4163 4164,177 178
+upper,allow147,147,4340 4341,177
+upper,allow147,152,4488,147 148
+upper,allow147,158,4665,177
+upper,allow147,164,4842,177
+upper,allow147,170,5020,178
+upper,allow147,176,5197,177
+upper,allow147,182,5374,177
+upper,allow147,188,5551,177
+upper,allow147,194,5728,177
+upper,allow147,200,5905,177
+upper,allow147,206,6082,177
+upper,allow147,211,6230,148
+upper,allow147,217,6408,178
+upper,allow147,223,6585,177
+upper,allow147,229,6762,177
+upper,allow147,235,6939,177
+upper,allow147,241,7116,177
+upper,allow147,246,7264,148
+upper,allow147,252,7441,177
+upper,allow147,258,7618,177
+upper,allow147,264,7795,177
+upper,allow147,270,7972,177
+upper,allow147,276,8149,177
+upper,allow147,282,8326,177
+upper,allow147,287,8474,148
+upper,allow147,293,8651,177
+upper,allow147,299,8828,177
+upper,allow147,305,9006,178
+upper,allow147,311,9183,177
+upper,allow147,317,9360,177
+upper,allow147,323,9537,177
+upper,allow147,329,9714,177
+upper,allow147,335,9891,177
+upper,allow147,340,10039,148
+upper,allow147,346,10216,177
+upper,allow147,352,10394,178
+upper,allow147,358,10571,177
+upper,allow147,364,10748,177
+upper,allow147,370,10925,177
+upper,allow147,376,11102,177
+upper,allow147,381,11250,148
+upper,allow147,387,11427,177
+upper,allow147,393,11604,177
+upper,allow147,399,11781,177
+upper,allow147,405,11958,177
+first,allow147,6,177,177
+first,allow147,12,354,177
+first,allow147,17,502,148
+first,allow147,23,679,177
+first,allow147,29,856,177
+first,allow147,35,1033,177
+first,allow147,41,1211,178
+first,allow147,47,1388,177
+first,allow147,53,1565,177
+first,allow147,59,1742,177
+first,allow147,65,1919,177
+first,allow147,71,2096,177
+first,allow147,76,2244,148
+first,allow147,82,2422,178
+first,allow147,88,2599,177
+first,allow147,94,2776,177
+first,allow147,100,2953,177
+first,allow147,106,3130,177
+first,allow147,111,3278,148
+first,allow147,117,3455,177
+first,allow147,123,3632,177
+first,allow147,129,3809,177
+first,allow147,135,3987,178
+first,allow147,141,4164,177
+first,allow147,147,4341,177
+first,allow147,152,4489,148
+first,allow147,158,4666,177
+first,allow147,164,4843,177
+first,allow147,170,5021,178
+first,allow147,176,5198,177
+first,allow147,182,5375,177
+first,allow147,188,5552,177
+first,allow147,194,5729,177
+first,allow147,200,5906,177
+first,allow147,206,6083,177
+first,allow147,211,6231,148
+first,allow147,217,6409,178
+first,allow147,223,6586,177
+first,allow147,229,6763,177
+first,allow147,235,6940,177
+first,allow147,241,7117,177
+first,allow147,246,7265,148
+first,allow147,252,7442,177
+first,allow147,258,7619,177
+first,allow147,264,7796,177
+first,allow147,270,7973,177
+first,allow147,276,8150,177
+first,allow147,282,8327,177
+first,allow147,287,8475,148
+first,allow147,293,8652,177
+first,allow147,299,8829,177
+first,allow147,305,9007,178
+first,allow147,311,9184,177
+first,allow147,317,9361,177
+first,allow147,323,9538,177
+first,allow147,329,9715,177
+first,allow147,335,9892,177
+first,allow147,340,10040,148
+first,allow147,346,10217,177
+first,allow147,352,10395,178
+first,allow147,358,10572,177
+first,allow147,364,10749,177
+first,allow147,370,10926,177
+first,allow147,376,11103,177
+first,allow147,381,11251,148
+first,allow147,387,11428,177
+first,allow147,393,11605,177
+first,allow147,399,11782,177
+first,allow147,405,11959,177
+lower,allow147,6,177,177
+lower,allow147,12,354,177
+lower,allow147,17,502,148
+lower,allow147,23,679,177
+lower,allow147,29,856,177
+lower,allow147,35,1033,177
+lower,allow147,41,1210,177
+lower,allow147,47,1387,177
+lower,allow147,53,1564,177
+lower,allow147,59,1741,177
+lower,allow147,65,1918,177
+lower,allow147,71,2095,177
+lower,allow147,76,2243,148
+lower,allow147,82,2420,177
+lower,allow147,88,2597,177
+lower,allow147,94,2774,177
+lower,allow147,100,2951,177
+lower,allow147,106,3128,177
+lower,allow147,111,3276,148
+lower,allow147,117,3453,177
+lower,allow147,123,3630,177
+lower,allow147,129,3807,177
+lower,allow147,135,3985,178
+lower,allow147,141,4162,177
+lower,allow147,147,4339,177
+lower,allow147,152,4486 4487,147 148
+lower,allow147,158,4663 4664,177
+lower,allow147,164,4840 4841,177
+lower,allow147,170,5017 5018,177
+lower,allow147,176,5194 5195,177
+lower,allow147,182,5371 5372,177
+lower,allow147,188,5548 5549,177
+lower,allow147,194,5725 5726,177
+lower,allow147,200,5902 5903,177
+lower,allow147,206,6079 6080,177
+lower,allow147,211,6227 6228,148
+lower,allow147,217,6404 6405,177
+lower,allow147,223,6581 6582,177
+lower,allow147,229,6758 6759,177
+lower,allow147,235,6935 6936,177
+lower,allow147,241,7112 7113,177
+lower,allow147,246,7260 7261,148
+lower,allow147,252,7437 7438,177
+lower,allow147,258,7614 7615,177
+lower,allow147,264,7791 7792,177
+lower,allow147,270,7968 7969,177
+lower,allow147,276,8145 8146,177
+lower,allow147,282,8322 8323,177
+lower,allow147,287,8470 8471,148
+lower,allow147,293,8647 8648 8649,177 178
+lower,allow147,299,8824 8825 8826,177
+lower,allow147,305,9001 9002 9003,177
+lower,allow147,311,9178 9179 9180,177
+lower,allow147,317,9355 9356 9357,177
+lower,allow147,323,9532 9533 9534,177
+lower,allow147,329,9709 9710 9711,177
+lower,allow147,335,9886 9887 9888,177
+lower,allow147,340,10034 10035 10036,148
+lower,allow147,346,10211 10212 10213,177
+lower,allow147,352,10388 10389 10390,177
+lower,allow147,358,10565 10566 10567,177
+lower,allow147,364,10742 10743 10744,177
+lower,allow147,370,10919 10920 10921,177
+lower,allow147,376,11096 11097 11098,177
+lower,allow147,381,11244 11245 11246,148
+lower,allow147,387,11421 11422 11423,177
+lower,allow147,393,11598 11599 11600,177
+lower,allow147,399,11775 11776 11777,177
+lower,allow147,405,11952 11953 11954,177
+upper,wide,6,176 177 178 179,176 177 178 179
+upper,wide,12,353 354 355,176 177 178 179
+upper,wide,17,500 501 502,147 148
+upper,wide,23,677 678 679 680,176 177 178 179
+upper,wide,29,856,176 177 178 179
+upper,wide,35,1033,177
+upper,wide,41,1211,178
+upper,wide,47,1388,177
+upper,wide,53,1565,177
+upper,wide,59,1741 1742 1743,176 177 178
+upper,wide,65,1919,176 177 178
+upper,wide,71,2096 2097,177 178
+upper,wide,76,2244,147 148
+upper,wide,82,2420 2421 2422,176 177 178
+upper,wide,88,2598,176 177 178
+upper,wide,94,2776,178
+upper,wide,100,2953,177
+upper,wide,106,3130,177
+upper,wide,111,3278,148
+upper,wide,117,3455,177
+upper,wide,123,3632,177
+upper,wide,129,3809,177
+upper,wide,135,3986,177
+upper,wide,141,4164,178
+upper,wide,147,4340,176
+upper,wide,152,4488,148
+upper,wide,158,4664 4665 4666,176 177 178
+upper,wide,164,4842,176 177 178
+upper,wide,170,5020,178
+upper,wide,176,5197,177
+upper,wide,182,5374,177
+upper,wide,188,5551,177
+upper,wide,194,5728,177
+upper,wide,200,5905,177
+upper,wide,206,6082,177
+upper,wide,211,6230,148
+upper,wide,217,6408,178
+upper,wide,223,6585,177
+upper,wide,229,6762,177
+upper,wide,235,6939,177
+upper,wide,241,7116,177
+upper,wide,246,7264,148
+upper,wide,252,7441,177
+upper,wide,258,7618,177
+upper,wide,264,7795,177
+upper,wide,270,7972,177
+upper,wide,276,8149,177
+upper,wide,282,8326,177
+upper,wide,287,8474,148
+upper,wide,293,8651,177
+upper,wide,299,8828,177
+upper,wide,305,9006,178
+upper,wide,311,9183,177
+upper,wide,317,9360,177
+upper,wide,323,9537,177
+upper,wide,329,9714,177
+upper,wide,335,9891,177
+upper,wide,340,10039,148
+upper,wide,346,10216,177
+upper,wide,352,10394,178
+upper,wide,358,10571,177
+upper,wide,364,10748,177
+upper,wide,370,10925,177
+upper,wide,376,11102,177
+upper,wide,381,11250,148
+upper,wide,387,11427,177
+upper,wide,393,11604,177
+upper,wide,399,11781,177
+upper,wide,405,11958,177
+first,wide,6,177,177
+first,wide,12,354,177
+first,wide,17,502,148
+first,wide,23,679,177
+first,wide,29,856,177
+first,wide,35,1033,177
+first,wide,41,1211,178
+first,wide,47,1388,177
+first,wide,53,1565,177
+first,wide,59,1742,177
+first,wide,65,1918 1919 1920,176 177 178
+first,wide,71,2096,176 177 178
+first,wide,76,2244,148
+first,wide,82,2422,178
+first,wide,88,2599,177
+first,wide,94,2776,177
+first,wide,100,2953,177
+first,wide,106,3130,177
+first,wide,111,3278,148
+first,wide,117,3455,177
+first,wide,123,3632,177
+first,wide,129,3809,177
+first,wide,135,3987,178
+first,wide,141,4164,177
+first,wide,147,4341,177
+first,wide,152,4489,148
+first,wide,158,4666,177
+first,wide,164,4843,177
+first,wide,170,5021,178
+first,wide,176,5198,177
+first,wide,182,5375,177
+first,wide,188,5552,177
+first,wide,194,5729,177
+first,wide,200,5906,177
+first,wide,206,6083,177
+first,wide,211,6231,148
+first,wide,217,6409,178
+first,wide,223,6586,177
+first,wide,229,6763,177
+first,wide,235,6940,177
+first,wide,241,7117,177
+first,wide,246,7265,148
+first,wide,252,7442,177
+first,wide,258,7619,177
+first,wide,264,7796,177
+first,wide,270,7973,177
+first,wide,276,8150,177
+first,wide,282,8327,177
+first,wide,287,8475,148
+first,wide,293,8652,177
+first,wide,299,8829,177
+first,wide,305,9007,178
+first,wide,311,9184,177
+first,wide,317,9361,177
+first,wide,323,9538,177
+first,wide,329,9715,177
+first,wide,335,9892,177
+first,wide,340,10040,148
+first,wide,346,10217,177
+first,wide,352,10395,178
+first,wide,358,10572,177
+first,wide,364,10749,177
+first,wide,370,10926,177
+first,wide,376,11103,177
+first,wide,381,11251,148
+first,wide,387,11428,177
+first,wide,393,11605,177
+first,wide,399,11782,177
+first,wide,405,11959,177
+lower,wide,6,177,177
+lower,wide,12,354,177
+lower,wide,17,502,148
+lower,wide,23,679,177
+lower,wide,29,856,177
+lower,wide,35,1033,177
+lower,wide,41,1210,177
+lower,wide,47,1387,177
+lower,wide,53,1564,177
+lower,wide,59,1741,177
+lower,wide,65,1918,177
+lower,wide,71,2095,177
+lower,wide,76,2243,148
+lower,wide,82,2420,177
+lower,wide,88,2597,177
+lower,wide,94,2774,177
+lower,wide,100,2951,177
+lower,wide,106,3128,177
+lower,wide,111,3276,148
+lower,wide,117,3453,177
+lower,wide,123,3630,177
+lower,wide,129,3807,177
+lower,wide,135,3985,178
+lower,wide,141,4162,177
+lower,wide,147,4339,177
+lower,wide,152,4486 4487,147 148
+lower,wide,158,4663 4664,177
+lower,wide,164,4840 4841,177
+lower,wide,170,5017 5018,177
+lower,wide,176,5194 5195,177
+lower,wide,182,5371 5372,177
+lower,wide,188,5548 5549,177
+lower,wide,194,5725 5726,177
+lower,wide,200,5902 5903,177
+lower,wide,206,6079 6080,177
+lower,wide,211,6227 6228,148
+lower,wide,217,6404 6405,177
+lower,wide,223,6581 6582,177
+lower,wide,229,6758 6759,177
+lower,wide,235,6935 6936,177
+lower,wide,241,7112 7113,177
+lower,wide,246,7260 7261,148
+lower,wide,252,7437 7438,177
+lower,wide,258,7614 7615,177
+lower,wide,264,7791 7792,177
+lower,wide,270,7968 7969,177
+lower,wide,276,8145 8146,177
+lower,wide,282,8322 8323,177
+lower,wide,287,8470 8471,148
+lower,wide,293,8646 8647 8648 8649 8650,176 177 178 179
+lower,wide,299,8823 8824 8825 8826 8827,177
+lower,wide,305,9000 9001 9002 9003 9004,177
+lower,wide,311,9177 9178 9179 9180 9181,177
+lower,wide,317,9354 9355 9356 9357 9358,177
+lower,wide,323,9531 9532 9533 9534 9535,177
+lower,wide,329,9708 9709 9710 9711 9712,177
+lower,wide,335,9885 9886 9887 9888 9889,177
+lower,wide,340,10033 10034 10035 10036 10037,148
+lower,wide,346,10210 10211 10212 10213 10214,177
+lower,wide,352,10387 10388 10389 10390 10391,177
+lower,wide,358,10564 10565 10566 10567 10568,177
+lower,wide,364,10741 10742 10743 10744 10745,177
+lower,wide,370,10918 10919 10920 10921 10922,177
+lower,wide,376,11095 11096 11097 11098 11099,177
+lower,wide,381,11243 11244 11245 11246 11247,148
+lower,wide,387,11420 11421 11422 11423 11424,177
+lower,wide,393,11597 11598 11599 11600 11601,177
+lower,wide,399,11774 11775 11776 11777 11778,177
+lower,wide,405,11951 11952 11953 11954 11955,177

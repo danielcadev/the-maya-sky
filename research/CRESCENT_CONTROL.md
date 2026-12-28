@@ -1,0 +1,8 @@
+# Astronomical check on the exceptional step
+
+27 December 2026. Exploratory extension after finding the M5 day conflict. Known in advance, changing only step 20 from 6,585 to 6,586 days repairs the six-date test at 1116. The two NASA new moons fall 6,586 UT calendar days apart in March 964 and March 982. The second conjunction is well before local midnight, giving a 6,585-day local civil difference. UT is a modern control. The conjunction need not be locally visible.
+
+Before computing evening crescent scores, extend the 92 unique reset epochs of all five 25-step sequences ending in 1083 or 1116 with extra JPL positions. Keep each model fixed over each full sequence. Use the four northern sites, their earlier six rotation scenarios, two first-crescent criteria each with two visibility thresholds (Yallop A and A+B, Odeh A and A+B), plus UT and local mean conjunction day controls. Evaluate the first suitable evening after conjunction. Use the same rule for every restart. Test sunset and midnight boundaries separately. Report 964–982 in detail. Treat twilight criteria as physical sensitivity models with modern calibration. There is no assumption that an ancient user computed them or that weather allowed an observation.
+
+Measure the resulting duration of step 20, the rest of the five short intervals and all 25 steps. Test the six dates with the same Figure 1 and Guthe warning offsets and one common shift. Distinguish a rule for predicting every day from a retrospective rule based on the subsequently observed Moon. Do not fit the model to individual events. Check missing evenings, interpolation and day consistency. Evidence for a plausible duration alone cannot establish a correction or its cause.
+

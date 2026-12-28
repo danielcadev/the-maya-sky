@@ -1,0 +1,2341 @@
+period,sample,label,count,edited_matches
+0301-1500,union,1 Imix,2,12/1 100/2 188/3
+0301-1500,union,2 Ik,1,12/2 100/3 329/1
+0301-1500,union,3 Akbal,0,12/3 329/2
+0301-1500,union,4 Kan,0,241/1 329/3
+0301-1500,union,5 Chicchan,0,241/2
+0301-1500,union,6 Cimi,1,65/1 241/3
+0301-1500,union,7 Manik,0,65/2
+0301-1500,union,8 Lamat,0,65/3
+0301-1500,union,9 Muluc,0,
+0301-1500,union,10 Oc,2,206/1
+0301-1500,union,11 Chuen,0,206/2
+0301-1500,union,12 Eb,0,206/3
+0301-1500,union,13 Ben,0,
+0301-1500,union,1 Ix,0,
+0301-1500,union,2 Men,0,
+0301-1500,union,3 Cib,0,
+0301-1500,union,4 Caban,0,
+0301-1500,union,5 Eznab,2,
+0301-1500,union,6 Cauac,0,
+0301-1500,union,7 Ahau,2,
+0301-1500,union,8 Imix,0,
+0301-1500,union,9 Ik,1,
+0301-1500,union,10 Akbal,1,
+0301-1500,union,11 Kan,0,
+0301-1500,union,12 Chicchan,0,
+0301-1500,union,13 Cimi,2,
+0301-1500,union,1 Manik,3,
+0301-1500,union,2 Lamat,0,
+0301-1500,union,3 Muluc,0,
+0301-1500,union,4 Oc,2,
+0301-1500,union,5 Chuen,1,
+0301-1500,union,6 Eb,1,
+0301-1500,union,7 Ben,0,
+0301-1500,union,8 Ix,0,
+0301-1500,union,9 Men,0,
+0301-1500,union,10 Cib,0,
+0301-1500,union,11 Caban,0,
+0301-1500,union,12 Eznab,0,
+0301-1500,union,13 Cauac,0,
+0301-1500,union,1 Ahau,0,
+0301-1500,union,2 Imix,0,
+0301-1500,union,3 Ik,0,
+0301-1500,union,4 Akbal,0,
+0301-1500,union,5 Kan,0,
+0301-1500,union,6 Chicchan,0,
+0301-1500,union,7 Cimi,0,
+0301-1500,union,8 Manik,0,
+0301-1500,union,9 Lamat,0,
+0301-1500,union,10 Muluc,0,
+0301-1500,union,11 Oc,0,
+0301-1500,union,12 Chuen,0,
+0301-1500,union,13 Eb,0,
+0301-1500,union,1 Ben,0,
+0301-1500,union,2 Ix,0,
+0301-1500,union,3 Men,0,
+0301-1500,union,4 Cib,0,
+0301-1500,union,5 Caban,0,
+0301-1500,union,6 Eznab,0,
+0301-1500,union,7 Cauac,0,
+0301-1500,union,8 Ahau,0,
+0301-1500,union,9 Imix,0,
+0301-1500,union,10 Ik,0,287/1
+0301-1500,union,11 Akbal,1,287/2
+0301-1500,union,12 Kan,2,287/3
+0301-1500,union,13 Chicchan,0,111/1
+0301-1500,union,1 Cimi,2,23/1 111/2
+0301-1500,union,2 Manik,0,23/2 111/3 340/1
+0301-1500,union,3 Lamat,3,23/3 340/2
+0301-1500,union,4 Muluc,0,252/1 340/3
+0301-1500,union,5 Oc,2,164/1 252/2
+0301-1500,union,6 Chuen,0,76/1 164/2 252/3
+0301-1500,union,7 Eb,1,76/2 164/3 393/1
+0301-1500,union,8 Ben,0,76/3 393/2
+0301-1500,union,9 Ix,1,305/1 393/3
+0301-1500,union,10 Men,0,305/2
+0301-1500,union,11 Cib,1,129/1 217/1 305/3
+0301-1500,union,12 Caban,0,129/2 217/2
+0301-1500,union,13 Eznab,0,41/1 129/3 217/3
+0301-1500,union,1 Cauac,0,41/2 358/1
+0301-1500,union,2 Ahau,0,41/3 270/1 358/2
+0301-1500,union,3 Imix,0,270/2 358/3
+0301-1500,union,4 Ik,0,182/1 270/3
+0301-1500,union,5 Akbal,0,94/1 182/2
+0301-1500,union,6 Kan,0,6/1 94/2 182/3
+0301-1500,union,7 Chicchan,1,6/2 94/3 323/1
+0301-1500,union,8 Cimi,0,6/3 323/2
+0301-1500,union,9 Manik,1,235/1 323/3
+0301-1500,union,10 Lamat,0,147/1 235/2
+0301-1500,union,11 Muluc,2,59/1 147/2 235/3
+0301-1500,union,12 Oc,0,59/2 147/3 376/1
+0301-1500,union,13 Chuen,2,59/3 376/2
+0301-1500,union,1 Eb,1,376/3
+0301-1500,union,2 Ben,2,200/1
+0301-1500,union,3 Ix,0,200/2
+0301-1500,union,4 Men,3,200/3
+0301-1500,union,5 Cib,2,
+0301-1500,union,6 Caban,1,
+0301-1500,union,7 Eznab,0,
+0301-1500,union,8 Cauac,3,
+0301-1500,union,9 Ahau,2,
+0301-1500,union,10 Imix,1,
+0301-1500,union,11 Ik,0,
+0301-1500,union,12 Akbal,1,
+0301-1500,union,13 Kan,1,
+0301-1500,union,1 Chicchan,0,
+0301-1500,union,2 Cimi,1,
+0301-1500,union,3 Manik,0,
+0301-1500,union,4 Lamat,1,
+0301-1500,union,5 Muluc,0,
+0301-1500,union,6 Oc,0,
+0301-1500,union,7 Chuen,0,
+0301-1500,union,8 Eb,0,
+0301-1500,union,9 Ben,1,
+0301-1500,union,10 Ix,2,
+0301-1500,union,11 Men,0,
+0301-1500,union,12 Cib,2,
+0301-1500,union,13 Caban,1,
+0301-1500,union,1 Eznab,2,
+0301-1500,union,2 Cauac,0,
+0301-1500,union,3 Ahau,1,
+0301-1500,union,4 Imix,0,
+0301-1500,union,5 Ik,0,
+0301-1500,union,6 Akbal,0,
+0301-1500,union,7 Kan,1,
+0301-1500,union,8 Chicchan,0,
+0301-1500,union,9 Cimi,0,
+0301-1500,union,10 Manik,0,
+0301-1500,union,11 Lamat,0,
+0301-1500,union,12 Muluc,0,
+0301-1500,union,13 Oc,0,
+0301-1500,union,1 Chuen,0,
+0301-1500,union,2 Eb,0,
+0301-1500,union,3 Ben,0,
+0301-1500,union,4 Ix,0,
+0301-1500,union,5 Men,0,
+0301-1500,union,6 Cib,0,
+0301-1500,union,7 Caban,0,
+0301-1500,union,8 Eznab,0,
+0301-1500,union,9 Cauac,0,
+0301-1500,union,10 Ahau,0,
+0301-1500,union,11 Imix,0,
+0301-1500,union,12 Ik,0,
+0301-1500,union,13 Akbal,0,
+0301-1500,union,1 Kan,0,
+0301-1500,union,2 Chicchan,0,
+0301-1500,union,3 Cimi,0,
+0301-1500,union,4 Manik,0,
+0301-1500,union,5 Lamat,0,
+0301-1500,union,6 Muluc,0,17/1
+0301-1500,union,7 Oc,0,17/2
+0301-1500,union,8 Chuen,0,17/3
+0301-1500,union,9 Eb,0,246/1
+0301-1500,union,10 Ben,0,158/1 246/2
+0301-1500,union,11 Ix,0,158/2 246/3
+0301-1500,union,12 Men,0,158/3 387/1
+0301-1500,union,13 Cib,0,299/1 387/2
+0301-1500,union,1 Caban,1,299/2 387/3
+0301-1500,union,2 Eznab,2,211/1 299/3
+0301-1500,union,3 Cauac,0,123/1 211/2
+0301-1500,union,4 Ahau,0,123/2 211/3
+0301-1500,union,5 Imix,0,35/1 123/3
+0301-1500,union,6 Ik,1,35/2 352/1
+0301-1500,union,7 Akbal,0,35/3 264/1 352/2
+0301-1500,union,8 Kan,2,264/2 352/3
+0301-1500,union,9 Chicchan,2,176/1 264/3
+0301-1500,union,10 Cimi,1,88/1 176/2 405/1
+0301-1500,union,11 Manik,0,88/2 176/3 405/2
+0301-1500,union,12 Lamat,2,88/3 317/1 405/3
+0301-1500,union,13 Muluc,3,317/2
+0301-1500,union,1 Oc,2,229/1 317/3
+0301-1500,union,2 Chuen,0,141/1 229/2
+0301-1500,union,3 Eb,0,53/1 141/2 229/3
+0301-1500,union,4 Ben,2,53/2 141/3 370/1
+0301-1500,union,5 Ix,0,53/3 282/1 370/2
+0301-1500,union,6 Men,0,282/2 370/3
+0301-1500,union,7 Cib,0,194/1 282/3
+0301-1500,union,8 Caban,2,106/1 194/2
+0301-1500,union,9 Eznab,0,106/2 194/3
+0301-1500,union,10 Cauac,0,106/3 335/1
+0301-1500,union,11 Ahau,0,335/2
+0301-1500,union,12 Imix,0,335/3
+0301-1500,union,13 Ik,0,
+0301-1500,union,1 Akbal,0,71/1
+0301-1500,union,2 Kan,0,71/2
+0301-1500,union,3 Chicchan,0,71/3
+0301-1500,union,4 Cimi,1,
+0301-1500,union,5 Manik,0,
+0301-1500,union,6 Lamat,0,
+0301-1500,union,7 Muluc,0,
+0301-1500,union,8 Oc,0,
+0301-1500,union,9 Chuen,0,
+0301-1500,union,10 Eb,1,
+0301-1500,union,11 Ben,1,
+0301-1500,union,12 Ix,0,
+0301-1500,union,13 Men,0,
+0301-1500,union,1 Cib,0,
+0301-1500,union,2 Caban,0,
+0301-1500,union,3 Eznab,0,
+0301-1500,union,4 Cauac,0,
+0301-1500,union,5 Ahau,1,
+0301-1500,union,6 Imix,0,
+0301-1500,union,7 Ik,0,
+0301-1500,union,8 Akbal,0,
+0301-1500,union,9 Kan,0,
+0301-1500,union,10 Chicchan,0,
+0301-1500,union,11 Cimi,0,
+0301-1500,union,12 Manik,0,
+0301-1500,union,13 Lamat,0,
+0301-1500,union,1 Muluc,0,
+0301-1500,union,2 Oc,0,
+0301-1500,union,3 Chuen,0,
+0301-1500,union,4 Eb,0,
+0301-1500,union,5 Ben,1,
+0301-1500,union,6 Ix,0,
+0301-1500,union,7 Men,0,
+0301-1500,union,8 Cib,0,
+0301-1500,union,9 Caban,0,
+0301-1500,union,10 Eznab,0,
+0301-1500,union,11 Cauac,0,
+0301-1500,union,12 Ahau,0,
+0301-1500,union,13 Imix,0,
+0301-1500,union,1 Ik,0,
+0301-1500,union,2 Akbal,0,
+0301-1500,union,3 Kan,0,
+0301-1500,union,4 Chicchan,0,
+0301-1500,union,5 Cimi,0,
+0301-1500,union,6 Manik,0,
+0301-1500,union,7 Lamat,0,
+0301-1500,union,8 Muluc,0,
+0301-1500,union,9 Oc,0,
+0301-1500,union,10 Chuen,1,
+0301-1500,union,11 Eb,0,
+0301-1500,union,12 Ben,1,
+0301-1500,union,13 Ix,0,
+0301-1500,union,1 Men,0,
+0301-1500,union,2 Cib,0,152/1
+0301-1500,union,3 Caban,0,152/2
+0301-1500,union,4 Eznab,0,152/3 381/1
+0301-1500,union,5 Cauac,0,293/1 381/2
+0301-1500,union,6 Ahau,0,293/2 381/3
+0301-1500,union,7 Imix,0,293/3
+0301-1500,union,8 Ik,4,117/1
+0301-1500,union,9 Akbal,0,29/1 117/2
+0301-1500,union,10 Kan,0,29/2 117/3 346/1
+0301-1500,union,11 Chicchan,0,29/3 346/2
+0301-1500,union,12 Cimi,2,258/1 346/3
+0301-1500,union,13 Manik,0,258/2
+0301-1500,union,1 Lamat,1,170/1 258/3
+0301-1500,union,2 Muluc,0,82/1 170/2 399/1
+0301-1500,union,3 Oc,1,82/2 170/3 399/2
+0301-1500,union,4 Chuen,2,82/3 311/1 399/3
+0301-1500,union,5 Eb,0,311/2
+0301-1500,union,6 Ben,0,223/1 311/3
+0301-1500,union,7 Ix,0,135/1 223/2
+0301-1500,union,8 Men,2,47/1 135/2 223/3
+0301-1500,union,9 Cib,0,47/2 135/3 364/1
+0301-1500,union,10 Caban,1,47/3 276/1 364/2
+0301-1500,union,11 Eznab,0,276/2 364/3
+0301-1500,union,12 Cauac,2,188/1 276/3
+0301-1500,union,13 Ahau,0,100/1 188/2
+0301-1500,same_site,1 Imix,2,12/1 100/2 188/3
+0301-1500,same_site,2 Ik,1,12/2 100/3 329/1
+0301-1500,same_site,3 Akbal,0,12/3 329/2
+0301-1500,same_site,4 Kan,0,241/1 329/3
+0301-1500,same_site,5 Chicchan,0,241/2
+0301-1500,same_site,6 Cimi,1,65/1 241/3
+0301-1500,same_site,7 Manik,0,65/2
+0301-1500,same_site,8 Lamat,0,65/3
+0301-1500,same_site,9 Muluc,0,
+0301-1500,same_site,10 Oc,2,206/1
+0301-1500,same_site,11 Chuen,0,206/2
+0301-1500,same_site,12 Eb,0,206/3
+0301-1500,same_site,13 Ben,0,
+0301-1500,same_site,1 Ix,0,
+0301-1500,same_site,2 Men,0,
+0301-1500,same_site,3 Cib,0,
+0301-1500,same_site,4 Caban,0,
+0301-1500,same_site,5 Eznab,2,
+0301-1500,same_site,6 Cauac,0,
+0301-1500,same_site,7 Ahau,2,
+0301-1500,same_site,8 Imix,0,
+0301-1500,same_site,9 Ik,1,
+0301-1500,same_site,10 Akbal,1,
+0301-1500,same_site,11 Kan,0,
+0301-1500,same_site,12 Chicchan,0,
+0301-1500,same_site,13 Cimi,2,
+0301-1500,same_site,1 Manik,3,
+0301-1500,same_site,2 Lamat,0,
+0301-1500,same_site,3 Muluc,0,
+0301-1500,same_site,4 Oc,2,
+0301-1500,same_site,5 Chuen,1,
+0301-1500,same_site,6 Eb,1,
+0301-1500,same_site,7 Ben,0,
+0301-1500,same_site,8 Ix,0,
+0301-1500,same_site,9 Men,0,
+0301-1500,same_site,10 Cib,0,
+0301-1500,same_site,11 Caban,0,
+0301-1500,same_site,12 Eznab,0,
+0301-1500,same_site,13 Cauac,0,
+0301-1500,same_site,1 Ahau,0,
+0301-1500,same_site,2 Imix,0,
+0301-1500,same_site,3 Ik,0,
+0301-1500,same_site,4 Akbal,0,
+0301-1500,same_site,5 Kan,0,
+0301-1500,same_site,6 Chicchan,0,
+0301-1500,same_site,7 Cimi,0,
+0301-1500,same_site,8 Manik,0,
+0301-1500,same_site,9 Lamat,0,
+0301-1500,same_site,10 Muluc,0,
+0301-1500,same_site,11 Oc,0,
+0301-1500,same_site,12 Chuen,0,
+0301-1500,same_site,13 Eb,0,
+0301-1500,same_site,1 Ben,0,
+0301-1500,same_site,2 Ix,0,
+0301-1500,same_site,3 Men,0,
+0301-1500,same_site,4 Cib,0,
+0301-1500,same_site,5 Caban,0,
+0301-1500,same_site,6 Eznab,0,
+0301-1500,same_site,7 Cauac,0,
+0301-1500,same_site,8 Ahau,0,
+0301-1500,same_site,9 Imix,0,
+0301-1500,same_site,10 Ik,0,287/1
+0301-1500,same_site,11 Akbal,1,287/2
+0301-1500,same_site,12 Kan,2,287/3
+0301-1500,same_site,13 Chicchan,0,111/1
+0301-1500,same_site,1 Cimi,2,23/1 111/2
+0301-1500,same_site,2 Manik,0,23/2 111/3 340/1
+0301-1500,same_site,3 Lamat,3,23/3 340/2
+0301-1500,same_site,4 Muluc,0,252/1 340/3
+0301-1500,same_site,5 Oc,2,164/1 252/2
+0301-1500,same_site,6 Chuen,0,76/1 164/2 252/3
+0301-1500,same_site,7 Eb,1,76/2 164/3 393/1
+0301-1500,same_site,8 Ben,0,76/3 393/2
+0301-1500,same_site,9 Ix,1,305/1 393/3
+0301-1500,same_site,10 Men,0,305/2
+0301-1500,same_site,11 Cib,1,129/1 217/1 305/3
+0301-1500,same_site,12 Caban,0,129/2 217/2
+0301-1500,same_site,13 Eznab,0,41/1 129/3 217/3
+0301-1500,same_site,1 Cauac,0,41/2 358/1
+0301-1500,same_site,2 Ahau,0,41/3 270/1 358/2
+0301-1500,same_site,3 Imix,0,270/2 358/3
+0301-1500,same_site,4 Ik,0,182/1 270/3
+0301-1500,same_site,5 Akbal,0,94/1 182/2
+0301-1500,same_site,6 Kan,0,6/1 94/2 182/3
+0301-1500,same_site,7 Chicchan,1,6/2 94/3 323/1
+0301-1500,same_site,8 Cimi,0,6/3 323/2
+0301-1500,same_site,9 Manik,1,235/1 323/3
+0301-1500,same_site,10 Lamat,0,147/1 235/2
+0301-1500,same_site,11 Muluc,2,59/1 147/2 235/3
+0301-1500,same_site,12 Oc,0,59/2 147/3 376/1
+0301-1500,same_site,13 Chuen,2,59/3 376/2
+0301-1500,same_site,1 Eb,1,376/3
+0301-1500,same_site,2 Ben,2,200/1
+0301-1500,same_site,3 Ix,0,200/2
+0301-1500,same_site,4 Men,3,200/3
+0301-1500,same_site,5 Cib,2,
+0301-1500,same_site,6 Caban,1,
+0301-1500,same_site,7 Eznab,0,
+0301-1500,same_site,8 Cauac,3,
+0301-1500,same_site,9 Ahau,2,
+0301-1500,same_site,10 Imix,1,
+0301-1500,same_site,11 Ik,0,
+0301-1500,same_site,12 Akbal,1,
+0301-1500,same_site,13 Kan,1,
+0301-1500,same_site,1 Chicchan,0,
+0301-1500,same_site,2 Cimi,1,
+0301-1500,same_site,3 Manik,0,
+0301-1500,same_site,4 Lamat,1,
+0301-1500,same_site,5 Muluc,0,
+0301-1500,same_site,6 Oc,0,
+0301-1500,same_site,7 Chuen,0,
+0301-1500,same_site,8 Eb,0,
+0301-1500,same_site,9 Ben,1,
+0301-1500,same_site,10 Ix,2,
+0301-1500,same_site,11 Men,0,
+0301-1500,same_site,12 Cib,2,
+0301-1500,same_site,13 Caban,1,
+0301-1500,same_site,1 Eznab,2,
+0301-1500,same_site,2 Cauac,0,
+0301-1500,same_site,3 Ahau,1,
+0301-1500,same_site,4 Imix,0,
+0301-1500,same_site,5 Ik,0,
+0301-1500,same_site,6 Akbal,0,
+0301-1500,same_site,7 Kan,1,
+0301-1500,same_site,8 Chicchan,0,
+0301-1500,same_site,9 Cimi,0,
+0301-1500,same_site,10 Manik,0,
+0301-1500,same_site,11 Lamat,0,
+0301-1500,same_site,12 Muluc,0,
+0301-1500,same_site,13 Oc,0,
+0301-1500,same_site,1 Chuen,0,
+0301-1500,same_site,2 Eb,0,
+0301-1500,same_site,3 Ben,0,
+0301-1500,same_site,4 Ix,0,
+0301-1500,same_site,5 Men,0,
+0301-1500,same_site,6 Cib,0,
+0301-1500,same_site,7 Caban,0,
+0301-1500,same_site,8 Eznab,0,
+0301-1500,same_site,9 Cauac,0,
+0301-1500,same_site,10 Ahau,0,
+0301-1500,same_site,11 Imix,0,
+0301-1500,same_site,12 Ik,0,
+0301-1500,same_site,13 Akbal,0,
+0301-1500,same_site,1 Kan,0,
+0301-1500,same_site,2 Chicchan,0,
+0301-1500,same_site,3 Cimi,0,
+0301-1500,same_site,4 Manik,0,
+0301-1500,same_site,5 Lamat,0,
+0301-1500,same_site,6 Muluc,0,17/1
+0301-1500,same_site,7 Oc,0,17/2
+0301-1500,same_site,8 Chuen,0,17/3
+0301-1500,same_site,9 Eb,0,246/1
+0301-1500,same_site,10 Ben,0,158/1 246/2
+0301-1500,same_site,11 Ix,0,158/2 246/3
+0301-1500,same_site,12 Men,0,158/3 387/1
+0301-1500,same_site,13 Cib,0,299/1 387/2
+0301-1500,same_site,1 Caban,1,299/2 387/3
+0301-1500,same_site,2 Eznab,2,211/1 299/3
+0301-1500,same_site,3 Cauac,0,123/1 211/2
+0301-1500,same_site,4 Ahau,0,123/2 211/3
+0301-1500,same_site,5 Imix,0,35/1 123/3
+0301-1500,same_site,6 Ik,1,35/2 352/1
+0301-1500,same_site,7 Akbal,0,35/3 264/1 352/2
+0301-1500,same_site,8 Kan,2,264/2 352/3
+0301-1500,same_site,9 Chicchan,2,176/1 264/3
+0301-1500,same_site,10 Cimi,1,88/1 176/2 405/1
+0301-1500,same_site,11 Manik,0,88/2 176/3 405/2
+0301-1500,same_site,12 Lamat,2,88/3 317/1 405/3
+0301-1500,same_site,13 Muluc,3,317/2
+0301-1500,same_site,1 Oc,2,229/1 317/3
+0301-1500,same_site,2 Chuen,0,141/1 229/2
+0301-1500,same_site,3 Eb,0,53/1 141/2 229/3
+0301-1500,same_site,4 Ben,2,53/2 141/3 370/1
+0301-1500,same_site,5 Ix,0,53/3 282/1 370/2
+0301-1500,same_site,6 Men,0,282/2 370/3
+0301-1500,same_site,7 Cib,0,194/1 282/3
+0301-1500,same_site,8 Caban,2,106/1 194/2
+0301-1500,same_site,9 Eznab,0,106/2 194/3
+0301-1500,same_site,10 Cauac,0,106/3 335/1
+0301-1500,same_site,11 Ahau,0,335/2
+0301-1500,same_site,12 Imix,0,335/3
+0301-1500,same_site,13 Ik,0,
+0301-1500,same_site,1 Akbal,0,71/1
+0301-1500,same_site,2 Kan,0,71/2
+0301-1500,same_site,3 Chicchan,0,71/3
+0301-1500,same_site,4 Cimi,1,
+0301-1500,same_site,5 Manik,0,
+0301-1500,same_site,6 Lamat,0,
+0301-1500,same_site,7 Muluc,0,
+0301-1500,same_site,8 Oc,0,
+0301-1500,same_site,9 Chuen,0,
+0301-1500,same_site,10 Eb,1,
+0301-1500,same_site,11 Ben,1,
+0301-1500,same_site,12 Ix,0,
+0301-1500,same_site,13 Men,0,
+0301-1500,same_site,1 Cib,0,
+0301-1500,same_site,2 Caban,0,
+0301-1500,same_site,3 Eznab,0,
+0301-1500,same_site,4 Cauac,0,
+0301-1500,same_site,5 Ahau,1,
+0301-1500,same_site,6 Imix,0,
+0301-1500,same_site,7 Ik,0,
+0301-1500,same_site,8 Akbal,0,
+0301-1500,same_site,9 Kan,0,
+0301-1500,same_site,10 Chicchan,0,
+0301-1500,same_site,11 Cimi,0,
+0301-1500,same_site,12 Manik,0,
+0301-1500,same_site,13 Lamat,0,
+0301-1500,same_site,1 Muluc,0,
+0301-1500,same_site,2 Oc,0,
+0301-1500,same_site,3 Chuen,0,
+0301-1500,same_site,4 Eb,0,
+0301-1500,same_site,5 Ben,1,
+0301-1500,same_site,6 Ix,0,
+0301-1500,same_site,7 Men,0,
+0301-1500,same_site,8 Cib,0,
+0301-1500,same_site,9 Caban,0,
+0301-1500,same_site,10 Eznab,0,
+0301-1500,same_site,11 Cauac,0,
+0301-1500,same_site,12 Ahau,0,
+0301-1500,same_site,13 Imix,0,
+0301-1500,same_site,1 Ik,0,
+0301-1500,same_site,2 Akbal,0,
+0301-1500,same_site,3 Kan,0,
+0301-1500,same_site,4 Chicchan,0,
+0301-1500,same_site,5 Cimi,0,
+0301-1500,same_site,6 Manik,0,
+0301-1500,same_site,7 Lamat,0,
+0301-1500,same_site,8 Muluc,0,
+0301-1500,same_site,9 Oc,0,
+0301-1500,same_site,10 Chuen,1,
+0301-1500,same_site,11 Eb,0,
+0301-1500,same_site,12 Ben,1,
+0301-1500,same_site,13 Ix,0,
+0301-1500,same_site,1 Men,0,
+0301-1500,same_site,2 Cib,0,152/1
+0301-1500,same_site,3 Caban,0,152/2
+0301-1500,same_site,4 Eznab,0,152/3 381/1
+0301-1500,same_site,5 Cauac,0,293/1 381/2
+0301-1500,same_site,6 Ahau,0,293/2 381/3
+0301-1500,same_site,7 Imix,0,293/3
+0301-1500,same_site,8 Ik,4,117/1
+0301-1500,same_site,9 Akbal,0,29/1 117/2
+0301-1500,same_site,10 Kan,0,29/2 117/3 346/1
+0301-1500,same_site,11 Chicchan,0,29/3 346/2
+0301-1500,same_site,12 Cimi,2,258/1 346/3
+0301-1500,same_site,13 Manik,0,258/2
+0301-1500,same_site,1 Lamat,1,170/1 258/3
+0301-1500,same_site,2 Muluc,0,82/1 170/2 399/1
+0301-1500,same_site,3 Oc,1,82/2 170/3 399/2
+0301-1500,same_site,4 Chuen,2,82/3 311/1 399/3
+0301-1500,same_site,5 Eb,0,311/2
+0301-1500,same_site,6 Ben,0,223/1 311/3
+0301-1500,same_site,7 Ix,0,135/1 223/2
+0301-1500,same_site,8 Men,2,47/1 135/2 223/3
+0301-1500,same_site,9 Cib,0,47/2 135/3 364/1
+0301-1500,same_site,10 Caban,1,47/3 276/1 364/2
+0301-1500,same_site,11 Eznab,0,276/2 364/3
+0301-1500,same_site,12 Cauac,2,188/1 276/3
+0301-1500,same_site,13 Ahau,0,100/1 188/2
+0301-1500,same_site25,1 Imix,0,12/1 100/2 188/3
+0301-1500,same_site25,2 Ik,1,12/2 100/3 329/1
+0301-1500,same_site25,3 Akbal,0,12/3 329/2
+0301-1500,same_site25,4 Kan,0,241/1 329/3
+0301-1500,same_site25,5 Chicchan,0,241/2
+0301-1500,same_site25,6 Cimi,1,65/1 241/3
+0301-1500,same_site25,7 Manik,0,65/2
+0301-1500,same_site25,8 Lamat,0,65/3
+0301-1500,same_site25,9 Muluc,0,
+0301-1500,same_site25,10 Oc,2,206/1
+0301-1500,same_site25,11 Chuen,0,206/2
+0301-1500,same_site25,12 Eb,0,206/3
+0301-1500,same_site25,13 Ben,0,
+0301-1500,same_site25,1 Ix,0,
+0301-1500,same_site25,2 Men,0,
+0301-1500,same_site25,3 Cib,0,
+0301-1500,same_site25,4 Caban,0,
+0301-1500,same_site25,5 Eznab,0,
+0301-1500,same_site25,6 Cauac,0,
+0301-1500,same_site25,7 Ahau,0,
+0301-1500,same_site25,8 Imix,0,
+0301-1500,same_site25,9 Ik,1,
+0301-1500,same_site25,10 Akbal,0,
+0301-1500,same_site25,11 Kan,0,
+0301-1500,same_site25,12 Chicchan,0,
+0301-1500,same_site25,13 Cimi,2,
+0301-1500,same_site25,1 Manik,0,
+0301-1500,same_site25,2 Lamat,0,
+0301-1500,same_site25,3 Muluc,0,
+0301-1500,same_site25,4 Oc,0,
+0301-1500,same_site25,5 Chuen,1,
+0301-1500,same_site25,6 Eb,0,
+0301-1500,same_site25,7 Ben,0,
+0301-1500,same_site25,8 Ix,0,
+0301-1500,same_site25,9 Men,0,
+0301-1500,same_site25,10 Cib,0,
+0301-1500,same_site25,11 Caban,0,
+0301-1500,same_site25,12 Eznab,0,
+0301-1500,same_site25,13 Cauac,0,
+0301-1500,same_site25,1 Ahau,0,
+0301-1500,same_site25,2 Imix,0,
+0301-1500,same_site25,3 Ik,0,
+0301-1500,same_site25,4 Akbal,0,
+0301-1500,same_site25,5 Kan,0,
+0301-1500,same_site25,6 Chicchan,0,
+0301-1500,same_site25,7 Cimi,0,
+0301-1500,same_site25,8 Manik,0,
+0301-1500,same_site25,9 Lamat,0,
+0301-1500,same_site25,10 Muluc,0,
+0301-1500,same_site25,11 Oc,0,
+0301-1500,same_site25,12 Chuen,0,
+0301-1500,same_site25,13 Eb,0,
+0301-1500,same_site25,1 Ben,0,
+0301-1500,same_site25,2 Ix,0,
+0301-1500,same_site25,3 Men,0,
+0301-1500,same_site25,4 Cib,0,
+0301-1500,same_site25,5 Caban,0,
+0301-1500,same_site25,6 Eznab,0,
+0301-1500,same_site25,7 Cauac,0,
+0301-1500,same_site25,8 Ahau,0,
+0301-1500,same_site25,9 Imix,0,
+0301-1500,same_site25,10 Ik,0,287/1
+0301-1500,same_site25,11 Akbal,0,287/2
+0301-1500,same_site25,12 Kan,2,287/3
+0301-1500,same_site25,13 Chicchan,0,111/1
+0301-1500,same_site25,1 Cimi,0,23/1 111/2
+0301-1500,same_site25,2 Manik,0,23/2 111/3 340/1
+0301-1500,same_site25,3 Lamat,1,23/3 340/2
+0301-1500,same_site25,4 Muluc,0,252/1 340/3
+0301-1500,same_site25,5 Oc,1,164/1 252/2
+0301-1500,same_site25,6 Chuen,0,76/1 164/2 252/3
+0301-1500,same_site25,7 Eb,1,76/2 164/3 393/1
+0301-1500,same_site25,8 Ben,0,76/3 393/2
+0301-1500,same_site25,9 Ix,0,305/1 393/3
+0301-1500,same_site25,10 Men,0,305/2
+0301-1500,same_site25,11 Cib,0,129/1 217/1 305/3
+0301-1500,same_site25,12 Caban,0,129/2 217/2
+0301-1500,same_site25,13 Eznab,0,41/1 129/3 217/3
+0301-1500,same_site25,1 Cauac,0,41/2 358/1
+0301-1500,same_site25,2 Ahau,0,41/3 270/1 358/2
+0301-1500,same_site25,3 Imix,0,270/2 358/3
+0301-1500,same_site25,4 Ik,0,182/1 270/3
+0301-1500,same_site25,5 Akbal,0,94/1 182/2
+0301-1500,same_site25,6 Kan,0,6/1 94/2 182/3
+0301-1500,same_site25,7 Chicchan,0,6/2 94/3 323/1
+0301-1500,same_site25,8 Cimi,0,6/3 323/2
+0301-1500,same_site25,9 Manik,1,235/1 323/3
+0301-1500,same_site25,10 Lamat,0,147/1 235/2
+0301-1500,same_site25,11 Muluc,2,59/1 147/2 235/3
+0301-1500,same_site25,12 Oc,0,59/2 147/3 376/1
+0301-1500,same_site25,13 Chuen,1,59/3 376/2
+0301-1500,same_site25,1 Eb,0,376/3
+0301-1500,same_site25,2 Ben,1,200/1
+0301-1500,same_site25,3 Ix,0,200/2
+0301-1500,same_site25,4 Men,2,200/3
+0301-1500,same_site25,5 Cib,1,
+0301-1500,same_site25,6 Caban,1,
+0301-1500,same_site25,7 Eznab,0,
+0301-1500,same_site25,8 Cauac,0,
+0301-1500,same_site25,9 Ahau,1,
+0301-1500,same_site25,10 Imix,0,
+0301-1500,same_site25,11 Ik,0,
+0301-1500,same_site25,12 Akbal,0,
+0301-1500,same_site25,13 Kan,0,
+0301-1500,same_site25,1 Chicchan,0,
+0301-1500,same_site25,2 Cimi,0,
+0301-1500,same_site25,3 Manik,0,
+0301-1500,same_site25,4 Lamat,0,
+0301-1500,same_site25,5 Muluc,0,
+0301-1500,same_site25,6 Oc,0,
+0301-1500,same_site25,7 Chuen,0,
+0301-1500,same_site25,8 Eb,0,
+0301-1500,same_site25,9 Ben,0,
+0301-1500,same_site25,10 Ix,0,
+0301-1500,same_site25,11 Men,0,
+0301-1500,same_site25,12 Cib,1,
+0301-1500,same_site25,13 Caban,0,
+0301-1500,same_site25,1 Eznab,1,
+0301-1500,same_site25,2 Cauac,0,
+0301-1500,same_site25,3 Ahau,1,
+0301-1500,same_site25,4 Imix,0,
+0301-1500,same_site25,5 Ik,0,
+0301-1500,same_site25,6 Akbal,0,
+0301-1500,same_site25,7 Kan,0,
+0301-1500,same_site25,8 Chicchan,0,
+0301-1500,same_site25,9 Cimi,0,
+0301-1500,same_site25,10 Manik,0,
+0301-1500,same_site25,11 Lamat,0,
+0301-1500,same_site25,12 Muluc,0,
+0301-1500,same_site25,13 Oc,0,
+0301-1500,same_site25,1 Chuen,0,
+0301-1500,same_site25,2 Eb,0,
+0301-1500,same_site25,3 Ben,0,
+0301-1500,same_site25,4 Ix,0,
+0301-1500,same_site25,5 Men,0,
+0301-1500,same_site25,6 Cib,0,
+0301-1500,same_site25,7 Caban,0,
+0301-1500,same_site25,8 Eznab,0,
+0301-1500,same_site25,9 Cauac,0,
+0301-1500,same_site25,10 Ahau,0,
+0301-1500,same_site25,11 Imix,0,
+0301-1500,same_site25,12 Ik,0,
+0301-1500,same_site25,13 Akbal,0,
+0301-1500,same_site25,1 Kan,0,
+0301-1500,same_site25,2 Chicchan,0,
+0301-1500,same_site25,3 Cimi,0,
+0301-1500,same_site25,4 Manik,0,
+0301-1500,same_site25,5 Lamat,0,
+0301-1500,same_site25,6 Muluc,0,17/1
+0301-1500,same_site25,7 Oc,0,17/2
+0301-1500,same_site25,8 Chuen,0,17/3
+0301-1500,same_site25,9 Eb,0,246/1
+0301-1500,same_site25,10 Ben,0,158/1 246/2
+0301-1500,same_site25,11 Ix,0,158/2 246/3
+0301-1500,same_site25,12 Men,0,158/3 387/1
+0301-1500,same_site25,13 Cib,0,299/1 387/2
+0301-1500,same_site25,1 Caban,0,299/2 387/3
+0301-1500,same_site25,2 Eznab,0,211/1 299/3
+0301-1500,same_site25,3 Cauac,0,123/1 211/2
+0301-1500,same_site25,4 Ahau,0,123/2 211/3
+0301-1500,same_site25,5 Imix,0,35/1 123/3
+0301-1500,same_site25,6 Ik,1,35/2 352/1
+0301-1500,same_site25,7 Akbal,0,35/3 264/1 352/2
+0301-1500,same_site25,8 Kan,0,264/2 352/3
+0301-1500,same_site25,9 Chicchan,1,176/1 264/3
+0301-1500,same_site25,10 Cimi,1,88/1 176/2 405/1
+0301-1500,same_site25,11 Manik,0,88/2 176/3 405/2
+0301-1500,same_site25,12 Lamat,2,88/3 317/1 405/3
+0301-1500,same_site25,13 Muluc,1,317/2
+0301-1500,same_site25,1 Oc,1,229/1 317/3
+0301-1500,same_site25,2 Chuen,0,141/1 229/2
+0301-1500,same_site25,3 Eb,0,53/1 141/2 229/3
+0301-1500,same_site25,4 Ben,1,53/2 141/3 370/1
+0301-1500,same_site25,5 Ix,0,53/3 282/1 370/2
+0301-1500,same_site25,6 Men,0,282/2 370/3
+0301-1500,same_site25,7 Cib,0,194/1 282/3
+0301-1500,same_site25,8 Caban,0,106/1 194/2
+0301-1500,same_site25,9 Eznab,0,106/2 194/3
+0301-1500,same_site25,10 Cauac,0,106/3 335/1
+0301-1500,same_site25,11 Ahau,0,335/2
+0301-1500,same_site25,12 Imix,0,335/3
+0301-1500,same_site25,13 Ik,0,
+0301-1500,same_site25,1 Akbal,0,71/1
+0301-1500,same_site25,2 Kan,0,71/2
+0301-1500,same_site25,3 Chicchan,0,71/3
+0301-1500,same_site25,4 Cimi,0,
+0301-1500,same_site25,5 Manik,0,
+0301-1500,same_site25,6 Lamat,0,
+0301-1500,same_site25,7 Muluc,0,
+0301-1500,same_site25,8 Oc,0,
+0301-1500,same_site25,9 Chuen,0,
+0301-1500,same_site25,10 Eb,0,
+0301-1500,same_site25,11 Ben,1,
+0301-1500,same_site25,12 Ix,0,
+0301-1500,same_site25,13 Men,0,
+0301-1500,same_site25,1 Cib,0,
+0301-1500,same_site25,2 Caban,0,
+0301-1500,same_site25,3 Eznab,0,
+0301-1500,same_site25,4 Cauac,0,
+0301-1500,same_site25,5 Ahau,0,
+0301-1500,same_site25,6 Imix,0,
+0301-1500,same_site25,7 Ik,0,
+0301-1500,same_site25,8 Akbal,0,
+0301-1500,same_site25,9 Kan,0,
+0301-1500,same_site25,10 Chicchan,0,
+0301-1500,same_site25,11 Cimi,0,
+0301-1500,same_site25,12 Manik,0,
+0301-1500,same_site25,13 Lamat,0,
+0301-1500,same_site25,1 Muluc,0,
+0301-1500,same_site25,2 Oc,0,
+0301-1500,same_site25,3 Chuen,0,
+0301-1500,same_site25,4 Eb,0,
+0301-1500,same_site25,5 Ben,1,
+0301-1500,same_site25,6 Ix,0,
+0301-1500,same_site25,7 Men,0,
+0301-1500,same_site25,8 Cib,0,
+0301-1500,same_site25,9 Caban,0,
+0301-1500,same_site25,10 Eznab,0,
+0301-1500,same_site25,11 Cauac,0,
+0301-1500,same_site25,12 Ahau,0,
+0301-1500,same_site25,13 Imix,0,
+0301-1500,same_site25,1 Ik,0,
+0301-1500,same_site25,2 Akbal,0,
+0301-1500,same_site25,3 Kan,0,
+0301-1500,same_site25,4 Chicchan,0,
+0301-1500,same_site25,5 Cimi,0,
+0301-1500,same_site25,6 Manik,0,
+0301-1500,same_site25,7 Lamat,0,
+0301-1500,same_site25,8 Muluc,0,
+0301-1500,same_site25,9 Oc,0,
+0301-1500,same_site25,10 Chuen,1,
+0301-1500,same_site25,11 Eb,0,
+0301-1500,same_site25,12 Ben,0,
+0301-1500,same_site25,13 Ix,0,
+0301-1500,same_site25,1 Men,0,
+0301-1500,same_site25,2 Cib,0,152/1
+0301-1500,same_site25,3 Caban,0,152/2
+0301-1500,same_site25,4 Eznab,0,152/3 381/1
+0301-1500,same_site25,5 Cauac,0,293/1 381/2
+0301-1500,same_site25,6 Ahau,0,293/2 381/3
+0301-1500,same_site25,7 Imix,0,293/3
+0301-1500,same_site25,8 Ik,1,117/1
+0301-1500,same_site25,9 Akbal,0,29/1 117/2
+0301-1500,same_site25,10 Kan,0,29/2 117/3 346/1
+0301-1500,same_site25,11 Chicchan,0,29/3 346/2
+0301-1500,same_site25,12 Cimi,2,258/1 346/3
+0301-1500,same_site25,13 Manik,0,258/2
+0301-1500,same_site25,1 Lamat,0,170/1 258/3
+0301-1500,same_site25,2 Muluc,0,82/1 170/2 399/1
+0301-1500,same_site25,3 Oc,0,82/2 170/3 399/2
+0301-1500,same_site25,4 Chuen,2,82/3 311/1 399/3
+0301-1500,same_site25,5 Eb,0,311/2
+0301-1500,same_site25,6 Ben,0,223/1 311/3
+0301-1500,same_site25,7 Ix,0,135/1 223/2
+0301-1500,same_site25,8 Men,1,47/1 135/2 223/3
+0301-1500,same_site25,9 Cib,0,47/2 135/3 364/1
+0301-1500,same_site25,10 Caban,0,47/3 276/1 364/2
+0301-1500,same_site25,11 Eznab,0,276/2 364/3
+0301-1500,same_site25,12 Cauac,0,188/1 276/3
+0301-1500,same_site25,13 Ahau,0,100/1 188/2
+1151-1500,union,1 Imix,0,12/1 100/2 188/3
+1151-1500,union,2 Ik,0,12/2 100/3 329/1
+1151-1500,union,3 Akbal,0,12/3 329/2
+1151-1500,union,4 Kan,0,241/1 329/3
+1151-1500,union,5 Chicchan,0,241/2
+1151-1500,union,6 Cimi,0,65/1 241/3
+1151-1500,union,7 Manik,0,65/2
+1151-1500,union,8 Lamat,0,65/3
+1151-1500,union,9 Muluc,0,
+1151-1500,union,10 Oc,0,206/1
+1151-1500,union,11 Chuen,0,206/2
+1151-1500,union,12 Eb,0,206/3
+1151-1500,union,13 Ben,0,
+1151-1500,union,1 Ix,0,
+1151-1500,union,2 Men,0,
+1151-1500,union,3 Cib,0,
+1151-1500,union,4 Caban,0,
+1151-1500,union,5 Eznab,0,
+1151-1500,union,6 Cauac,0,
+1151-1500,union,7 Ahau,0,
+1151-1500,union,8 Imix,0,
+1151-1500,union,9 Ik,0,
+1151-1500,union,10 Akbal,0,
+1151-1500,union,11 Kan,0,
+1151-1500,union,12 Chicchan,0,
+1151-1500,union,13 Cimi,0,
+1151-1500,union,1 Manik,0,
+1151-1500,union,2 Lamat,0,
+1151-1500,union,3 Muluc,0,
+1151-1500,union,4 Oc,0,
+1151-1500,union,5 Chuen,0,
+1151-1500,union,6 Eb,0,
+1151-1500,union,7 Ben,0,
+1151-1500,union,8 Ix,0,
+1151-1500,union,9 Men,0,
+1151-1500,union,10 Cib,0,
+1151-1500,union,11 Caban,0,
+1151-1500,union,12 Eznab,0,
+1151-1500,union,13 Cauac,0,
+1151-1500,union,1 Ahau,0,
+1151-1500,union,2 Imix,0,
+1151-1500,union,3 Ik,0,
+1151-1500,union,4 Akbal,0,
+1151-1500,union,5 Kan,0,
+1151-1500,union,6 Chicchan,0,
+1151-1500,union,7 Cimi,0,
+1151-1500,union,8 Manik,0,
+1151-1500,union,9 Lamat,0,
+1151-1500,union,10 Muluc,0,
+1151-1500,union,11 Oc,0,
+1151-1500,union,12 Chuen,0,
+1151-1500,union,13 Eb,0,
+1151-1500,union,1 Ben,0,
+1151-1500,union,2 Ix,0,
+1151-1500,union,3 Men,0,
+1151-1500,union,4 Cib,0,
+1151-1500,union,5 Caban,0,
+1151-1500,union,6 Eznab,0,
+1151-1500,union,7 Cauac,0,
+1151-1500,union,8 Ahau,0,
+1151-1500,union,9 Imix,0,
+1151-1500,union,10 Ik,0,287/1
+1151-1500,union,11 Akbal,1,287/2
+1151-1500,union,12 Kan,2,287/3
+1151-1500,union,13 Chicchan,0,111/1
+1151-1500,union,1 Cimi,2,23/1 111/2
+1151-1500,union,2 Manik,0,23/2 111/3 340/1
+1151-1500,union,3 Lamat,3,23/3 340/2
+1151-1500,union,4 Muluc,0,252/1 340/3
+1151-1500,union,5 Oc,2,164/1 252/2
+1151-1500,union,6 Chuen,0,76/1 164/2 252/3
+1151-1500,union,7 Eb,1,76/2 164/3 393/1
+1151-1500,union,8 Ben,0,76/3 393/2
+1151-1500,union,9 Ix,1,305/1 393/3
+1151-1500,union,10 Men,0,305/2
+1151-1500,union,11 Cib,1,129/1 217/1 305/3
+1151-1500,union,12 Caban,0,129/2 217/2
+1151-1500,union,13 Eznab,0,41/1 129/3 217/3
+1151-1500,union,1 Cauac,0,41/2 358/1
+1151-1500,union,2 Ahau,0,41/3 270/1 358/2
+1151-1500,union,3 Imix,0,270/2 358/3
+1151-1500,union,4 Ik,0,182/1 270/3
+1151-1500,union,5 Akbal,0,94/1 182/2
+1151-1500,union,6 Kan,0,6/1 94/2 182/3
+1151-1500,union,7 Chicchan,0,6/2 94/3 323/1
+1151-1500,union,8 Cimi,0,6/3 323/2
+1151-1500,union,9 Manik,0,235/1 323/3
+1151-1500,union,10 Lamat,0,147/1 235/2
+1151-1500,union,11 Muluc,0,59/1 147/2 235/3
+1151-1500,union,12 Oc,0,59/2 147/3 376/1
+1151-1500,union,13 Chuen,0,59/3 376/2
+1151-1500,union,1 Eb,0,376/3
+1151-1500,union,2 Ben,0,200/1
+1151-1500,union,3 Ix,0,200/2
+1151-1500,union,4 Men,0,200/3
+1151-1500,union,5 Cib,0,
+1151-1500,union,6 Caban,0,
+1151-1500,union,7 Eznab,0,
+1151-1500,union,8 Cauac,0,
+1151-1500,union,9 Ahau,0,
+1151-1500,union,10 Imix,0,
+1151-1500,union,11 Ik,0,
+1151-1500,union,12 Akbal,0,
+1151-1500,union,13 Kan,0,
+1151-1500,union,1 Chicchan,0,
+1151-1500,union,2 Cimi,0,
+1151-1500,union,3 Manik,0,
+1151-1500,union,4 Lamat,0,
+1151-1500,union,5 Muluc,0,
+1151-1500,union,6 Oc,0,
+1151-1500,union,7 Chuen,0,
+1151-1500,union,8 Eb,0,
+1151-1500,union,9 Ben,0,
+1151-1500,union,10 Ix,0,
+1151-1500,union,11 Men,0,
+1151-1500,union,12 Cib,0,
+1151-1500,union,13 Caban,0,
+1151-1500,union,1 Eznab,0,
+1151-1500,union,2 Cauac,0,
+1151-1500,union,3 Ahau,0,
+1151-1500,union,4 Imix,0,
+1151-1500,union,5 Ik,0,
+1151-1500,union,6 Akbal,0,
+1151-1500,union,7 Kan,0,
+1151-1500,union,8 Chicchan,0,
+1151-1500,union,9 Cimi,0,
+1151-1500,union,10 Manik,0,
+1151-1500,union,11 Lamat,0,
+1151-1500,union,12 Muluc,0,
+1151-1500,union,13 Oc,0,
+1151-1500,union,1 Chuen,0,
+1151-1500,union,2 Eb,0,
+1151-1500,union,3 Ben,0,
+1151-1500,union,4 Ix,0,
+1151-1500,union,5 Men,0,
+1151-1500,union,6 Cib,0,
+1151-1500,union,7 Caban,0,
+1151-1500,union,8 Eznab,0,
+1151-1500,union,9 Cauac,0,
+1151-1500,union,10 Ahau,0,
+1151-1500,union,11 Imix,0,
+1151-1500,union,12 Ik,0,
+1151-1500,union,13 Akbal,0,
+1151-1500,union,1 Kan,0,
+1151-1500,union,2 Chicchan,0,
+1151-1500,union,3 Cimi,0,
+1151-1500,union,4 Manik,0,
+1151-1500,union,5 Lamat,0,
+1151-1500,union,6 Muluc,0,17/1
+1151-1500,union,7 Oc,0,17/2
+1151-1500,union,8 Chuen,0,17/3
+1151-1500,union,9 Eb,0,246/1
+1151-1500,union,10 Ben,0,158/1 246/2
+1151-1500,union,11 Ix,0,158/2 246/3
+1151-1500,union,12 Men,0,158/3 387/1
+1151-1500,union,13 Cib,0,299/1 387/2
+1151-1500,union,1 Caban,1,299/2 387/3
+1151-1500,union,2 Eznab,2,211/1 299/3
+1151-1500,union,3 Cauac,0,123/1 211/2
+1151-1500,union,4 Ahau,0,123/2 211/3
+1151-1500,union,5 Imix,0,35/1 123/3
+1151-1500,union,6 Ik,1,35/2 352/1
+1151-1500,union,7 Akbal,0,35/3 264/1 352/2
+1151-1500,union,8 Kan,0,264/2 352/3
+1151-1500,union,9 Chicchan,1,176/1 264/3
+1151-1500,union,10 Cimi,0,88/1 176/2 405/1
+1151-1500,union,11 Manik,0,88/2 176/3 405/2
+1151-1500,union,12 Lamat,0,88/3 317/1 405/3
+1151-1500,union,13 Muluc,0,317/2
+1151-1500,union,1 Oc,0,229/1 317/3
+1151-1500,union,2 Chuen,0,141/1 229/2
+1151-1500,union,3 Eb,0,53/1 141/2 229/3
+1151-1500,union,4 Ben,0,53/2 141/3 370/1
+1151-1500,union,5 Ix,0,53/3 282/1 370/2
+1151-1500,union,6 Men,0,282/2 370/3
+1151-1500,union,7 Cib,0,194/1 282/3
+1151-1500,union,8 Caban,0,106/1 194/2
+1151-1500,union,9 Eznab,0,106/2 194/3
+1151-1500,union,10 Cauac,0,106/3 335/1
+1151-1500,union,11 Ahau,0,335/2
+1151-1500,union,12 Imix,0,335/3
+1151-1500,union,13 Ik,0,
+1151-1500,union,1 Akbal,0,71/1
+1151-1500,union,2 Kan,0,71/2
+1151-1500,union,3 Chicchan,0,71/3
+1151-1500,union,4 Cimi,0,
+1151-1500,union,5 Manik,0,
+1151-1500,union,6 Lamat,0,
+1151-1500,union,7 Muluc,0,
+1151-1500,union,8 Oc,0,
+1151-1500,union,9 Chuen,0,
+1151-1500,union,10 Eb,0,
+1151-1500,union,11 Ben,0,
+1151-1500,union,12 Ix,0,
+1151-1500,union,13 Men,0,
+1151-1500,union,1 Cib,0,
+1151-1500,union,2 Caban,0,
+1151-1500,union,3 Eznab,0,
+1151-1500,union,4 Cauac,0,
+1151-1500,union,5 Ahau,0,
+1151-1500,union,6 Imix,0,
+1151-1500,union,7 Ik,0,
+1151-1500,union,8 Akbal,0,
+1151-1500,union,9 Kan,0,
+1151-1500,union,10 Chicchan,0,
+1151-1500,union,11 Cimi,0,
+1151-1500,union,12 Manik,0,
+1151-1500,union,13 Lamat,0,
+1151-1500,union,1 Muluc,0,
+1151-1500,union,2 Oc,0,
+1151-1500,union,3 Chuen,0,
+1151-1500,union,4 Eb,0,
+1151-1500,union,5 Ben,0,
+1151-1500,union,6 Ix,0,
+1151-1500,union,7 Men,0,
+1151-1500,union,8 Cib,0,
+1151-1500,union,9 Caban,0,
+1151-1500,union,10 Eznab,0,
+1151-1500,union,11 Cauac,0,
+1151-1500,union,12 Ahau,0,
+1151-1500,union,13 Imix,0,
+1151-1500,union,1 Ik,0,
+1151-1500,union,2 Akbal,0,
+1151-1500,union,3 Kan,0,
+1151-1500,union,4 Chicchan,0,
+1151-1500,union,5 Cimi,0,
+1151-1500,union,6 Manik,0,
+1151-1500,union,7 Lamat,0,
+1151-1500,union,8 Muluc,0,
+1151-1500,union,9 Oc,0,
+1151-1500,union,10 Chuen,1,
+1151-1500,union,11 Eb,0,
+1151-1500,union,12 Ben,1,
+1151-1500,union,13 Ix,0,
+1151-1500,union,1 Men,0,
+1151-1500,union,2 Cib,0,152/1
+1151-1500,union,3 Caban,0,152/2
+1151-1500,union,4 Eznab,0,152/3 381/1
+1151-1500,union,5 Cauac,0,293/1 381/2
+1151-1500,union,6 Ahau,0,293/2 381/3
+1151-1500,union,7 Imix,0,293/3
+1151-1500,union,8 Ik,4,117/1
+1151-1500,union,9 Akbal,0,29/1 117/2
+1151-1500,union,10 Kan,0,29/2 117/3 346/1
+1151-1500,union,11 Chicchan,0,29/3 346/2
+1151-1500,union,12 Cimi,2,258/1 346/3
+1151-1500,union,13 Manik,0,258/2
+1151-1500,union,1 Lamat,1,170/1 258/3
+1151-1500,union,2 Muluc,0,82/1 170/2 399/1
+1151-1500,union,3 Oc,1,82/2 170/3 399/2
+1151-1500,union,4 Chuen,2,82/3 311/1 399/3
+1151-1500,union,5 Eb,0,311/2
+1151-1500,union,6 Ben,0,223/1 311/3
+1151-1500,union,7 Ix,0,135/1 223/2
+1151-1500,union,8 Men,2,47/1 135/2 223/3
+1151-1500,union,9 Cib,0,47/2 135/3 364/1
+1151-1500,union,10 Caban,1,47/3 276/1 364/2
+1151-1500,union,11 Eznab,0,276/2 364/3
+1151-1500,union,12 Cauac,0,188/1 276/3
+1151-1500,union,13 Ahau,0,100/1 188/2
+1151-1500,same_site,1 Imix,0,12/1 100/2 188/3
+1151-1500,same_site,2 Ik,0,12/2 100/3 329/1
+1151-1500,same_site,3 Akbal,0,12/3 329/2
+1151-1500,same_site,4 Kan,0,241/1 329/3
+1151-1500,same_site,5 Chicchan,0,241/2
+1151-1500,same_site,6 Cimi,0,65/1 241/3
+1151-1500,same_site,7 Manik,0,65/2
+1151-1500,same_site,8 Lamat,0,65/3
+1151-1500,same_site,9 Muluc,0,
+1151-1500,same_site,10 Oc,0,206/1
+1151-1500,same_site,11 Chuen,0,206/2
+1151-1500,same_site,12 Eb,0,206/3
+1151-1500,same_site,13 Ben,0,
+1151-1500,same_site,1 Ix,0,
+1151-1500,same_site,2 Men,0,
+1151-1500,same_site,3 Cib,0,
+1151-1500,same_site,4 Caban,0,
+1151-1500,same_site,5 Eznab,0,
+1151-1500,same_site,6 Cauac,0,
+1151-1500,same_site,7 Ahau,0,
+1151-1500,same_site,8 Imix,0,
+1151-1500,same_site,9 Ik,0,
+1151-1500,same_site,10 Akbal,0,
+1151-1500,same_site,11 Kan,0,
+1151-1500,same_site,12 Chicchan,0,
+1151-1500,same_site,13 Cimi,0,
+1151-1500,same_site,1 Manik,0,
+1151-1500,same_site,2 Lamat,0,
+1151-1500,same_site,3 Muluc,0,
+1151-1500,same_site,4 Oc,0,
+1151-1500,same_site,5 Chuen,0,
+1151-1500,same_site,6 Eb,0,
+1151-1500,same_site,7 Ben,0,
+1151-1500,same_site,8 Ix,0,
+1151-1500,same_site,9 Men,0,
+1151-1500,same_site,10 Cib,0,
+1151-1500,same_site,11 Caban,0,
+1151-1500,same_site,12 Eznab,0,
+1151-1500,same_site,13 Cauac,0,
+1151-1500,same_site,1 Ahau,0,
+1151-1500,same_site,2 Imix,0,
+1151-1500,same_site,3 Ik,0,
+1151-1500,same_site,4 Akbal,0,
+1151-1500,same_site,5 Kan,0,
+1151-1500,same_site,6 Chicchan,0,
+1151-1500,same_site,7 Cimi,0,
+1151-1500,same_site,8 Manik,0,
+1151-1500,same_site,9 Lamat,0,
+1151-1500,same_site,10 Muluc,0,
+1151-1500,same_site,11 Oc,0,
+1151-1500,same_site,12 Chuen,0,
+1151-1500,same_site,13 Eb,0,
+1151-1500,same_site,1 Ben,0,
+1151-1500,same_site,2 Ix,0,
+1151-1500,same_site,3 Men,0,
+1151-1500,same_site,4 Cib,0,
+1151-1500,same_site,5 Caban,0,
+1151-1500,same_site,6 Eznab,0,
+1151-1500,same_site,7 Cauac,0,
+1151-1500,same_site,8 Ahau,0,
+1151-1500,same_site,9 Imix,0,
+1151-1500,same_site,10 Ik,0,287/1
+1151-1500,same_site,11 Akbal,1,287/2
+1151-1500,same_site,12 Kan,2,287/3
+1151-1500,same_site,13 Chicchan,0,111/1
+1151-1500,same_site,1 Cimi,2,23/1 111/2
+1151-1500,same_site,2 Manik,0,23/2 111/3 340/1
+1151-1500,same_site,3 Lamat,3,23/3 340/2
+1151-1500,same_site,4 Muluc,0,252/1 340/3
+1151-1500,same_site,5 Oc,2,164/1 252/2
+1151-1500,same_site,6 Chuen,0,76/1 164/2 252/3
+1151-1500,same_site,7 Eb,1,76/2 164/3 393/1
+1151-1500,same_site,8 Ben,0,76/3 393/2
+1151-1500,same_site,9 Ix,1,305/1 393/3
+1151-1500,same_site,10 Men,0,305/2
+1151-1500,same_site,11 Cib,1,129/1 217/1 305/3
+1151-1500,same_site,12 Caban,0,129/2 217/2
+1151-1500,same_site,13 Eznab,0,41/1 129/3 217/3
+1151-1500,same_site,1 Cauac,0,41/2 358/1
+1151-1500,same_site,2 Ahau,0,41/3 270/1 358/2
+1151-1500,same_site,3 Imix,0,270/2 358/3
+1151-1500,same_site,4 Ik,0,182/1 270/3
+1151-1500,same_site,5 Akbal,0,94/1 182/2
+1151-1500,same_site,6 Kan,0,6/1 94/2 182/3
+1151-1500,same_site,7 Chicchan,0,6/2 94/3 323/1
+1151-1500,same_site,8 Cimi,0,6/3 323/2
+1151-1500,same_site,9 Manik,0,235/1 323/3
+1151-1500,same_site,10 Lamat,0,147/1 235/2
+1151-1500,same_site,11 Muluc,0,59/1 147/2 235/3
+1151-1500,same_site,12 Oc,0,59/2 147/3 376/1
+1151-1500,same_site,13 Chuen,0,59/3 376/2
+1151-1500,same_site,1 Eb,0,376/3
+1151-1500,same_site,2 Ben,0,200/1
+1151-1500,same_site,3 Ix,0,200/2
+1151-1500,same_site,4 Men,0,200/3
+1151-1500,same_site,5 Cib,0,
+1151-1500,same_site,6 Caban,0,
+1151-1500,same_site,7 Eznab,0,
+1151-1500,same_site,8 Cauac,0,
+1151-1500,same_site,9 Ahau,0,
+1151-1500,same_site,10 Imix,0,
+1151-1500,same_site,11 Ik,0,
+1151-1500,same_site,12 Akbal,0,
+1151-1500,same_site,13 Kan,0,
+1151-1500,same_site,1 Chicchan,0,
+1151-1500,same_site,2 Cimi,0,
+1151-1500,same_site,3 Manik,0,
+1151-1500,same_site,4 Lamat,0,
+1151-1500,same_site,5 Muluc,0,
+1151-1500,same_site,6 Oc,0,
+1151-1500,same_site,7 Chuen,0,
+1151-1500,same_site,8 Eb,0,
+1151-1500,same_site,9 Ben,0,
+1151-1500,same_site,10 Ix,0,
+1151-1500,same_site,11 Men,0,
+1151-1500,same_site,12 Cib,0,
+1151-1500,same_site,13 Caban,0,
+1151-1500,same_site,1 Eznab,0,
+1151-1500,same_site,2 Cauac,0,
+1151-1500,same_site,3 Ahau,0,
+1151-1500,same_site,4 Imix,0,
+1151-1500,same_site,5 Ik,0,
+1151-1500,same_site,6 Akbal,0,
+1151-1500,same_site,7 Kan,0,
+1151-1500,same_site,8 Chicchan,0,
+1151-1500,same_site,9 Cimi,0,
+1151-1500,same_site,10 Manik,0,
+1151-1500,same_site,11 Lamat,0,
+1151-1500,same_site,12 Muluc,0,
+1151-1500,same_site,13 Oc,0,
+1151-1500,same_site,1 Chuen,0,
+1151-1500,same_site,2 Eb,0,
+1151-1500,same_site,3 Ben,0,
+1151-1500,same_site,4 Ix,0,
+1151-1500,same_site,5 Men,0,
+1151-1500,same_site,6 Cib,0,
+1151-1500,same_site,7 Caban,0,
+1151-1500,same_site,8 Eznab,0,
+1151-1500,same_site,9 Cauac,0,
+1151-1500,same_site,10 Ahau,0,
+1151-1500,same_site,11 Imix,0,
+1151-1500,same_site,12 Ik,0,
+1151-1500,same_site,13 Akbal,0,
+1151-1500,same_site,1 Kan,0,
+1151-1500,same_site,2 Chicchan,0,
+1151-1500,same_site,3 Cimi,0,
+1151-1500,same_site,4 Manik,0,
+1151-1500,same_site,5 Lamat,0,
+1151-1500,same_site,6 Muluc,0,17/1
+1151-1500,same_site,7 Oc,0,17/2
+1151-1500,same_site,8 Chuen,0,17/3
+1151-1500,same_site,9 Eb,0,246/1
+1151-1500,same_site,10 Ben,0,158/1 246/2
+1151-1500,same_site,11 Ix,0,158/2 246/3
+1151-1500,same_site,12 Men,0,158/3 387/1
+1151-1500,same_site,13 Cib,0,299/1 387/2
+1151-1500,same_site,1 Caban,1,299/2 387/3
+1151-1500,same_site,2 Eznab,2,211/1 299/3
+1151-1500,same_site,3 Cauac,0,123/1 211/2
+1151-1500,same_site,4 Ahau,0,123/2 211/3
+1151-1500,same_site,5 Imix,0,35/1 123/3
+1151-1500,same_site,6 Ik,1,35/2 352/1
+1151-1500,same_site,7 Akbal,0,35/3 264/1 352/2
+1151-1500,same_site,8 Kan,0,264/2 352/3
+1151-1500,same_site,9 Chicchan,1,176/1 264/3
+1151-1500,same_site,10 Cimi,0,88/1 176/2 405/1
+1151-1500,same_site,11 Manik,0,88/2 176/3 405/2
+1151-1500,same_site,12 Lamat,0,88/3 317/1 405/3
+1151-1500,same_site,13 Muluc,0,317/2
+1151-1500,same_site,1 Oc,0,229/1 317/3
+1151-1500,same_site,2 Chuen,0,141/1 229/2
+1151-1500,same_site,3 Eb,0,53/1 141/2 229/3
+1151-1500,same_site,4 Ben,0,53/2 141/3 370/1
+1151-1500,same_site,5 Ix,0,53/3 282/1 370/2
+1151-1500,same_site,6 Men,0,282/2 370/3
+1151-1500,same_site,7 Cib,0,194/1 282/3
+1151-1500,same_site,8 Caban,0,106/1 194/2
+1151-1500,same_site,9 Eznab,0,106/2 194/3
+1151-1500,same_site,10 Cauac,0,106/3 335/1
+1151-1500,same_site,11 Ahau,0,335/2
+1151-1500,same_site,12 Imix,0,335/3
+1151-1500,same_site,13 Ik,0,
+1151-1500,same_site,1 Akbal,0,71/1
+1151-1500,same_site,2 Kan,0,71/2
+1151-1500,same_site,3 Chicchan,0,71/3
+1151-1500,same_site,4 Cimi,0,
+1151-1500,same_site,5 Manik,0,
+1151-1500,same_site,6 Lamat,0,
+1151-1500,same_site,7 Muluc,0,
+1151-1500,same_site,8 Oc,0,
+1151-1500,same_site,9 Chuen,0,
+1151-1500,same_site,10 Eb,0,
+1151-1500,same_site,11 Ben,0,
+1151-1500,same_site,12 Ix,0,
+1151-1500,same_site,13 Men,0,
+1151-1500,same_site,1 Cib,0,
+1151-1500,same_site,2 Caban,0,
+1151-1500,same_site,3 Eznab,0,
+1151-1500,same_site,4 Cauac,0,
+1151-1500,same_site,5 Ahau,0,
+1151-1500,same_site,6 Imix,0,
+1151-1500,same_site,7 Ik,0,
+1151-1500,same_site,8 Akbal,0,
+1151-1500,same_site,9 Kan,0,
+1151-1500,same_site,10 Chicchan,0,
+1151-1500,same_site,11 Cimi,0,
+1151-1500,same_site,12 Manik,0,
+1151-1500,same_site,13 Lamat,0,
+1151-1500,same_site,1 Muluc,0,
+1151-1500,same_site,2 Oc,0,
+1151-1500,same_site,3 Chuen,0,
+1151-1500,same_site,4 Eb,0,
+1151-1500,same_site,5 Ben,0,
+1151-1500,same_site,6 Ix,0,
+1151-1500,same_site,7 Men,0,
+1151-1500,same_site,8 Cib,0,
+1151-1500,same_site,9 Caban,0,
+1151-1500,same_site,10 Eznab,0,
+1151-1500,same_site,11 Cauac,0,
+1151-1500,same_site,12 Ahau,0,
+1151-1500,same_site,13 Imix,0,
+1151-1500,same_site,1 Ik,0,
+1151-1500,same_site,2 Akbal,0,
+1151-1500,same_site,3 Kan,0,
+1151-1500,same_site,4 Chicchan,0,
+1151-1500,same_site,5 Cimi,0,
+1151-1500,same_site,6 Manik,0,
+1151-1500,same_site,7 Lamat,0,
+1151-1500,same_site,8 Muluc,0,
+1151-1500,same_site,9 Oc,0,
+1151-1500,same_site,10 Chuen,1,
+1151-1500,same_site,11 Eb,0,
+1151-1500,same_site,12 Ben,1,
+1151-1500,same_site,13 Ix,0,
+1151-1500,same_site,1 Men,0,
+1151-1500,same_site,2 Cib,0,152/1
+1151-1500,same_site,3 Caban,0,152/2
+1151-1500,same_site,4 Eznab,0,152/3 381/1
+1151-1500,same_site,5 Cauac,0,293/1 381/2
+1151-1500,same_site,6 Ahau,0,293/2 381/3
+1151-1500,same_site,7 Imix,0,293/3
+1151-1500,same_site,8 Ik,4,117/1
+1151-1500,same_site,9 Akbal,0,29/1 117/2
+1151-1500,same_site,10 Kan,0,29/2 117/3 346/1
+1151-1500,same_site,11 Chicchan,0,29/3 346/2
+1151-1500,same_site,12 Cimi,2,258/1 346/3
+1151-1500,same_site,13 Manik,0,258/2
+1151-1500,same_site,1 Lamat,1,170/1 258/3
+1151-1500,same_site,2 Muluc,0,82/1 170/2 399/1
+1151-1500,same_site,3 Oc,1,82/2 170/3 399/2
+1151-1500,same_site,4 Chuen,2,82/3 311/1 399/3
+1151-1500,same_site,5 Eb,0,311/2
+1151-1500,same_site,6 Ben,0,223/1 311/3
+1151-1500,same_site,7 Ix,0,135/1 223/2
+1151-1500,same_site,8 Men,2,47/1 135/2 223/3
+1151-1500,same_site,9 Cib,0,47/2 135/3 364/1
+1151-1500,same_site,10 Caban,1,47/3 276/1 364/2
+1151-1500,same_site,11 Eznab,0,276/2 364/3
+1151-1500,same_site,12 Cauac,0,188/1 276/3
+1151-1500,same_site,13 Ahau,0,100/1 188/2
+1151-1500,same_site25,1 Imix,0,12/1 100/2 188/3
+1151-1500,same_site25,2 Ik,0,12/2 100/3 329/1
+1151-1500,same_site25,3 Akbal,0,12/3 329/2
+1151-1500,same_site25,4 Kan,0,241/1 329/3
+1151-1500,same_site25,5 Chicchan,0,241/2
+1151-1500,same_site25,6 Cimi,0,65/1 241/3
+1151-1500,same_site25,7 Manik,0,65/2
+1151-1500,same_site25,8 Lamat,0,65/3
+1151-1500,same_site25,9 Muluc,0,
+1151-1500,same_site25,10 Oc,0,206/1
+1151-1500,same_site25,11 Chuen,0,206/2
+1151-1500,same_site25,12 Eb,0,206/3
+1151-1500,same_site25,13 Ben,0,
+1151-1500,same_site25,1 Ix,0,
+1151-1500,same_site25,2 Men,0,
+1151-1500,same_site25,3 Cib,0,
+1151-1500,same_site25,4 Caban,0,
+1151-1500,same_site25,5 Eznab,0,
+1151-1500,same_site25,6 Cauac,0,
+1151-1500,same_site25,7 Ahau,0,
+1151-1500,same_site25,8 Imix,0,
+1151-1500,same_site25,9 Ik,0,
+1151-1500,same_site25,10 Akbal,0,
+1151-1500,same_site25,11 Kan,0,
+1151-1500,same_site25,12 Chicchan,0,
+1151-1500,same_site25,13 Cimi,0,
+1151-1500,same_site25,1 Manik,0,
+1151-1500,same_site25,2 Lamat,0,
+1151-1500,same_site25,3 Muluc,0,
+1151-1500,same_site25,4 Oc,0,
+1151-1500,same_site25,5 Chuen,0,
+1151-1500,same_site25,6 Eb,0,
+1151-1500,same_site25,7 Ben,0,
+1151-1500,same_site25,8 Ix,0,
+1151-1500,same_site25,9 Men,0,
+1151-1500,same_site25,10 Cib,0,
+1151-1500,same_site25,11 Caban,0,
+1151-1500,same_site25,12 Eznab,0,
+1151-1500,same_site25,13 Cauac,0,
+1151-1500,same_site25,1 Ahau,0,
+1151-1500,same_site25,2 Imix,0,
+1151-1500,same_site25,3 Ik,0,
+1151-1500,same_site25,4 Akbal,0,
+1151-1500,same_site25,5 Kan,0,
+1151-1500,same_site25,6 Chicchan,0,
+1151-1500,same_site25,7 Cimi,0,
+1151-1500,same_site25,8 Manik,0,
+1151-1500,same_site25,9 Lamat,0,
+1151-1500,same_site25,10 Muluc,0,
+1151-1500,same_site25,11 Oc,0,
+1151-1500,same_site25,12 Chuen,0,
+1151-1500,same_site25,13 Eb,0,
+1151-1500,same_site25,1 Ben,0,
+1151-1500,same_site25,2 Ix,0,
+1151-1500,same_site25,3 Men,0,
+1151-1500,same_site25,4 Cib,0,
+1151-1500,same_site25,5 Caban,0,
+1151-1500,same_site25,6 Eznab,0,
+1151-1500,same_site25,7 Cauac,0,
+1151-1500,same_site25,8 Ahau,0,
+1151-1500,same_site25,9 Imix,0,
+1151-1500,same_site25,10 Ik,0,287/1
+1151-1500,same_site25,11 Akbal,0,287/2
+1151-1500,same_site25,12 Kan,2,287/3
+1151-1500,same_site25,13 Chicchan,0,111/1
+1151-1500,same_site25,1 Cimi,0,23/1 111/2
+1151-1500,same_site25,2 Manik,0,23/2 111/3 340/1
+1151-1500,same_site25,3 Lamat,1,23/3 340/2
+1151-1500,same_site25,4 Muluc,0,252/1 340/3
+1151-1500,same_site25,5 Oc,1,164/1 252/2
+1151-1500,same_site25,6 Chuen,0,76/1 164/2 252/3
+1151-1500,same_site25,7 Eb,1,76/2 164/3 393/1
+1151-1500,same_site25,8 Ben,0,76/3 393/2
+1151-1500,same_site25,9 Ix,0,305/1 393/3
+1151-1500,same_site25,10 Men,0,305/2
+1151-1500,same_site25,11 Cib,0,129/1 217/1 305/3
+1151-1500,same_site25,12 Caban,0,129/2 217/2
+1151-1500,same_site25,13 Eznab,0,41/1 129/3 217/3
+1151-1500,same_site25,1 Cauac,0,41/2 358/1
+1151-1500,same_site25,2 Ahau,0,41/3 270/1 358/2
+1151-1500,same_site25,3 Imix,0,270/2 358/3
+1151-1500,same_site25,4 Ik,0,182/1 270/3
+1151-1500,same_site25,5 Akbal,0,94/1 182/2
+1151-1500,same_site25,6 Kan,0,6/1 94/2 182/3
+1151-1500,same_site25,7 Chicchan,0,6/2 94/3 323/1
+1151-1500,same_site25,8 Cimi,0,6/3 323/2
+1151-1500,same_site25,9 Manik,0,235/1 323/3
+1151-1500,same_site25,10 Lamat,0,147/1 235/2
+1151-1500,same_site25,11 Muluc,0,59/1 147/2 235/3
+1151-1500,same_site25,12 Oc,0,59/2 147/3 376/1
+1151-1500,same_site25,13 Chuen,0,59/3 376/2
+1151-1500,same_site25,1 Eb,0,376/3
+1151-1500,same_site25,2 Ben,0,200/1
+1151-1500,same_site25,3 Ix,0,200/2
+1151-1500,same_site25,4 Men,0,200/3
+1151-1500,same_site25,5 Cib,0,
+1151-1500,same_site25,6 Caban,0,
+1151-1500,same_site25,7 Eznab,0,
+1151-1500,same_site25,8 Cauac,0,
+1151-1500,same_site25,9 Ahau,0,
+1151-1500,same_site25,10 Imix,0,
+1151-1500,same_site25,11 Ik,0,
+1151-1500,same_site25,12 Akbal,0,
+1151-1500,same_site25,13 Kan,0,
+1151-1500,same_site25,1 Chicchan,0,
+1151-1500,same_site25,2 Cimi,0,
+1151-1500,same_site25,3 Manik,0,
+1151-1500,same_site25,4 Lamat,0,
+1151-1500,same_site25,5 Muluc,0,
+1151-1500,same_site25,6 Oc,0,
+1151-1500,same_site25,7 Chuen,0,
+1151-1500,same_site25,8 Eb,0,
+1151-1500,same_site25,9 Ben,0,
+1151-1500,same_site25,10 Ix,0,
+1151-1500,same_site25,11 Men,0,
+1151-1500,same_site25,12 Cib,0,
+1151-1500,same_site25,13 Caban,0,
+1151-1500,same_site25,1 Eznab,0,
+1151-1500,same_site25,2 Cauac,0,
+1151-1500,same_site25,3 Ahau,0,
+1151-1500,same_site25,4 Imix,0,
+1151-1500,same_site25,5 Ik,0,
+1151-1500,same_site25,6 Akbal,0,
+1151-1500,same_site25,7 Kan,0,
+1151-1500,same_site25,8 Chicchan,0,
+1151-1500,same_site25,9 Cimi,0,
+1151-1500,same_site25,10 Manik,0,
+1151-1500,same_site25,11 Lamat,0,
+1151-1500,same_site25,12 Muluc,0,
+1151-1500,same_site25,13 Oc,0,
+1151-1500,same_site25,1 Chuen,0,
+1151-1500,same_site25,2 Eb,0,
+1151-1500,same_site25,3 Ben,0,
+1151-1500,same_site25,4 Ix,0,
+1151-1500,same_site25,5 Men,0,
+1151-1500,same_site25,6 Cib,0,
+1151-1500,same_site25,7 Caban,0,
+1151-1500,same_site25,8 Eznab,0,
+1151-1500,same_site25,9 Cauac,0,
+1151-1500,same_site25,10 Ahau,0,
+1151-1500,same_site25,11 Imix,0,
+1151-1500,same_site25,12 Ik,0,
+1151-1500,same_site25,13 Akbal,0,
+1151-1500,same_site25,1 Kan,0,
+1151-1500,same_site25,2 Chicchan,0,
+1151-1500,same_site25,3 Cimi,0,
+1151-1500,same_site25,4 Manik,0,
+1151-1500,same_site25,5 Lamat,0,
+1151-1500,same_site25,6 Muluc,0,17/1
+1151-1500,same_site25,7 Oc,0,17/2
+1151-1500,same_site25,8 Chuen,0,17/3
+1151-1500,same_site25,9 Eb,0,246/1
+1151-1500,same_site25,10 Ben,0,158/1 246/2
+1151-1500,same_site25,11 Ix,0,158/2 246/3
+1151-1500,same_site25,12 Men,0,158/3 387/1
+1151-1500,same_site25,13 Cib,0,299/1 387/2
+1151-1500,same_site25,1 Caban,0,299/2 387/3
+1151-1500,same_site25,2 Eznab,0,211/1 299/3
+1151-1500,same_site25,3 Cauac,0,123/1 211/2
+1151-1500,same_site25,4 Ahau,0,123/2 211/3
+1151-1500,same_site25,5 Imix,0,35/1 123/3
+1151-1500,same_site25,6 Ik,1,35/2 352/1
+1151-1500,same_site25,7 Akbal,0,35/3 264/1 352/2
+1151-1500,same_site25,8 Kan,0,264/2 352/3
+1151-1500,same_site25,9 Chicchan,0,176/1 264/3
+1151-1500,same_site25,10 Cimi,0,88/1 176/2 405/1
+1151-1500,same_site25,11 Manik,0,88/2 176/3 405/2
+1151-1500,same_site25,12 Lamat,0,88/3 317/1 405/3
+1151-1500,same_site25,13 Muluc,0,317/2
+1151-1500,same_site25,1 Oc,0,229/1 317/3
+1151-1500,same_site25,2 Chuen,0,141/1 229/2
+1151-1500,same_site25,3 Eb,0,53/1 141/2 229/3
+1151-1500,same_site25,4 Ben,0,53/2 141/3 370/1
+1151-1500,same_site25,5 Ix,0,53/3 282/1 370/2
+1151-1500,same_site25,6 Men,0,282/2 370/3
+1151-1500,same_site25,7 Cib,0,194/1 282/3
+1151-1500,same_site25,8 Caban,0,106/1 194/2
+1151-1500,same_site25,9 Eznab,0,106/2 194/3
+1151-1500,same_site25,10 Cauac,0,106/3 335/1
+1151-1500,same_site25,11 Ahau,0,335/2
+1151-1500,same_site25,12 Imix,0,335/3
+1151-1500,same_site25,13 Ik,0,
+1151-1500,same_site25,1 Akbal,0,71/1
+1151-1500,same_site25,2 Kan,0,71/2
+1151-1500,same_site25,3 Chicchan,0,71/3
+1151-1500,same_site25,4 Cimi,0,
+1151-1500,same_site25,5 Manik,0,
+1151-1500,same_site25,6 Lamat,0,
+1151-1500,same_site25,7 Muluc,0,
+1151-1500,same_site25,8 Oc,0,
+1151-1500,same_site25,9 Chuen,0,
+1151-1500,same_site25,10 Eb,0,
+1151-1500,same_site25,11 Ben,0,
+1151-1500,same_site25,12 Ix,0,
+1151-1500,same_site25,13 Men,0,
+1151-1500,same_site25,1 Cib,0,
+1151-1500,same_site25,2 Caban,0,
+1151-1500,same_site25,3 Eznab,0,
+1151-1500,same_site25,4 Cauac,0,
+1151-1500,same_site25,5 Ahau,0,
+1151-1500,same_site25,6 Imix,0,
+1151-1500,same_site25,7 Ik,0,
+1151-1500,same_site25,8 Akbal,0,
+1151-1500,same_site25,9 Kan,0,
+1151-1500,same_site25,10 Chicchan,0,
+1151-1500,same_site25,11 Cimi,0,
+1151-1500,same_site25,12 Manik,0,
+1151-1500,same_site25,13 Lamat,0,
+1151-1500,same_site25,1 Muluc,0,
+1151-1500,same_site25,2 Oc,0,
+1151-1500,same_site25,3 Chuen,0,
+1151-1500,same_site25,4 Eb,0,
+1151-1500,same_site25,5 Ben,0,
+1151-1500,same_site25,6 Ix,0,
+1151-1500,same_site25,7 Men,0,
+1151-1500,same_site25,8 Cib,0,
+1151-1500,same_site25,9 Caban,0,
+1151-1500,same_site25,10 Eznab,0,
+1151-1500,same_site25,11 Cauac,0,
+1151-1500,same_site25,12 Ahau,0,
+1151-1500,same_site25,13 Imix,0,
+1151-1500,same_site25,1 Ik,0,
+1151-1500,same_site25,2 Akbal,0,
+1151-1500,same_site25,3 Kan,0,
+1151-1500,same_site25,4 Chicchan,0,
+1151-1500,same_site25,5 Cimi,0,
+1151-1500,same_site25,6 Manik,0,
+1151-1500,same_site25,7 Lamat,0,
+1151-1500,same_site25,8 Muluc,0,
+1151-1500,same_site25,9 Oc,0,
+1151-1500,same_site25,10 Chuen,1,
+1151-1500,same_site25,11 Eb,0,
+1151-1500,same_site25,12 Ben,0,
+1151-1500,same_site25,13 Ix,0,
+1151-1500,same_site25,1 Men,0,
+1151-1500,same_site25,2 Cib,0,152/1
+1151-1500,same_site25,3 Caban,0,152/2
+1151-1500,same_site25,4 Eznab,0,152/3 381/1
+1151-1500,same_site25,5 Cauac,0,293/1 381/2
+1151-1500,same_site25,6 Ahau,0,293/2 381/3
+1151-1500,same_site25,7 Imix,0,293/3
+1151-1500,same_site25,8 Ik,1,117/1
+1151-1500,same_site25,9 Akbal,0,29/1 117/2
+1151-1500,same_site25,10 Kan,0,29/2 117/3 346/1
+1151-1500,same_site25,11 Chicchan,0,29/3 346/2
+1151-1500,same_site25,12 Cimi,2,258/1 346/3
+1151-1500,same_site25,13 Manik,0,258/2
+1151-1500,same_site25,1 Lamat,0,170/1 258/3
+1151-1500,same_site25,2 Muluc,0,82/1 170/2 399/1
+1151-1500,same_site25,3 Oc,0,82/2 170/3 399/2
+1151-1500,same_site25,4 Chuen,2,82/3 311/1 399/3
+1151-1500,same_site25,5 Eb,0,311/2
+1151-1500,same_site25,6 Ben,0,223/1 311/3
+1151-1500,same_site25,7 Ix,0,135/1 223/2
+1151-1500,same_site25,8 Men,1,47/1 135/2 223/3
+1151-1500,same_site25,9 Cib,0,47/2 135/3 364/1
+1151-1500,same_site25,10 Caban,0,47/3 276/1 364/2
+1151-1500,same_site25,11 Eznab,0,276/2 364/3
+1151-1500,same_site25,12 Cauac,0,188/1 276/3
+1151-1500,same_site25,13 Ahau,0,100/1 188/2
+0301-1900,union,1 Imix,2,12/1 100/2 188/3
+0301-1900,union,2 Ik,1,12/2 100/3 329/1
+0301-1900,union,3 Akbal,0,12/3 329/2
+0301-1900,union,4 Kan,0,241/1 329/3
+0301-1900,union,5 Chicchan,0,241/2
+0301-1900,union,6 Cimi,1,65/1 241/3
+0301-1900,union,7 Manik,0,65/2
+0301-1900,union,8 Lamat,0,65/3
+0301-1900,union,9 Muluc,0,
+0301-1900,union,10 Oc,2,206/1
+0301-1900,union,11 Chuen,0,206/2
+0301-1900,union,12 Eb,0,206/3
+0301-1900,union,13 Ben,0,
+0301-1900,union,1 Ix,0,
+0301-1900,union,2 Men,0,
+0301-1900,union,3 Cib,0,
+0301-1900,union,4 Caban,0,
+0301-1900,union,5 Eznab,2,
+0301-1900,union,6 Cauac,0,
+0301-1900,union,7 Ahau,2,
+0301-1900,union,8 Imix,0,
+0301-1900,union,9 Ik,1,
+0301-1900,union,10 Akbal,1,
+0301-1900,union,11 Kan,0,
+0301-1900,union,12 Chicchan,0,
+0301-1900,union,13 Cimi,2,
+0301-1900,union,1 Manik,3,
+0301-1900,union,2 Lamat,0,
+0301-1900,union,3 Muluc,0,
+0301-1900,union,4 Oc,2,
+0301-1900,union,5 Chuen,1,
+0301-1900,union,6 Eb,1,
+0301-1900,union,7 Ben,0,
+0301-1900,union,8 Ix,0,
+0301-1900,union,9 Men,0,
+0301-1900,union,10 Cib,0,
+0301-1900,union,11 Caban,0,
+0301-1900,union,12 Eznab,0,
+0301-1900,union,13 Cauac,0,
+0301-1900,union,1 Ahau,0,
+0301-1900,union,2 Imix,0,
+0301-1900,union,3 Ik,0,
+0301-1900,union,4 Akbal,0,
+0301-1900,union,5 Kan,0,
+0301-1900,union,6 Chicchan,0,
+0301-1900,union,7 Cimi,0,
+0301-1900,union,8 Manik,1,
+0301-1900,union,9 Lamat,0,
+0301-1900,union,10 Muluc,1,
+0301-1900,union,11 Oc,0,
+0301-1900,union,12 Chuen,3,
+0301-1900,union,13 Eb,0,
+0301-1900,union,1 Ben,1,
+0301-1900,union,2 Ix,0,
+0301-1900,union,3 Men,5,
+0301-1900,union,4 Cib,0,
+0301-1900,union,5 Caban,1,
+0301-1900,union,6 Eznab,0,
+0301-1900,union,7 Cauac,4,
+0301-1900,union,8 Ahau,3,
+0301-1900,union,9 Imix,1,
+0301-1900,union,10 Ik,1,287/1
+0301-1900,union,11 Akbal,2,287/2
+0301-1900,union,12 Kan,3,287/3
+0301-1900,union,13 Chicchan,0,111/1
+0301-1900,union,1 Cimi,2,23/1 111/2
+0301-1900,union,2 Manik,1,23/2 111/3 340/1
+0301-1900,union,3 Lamat,3,23/3 340/2
+0301-1900,union,4 Muluc,0,252/1 340/3
+0301-1900,union,5 Oc,2,164/1 252/2
+0301-1900,union,6 Chuen,0,76/1 164/2 252/3
+0301-1900,union,7 Eb,1,76/2 164/3 393/1
+0301-1900,union,8 Ben,0,76/3 393/2
+0301-1900,union,9 Ix,1,305/1 393/3
+0301-1900,union,10 Men,0,305/2
+0301-1900,union,11 Cib,1,129/1 217/1 305/3
+0301-1900,union,12 Caban,0,129/2 217/2
+0301-1900,union,13 Eznab,0,41/1 129/3 217/3
+0301-1900,union,1 Cauac,0,41/2 358/1
+0301-1900,union,2 Ahau,0,41/3 270/1 358/2
+0301-1900,union,3 Imix,0,270/2 358/3
+0301-1900,union,4 Ik,0,182/1 270/3
+0301-1900,union,5 Akbal,0,94/1 182/2
+0301-1900,union,6 Kan,0,6/1 94/2 182/3
+0301-1900,union,7 Chicchan,1,6/2 94/3 323/1
+0301-1900,union,8 Cimi,0,6/3 323/2
+0301-1900,union,9 Manik,1,235/1 323/3
+0301-1900,union,10 Lamat,0,147/1 235/2
+0301-1900,union,11 Muluc,2,59/1 147/2 235/3
+0301-1900,union,12 Oc,0,59/2 147/3 376/1
+0301-1900,union,13 Chuen,2,59/3 376/2
+0301-1900,union,1 Eb,1,376/3
+0301-1900,union,2 Ben,2,200/1
+0301-1900,union,3 Ix,0,200/2
+0301-1900,union,4 Men,3,200/3
+0301-1900,union,5 Cib,2,
+0301-1900,union,6 Caban,1,
+0301-1900,union,7 Eznab,0,
+0301-1900,union,8 Cauac,3,
+0301-1900,union,9 Ahau,2,
+0301-1900,union,10 Imix,1,
+0301-1900,union,11 Ik,0,
+0301-1900,union,12 Akbal,1,
+0301-1900,union,13 Kan,1,
+0301-1900,union,1 Chicchan,0,
+0301-1900,union,2 Cimi,1,
+0301-1900,union,3 Manik,0,
+0301-1900,union,4 Lamat,1,
+0301-1900,union,5 Muluc,0,
+0301-1900,union,6 Oc,0,
+0301-1900,union,7 Chuen,0,
+0301-1900,union,8 Eb,0,
+0301-1900,union,9 Ben,1,
+0301-1900,union,10 Ix,2,
+0301-1900,union,11 Men,0,
+0301-1900,union,12 Cib,2,
+0301-1900,union,13 Caban,1,
+0301-1900,union,1 Eznab,2,
+0301-1900,union,2 Cauac,0,
+0301-1900,union,3 Ahau,1,
+0301-1900,union,4 Imix,0,
+0301-1900,union,5 Ik,0,
+0301-1900,union,6 Akbal,0,
+0301-1900,union,7 Kan,1,
+0301-1900,union,8 Chicchan,0,
+0301-1900,union,9 Cimi,0,
+0301-1900,union,10 Manik,0,
+0301-1900,union,11 Lamat,1,
+0301-1900,union,12 Muluc,0,
+0301-1900,union,13 Oc,0,
+0301-1900,union,1 Chuen,0,
+0301-1900,union,2 Eb,2,
+0301-1900,union,3 Ben,1,
+0301-1900,union,4 Ix,0,
+0301-1900,union,5 Men,0,
+0301-1900,union,6 Cib,2,
+0301-1900,union,7 Caban,2,
+0301-1900,union,8 Eznab,0,
+0301-1900,union,9 Cauac,2,
+0301-1900,union,10 Ahau,0,
+0301-1900,union,11 Imix,1,
+0301-1900,union,12 Ik,0,
+0301-1900,union,13 Akbal,2,
+0301-1900,union,1 Kan,0,
+0301-1900,union,2 Chicchan,0,
+0301-1900,union,3 Cimi,0,
+0301-1900,union,4 Manik,1,
+0301-1900,union,5 Lamat,0,
+0301-1900,union,6 Muluc,1,17/1
+0301-1900,union,7 Oc,0,17/2
+0301-1900,union,8 Chuen,1,17/3
+0301-1900,union,9 Eb,0,246/1
+0301-1900,union,10 Ben,1,158/1 246/2
+0301-1900,union,11 Ix,0,158/2 246/3
+0301-1900,union,12 Men,0,158/3 387/1
+0301-1900,union,13 Cib,0,299/1 387/2
+0301-1900,union,1 Caban,1,299/2 387/3
+0301-1900,union,2 Eznab,2,211/1 299/3
+0301-1900,union,3 Cauac,0,123/1 211/2
+0301-1900,union,4 Ahau,0,123/2 211/3
+0301-1900,union,5 Imix,0,35/1 123/3
+0301-1900,union,6 Ik,1,35/2 352/1
+0301-1900,union,7 Akbal,0,35/3 264/1 352/2
+0301-1900,union,8 Kan,2,264/2 352/3
+0301-1900,union,9 Chicchan,2,176/1 264/3
+0301-1900,union,10 Cimi,1,88/1 176/2 405/1
+0301-1900,union,11 Manik,0,88/2 176/3 405/2
+0301-1900,union,12 Lamat,2,88/3 317/1 405/3
+0301-1900,union,13 Muluc,3,317/2
+0301-1900,union,1 Oc,2,229/1 317/3
+0301-1900,union,2 Chuen,0,141/1 229/2
+0301-1900,union,3 Eb,0,53/1 141/2 229/3
+0301-1900,union,4 Ben,2,53/2 141/3 370/1
+0301-1900,union,5 Ix,0,53/3 282/1 370/2
+0301-1900,union,6 Men,0,282/2 370/3
+0301-1900,union,7 Cib,0,194/1 282/3
+0301-1900,union,8 Caban,2,106/1 194/2
+0301-1900,union,9 Eznab,0,106/2 194/3
+0301-1900,union,10 Cauac,0,106/3 335/1
+0301-1900,union,11 Ahau,0,335/2
+0301-1900,union,12 Imix,0,335/3
+0301-1900,union,13 Ik,0,
+0301-1900,union,1 Akbal,0,71/1
+0301-1900,union,2 Kan,0,71/2
+0301-1900,union,3 Chicchan,0,71/3
+0301-1900,union,4 Cimi,1,
+0301-1900,union,5 Manik,0,
+0301-1900,union,6 Lamat,0,
+0301-1900,union,7 Muluc,0,
+0301-1900,union,8 Oc,0,
+0301-1900,union,9 Chuen,0,
+0301-1900,union,10 Eb,1,
+0301-1900,union,11 Ben,1,
+0301-1900,union,12 Ix,0,
+0301-1900,union,13 Men,0,
+0301-1900,union,1 Cib,0,
+0301-1900,union,2 Caban,0,
+0301-1900,union,3 Eznab,0,
+0301-1900,union,4 Cauac,0,
+0301-1900,union,5 Ahau,1,
+0301-1900,union,6 Imix,0,
+0301-1900,union,7 Ik,0,
+0301-1900,union,8 Akbal,0,
+0301-1900,union,9 Kan,0,
+0301-1900,union,10 Chicchan,0,
+0301-1900,union,11 Cimi,0,
+0301-1900,union,12 Manik,0,
+0301-1900,union,13 Lamat,0,
+0301-1900,union,1 Muluc,0,
+0301-1900,union,2 Oc,0,
+0301-1900,union,3 Chuen,0,
+0301-1900,union,4 Eb,0,
+0301-1900,union,5 Ben,1,
+0301-1900,union,6 Ix,0,
+0301-1900,union,7 Men,0,
+0301-1900,union,8 Cib,1,
+0301-1900,union,9 Caban,0,
+0301-1900,union,10 Eznab,0,
+0301-1900,union,11 Cauac,0,
+0301-1900,union,12 Ahau,0,
+0301-1900,union,13 Imix,0,
+0301-1900,union,1 Ik,1,
+0301-1900,union,2 Akbal,0,
+0301-1900,union,3 Kan,0,
+0301-1900,union,4 Chicchan,0,
+0301-1900,union,5 Cimi,0,
+0301-1900,union,6 Manik,3,
+0301-1900,union,7 Lamat,0,
+0301-1900,union,8 Muluc,0,
+0301-1900,union,9 Oc,0,
+0301-1900,union,10 Chuen,2,
+0301-1900,union,11 Eb,0,
+0301-1900,union,12 Ben,1,
+0301-1900,union,13 Ix,0,
+0301-1900,union,1 Men,0,
+0301-1900,union,2 Cib,0,152/1
+0301-1900,union,3 Caban,0,152/2
+0301-1900,union,4 Eznab,0,152/3 381/1
+0301-1900,union,5 Cauac,0,293/1 381/2
+0301-1900,union,6 Ahau,0,293/2 381/3
+0301-1900,union,7 Imix,0,293/3
+0301-1900,union,8 Ik,4,117/1
+0301-1900,union,9 Akbal,0,29/1 117/2
+0301-1900,union,10 Kan,0,29/2 117/3 346/1
+0301-1900,union,11 Chicchan,0,29/3 346/2
+0301-1900,union,12 Cimi,2,258/1 346/3
+0301-1900,union,13 Manik,0,258/2
+0301-1900,union,1 Lamat,1,170/1 258/3
+0301-1900,union,2 Muluc,0,82/1 170/2 399/1
+0301-1900,union,3 Oc,1,82/2 170/3 399/2
+0301-1900,union,4 Chuen,2,82/3 311/1 399/3
+0301-1900,union,5 Eb,0,311/2
+0301-1900,union,6 Ben,0,223/1 311/3
+0301-1900,union,7 Ix,0,135/1 223/2
+0301-1900,union,8 Men,2,47/1 135/2 223/3
+0301-1900,union,9 Cib,0,47/2 135/3 364/1
+0301-1900,union,10 Caban,1,47/3 276/1 364/2
+0301-1900,union,11 Eznab,0,276/2 364/3
+0301-1900,union,12 Cauac,2,188/1 276/3
+0301-1900,union,13 Ahau,0,100/1 188/2
+0301-1900,same_site,1 Imix,2,12/1 100/2 188/3
+0301-1900,same_site,2 Ik,1,12/2 100/3 329/1
+0301-1900,same_site,3 Akbal,0,12/3 329/2
+0301-1900,same_site,4 Kan,0,241/1 329/3
+0301-1900,same_site,5 Chicchan,0,241/2
+0301-1900,same_site,6 Cimi,1,65/1 241/3
+0301-1900,same_site,7 Manik,0,65/2
+0301-1900,same_site,8 Lamat,0,65/3
+0301-1900,same_site,9 Muluc,0,
+0301-1900,same_site,10 Oc,2,206/1
+0301-1900,same_site,11 Chuen,0,206/2
+0301-1900,same_site,12 Eb,0,206/3
+0301-1900,same_site,13 Ben,0,
+0301-1900,same_site,1 Ix,0,
+0301-1900,same_site,2 Men,0,
+0301-1900,same_site,3 Cib,0,
+0301-1900,same_site,4 Caban,0,
+0301-1900,same_site,5 Eznab,2,
+0301-1900,same_site,6 Cauac,0,
+0301-1900,same_site,7 Ahau,2,
+0301-1900,same_site,8 Imix,0,
+0301-1900,same_site,9 Ik,1,
+0301-1900,same_site,10 Akbal,1,
+0301-1900,same_site,11 Kan,0,
+0301-1900,same_site,12 Chicchan,0,
+0301-1900,same_site,13 Cimi,2,
+0301-1900,same_site,1 Manik,3,
+0301-1900,same_site,2 Lamat,0,
+0301-1900,same_site,3 Muluc,0,
+0301-1900,same_site,4 Oc,2,
+0301-1900,same_site,5 Chuen,1,
+0301-1900,same_site,6 Eb,1,
+0301-1900,same_site,7 Ben,0,
+0301-1900,same_site,8 Ix,0,
+0301-1900,same_site,9 Men,0,
+0301-1900,same_site,10 Cib,0,
+0301-1900,same_site,11 Caban,0,
+0301-1900,same_site,12 Eznab,0,
+0301-1900,same_site,13 Cauac,0,
+0301-1900,same_site,1 Ahau,0,
+0301-1900,same_site,2 Imix,0,
+0301-1900,same_site,3 Ik,0,
+0301-1900,same_site,4 Akbal,0,
+0301-1900,same_site,5 Kan,0,
+0301-1900,same_site,6 Chicchan,0,
+0301-1900,same_site,7 Cimi,0,
+0301-1900,same_site,8 Manik,1,
+0301-1900,same_site,9 Lamat,0,
+0301-1900,same_site,10 Muluc,1,
+0301-1900,same_site,11 Oc,0,
+0301-1900,same_site,12 Chuen,3,
+0301-1900,same_site,13 Eb,0,
+0301-1900,same_site,1 Ben,1,
+0301-1900,same_site,2 Ix,0,
+0301-1900,same_site,3 Men,5,
+0301-1900,same_site,4 Cib,0,
+0301-1900,same_site,5 Caban,1,
+0301-1900,same_site,6 Eznab,0,
+0301-1900,same_site,7 Cauac,4,
+0301-1900,same_site,8 Ahau,3,
+0301-1900,same_site,9 Imix,1,
+0301-1900,same_site,10 Ik,1,287/1
+0301-1900,same_site,11 Akbal,2,287/2
+0301-1900,same_site,12 Kan,3,287/3
+0301-1900,same_site,13 Chicchan,0,111/1
+0301-1900,same_site,1 Cimi,2,23/1 111/2
+0301-1900,same_site,2 Manik,1,23/2 111/3 340/1
+0301-1900,same_site,3 Lamat,3,23/3 340/2
+0301-1900,same_site,4 Muluc,0,252/1 340/3
+0301-1900,same_site,5 Oc,2,164/1 252/2
+0301-1900,same_site,6 Chuen,0,76/1 164/2 252/3
+0301-1900,same_site,7 Eb,1,76/2 164/3 393/1
+0301-1900,same_site,8 Ben,0,76/3 393/2
+0301-1900,same_site,9 Ix,1,305/1 393/3
+0301-1900,same_site,10 Men,0,305/2
+0301-1900,same_site,11 Cib,1,129/1 217/1 305/3
+0301-1900,same_site,12 Caban,0,129/2 217/2
+0301-1900,same_site,13 Eznab,0,41/1 129/3 217/3
+0301-1900,same_site,1 Cauac,0,41/2 358/1
+0301-1900,same_site,2 Ahau,0,41/3 270/1 358/2
+0301-1900,same_site,3 Imix,0,270/2 358/3
+0301-1900,same_site,4 Ik,0,182/1 270/3
+0301-1900,same_site,5 Akbal,0,94/1 182/2
+0301-1900,same_site,6 Kan,0,6/1 94/2 182/3
+0301-1900,same_site,7 Chicchan,1,6/2 94/3 323/1
+0301-1900,same_site,8 Cimi,0,6/3 323/2
+0301-1900,same_site,9 Manik,1,235/1 323/3
+0301-1900,same_site,10 Lamat,0,147/1 235/2
+0301-1900,same_site,11 Muluc,2,59/1 147/2 235/3
+0301-1900,same_site,12 Oc,0,59/2 147/3 376/1
+0301-1900,same_site,13 Chuen,2,59/3 376/2
+0301-1900,same_site,1 Eb,1,376/3
+0301-1900,same_site,2 Ben,2,200/1
+0301-1900,same_site,3 Ix,0,200/2
+0301-1900,same_site,4 Men,3,200/3
+0301-1900,same_site,5 Cib,2,
+0301-1900,same_site,6 Caban,1,
+0301-1900,same_site,7 Eznab,0,
+0301-1900,same_site,8 Cauac,3,
+0301-1900,same_site,9 Ahau,2,
+0301-1900,same_site,10 Imix,1,
+0301-1900,same_site,11 Ik,0,
+0301-1900,same_site,12 Akbal,1,
+0301-1900,same_site,13 Kan,1,
+0301-1900,same_site,1 Chicchan,0,
+0301-1900,same_site,2 Cimi,1,
+0301-1900,same_site,3 Manik,0,
+0301-1900,same_site,4 Lamat,1,
+0301-1900,same_site,5 Muluc,0,
+0301-1900,same_site,6 Oc,0,
+0301-1900,same_site,7 Chuen,0,
+0301-1900,same_site,8 Eb,0,
+0301-1900,same_site,9 Ben,1,
+0301-1900,same_site,10 Ix,2,
+0301-1900,same_site,11 Men,0,
+0301-1900,same_site,12 Cib,2,
+0301-1900,same_site,13 Caban,1,
+0301-1900,same_site,1 Eznab,2,
+0301-1900,same_site,2 Cauac,0,
+0301-1900,same_site,3 Ahau,1,
+0301-1900,same_site,4 Imix,0,
+0301-1900,same_site,5 Ik,0,
+0301-1900,same_site,6 Akbal,0,
+0301-1900,same_site,7 Kan,1,
+0301-1900,same_site,8 Chicchan,0,
+0301-1900,same_site,9 Cimi,0,
+0301-1900,same_site,10 Manik,0,
+0301-1900,same_site,11 Lamat,1,
+0301-1900,same_site,12 Muluc,0,
+0301-1900,same_site,13 Oc,0,
+0301-1900,same_site,1 Chuen,0,
+0301-1900,same_site,2 Eb,2,
+0301-1900,same_site,3 Ben,1,
+0301-1900,same_site,4 Ix,0,
+0301-1900,same_site,5 Men,0,
+0301-1900,same_site,6 Cib,2,
+0301-1900,same_site,7 Caban,2,
+0301-1900,same_site,8 Eznab,0,
+0301-1900,same_site,9 Cauac,2,
+0301-1900,same_site,10 Ahau,0,
+0301-1900,same_site,11 Imix,1,
+0301-1900,same_site,12 Ik,0,
+0301-1900,same_site,13 Akbal,2,
+0301-1900,same_site,1 Kan,0,
+0301-1900,same_site,2 Chicchan,0,
+0301-1900,same_site,3 Cimi,0,
+0301-1900,same_site,4 Manik,1,
+0301-1900,same_site,5 Lamat,0,
+0301-1900,same_site,6 Muluc,1,17/1
+0301-1900,same_site,7 Oc,0,17/2
+0301-1900,same_site,8 Chuen,1,17/3
+0301-1900,same_site,9 Eb,0,246/1
+0301-1900,same_site,10 Ben,1,158/1 246/2
+0301-1900,same_site,11 Ix,0,158/2 246/3
+0301-1900,same_site,12 Men,0,158/3 387/1
+0301-1900,same_site,13 Cib,0,299/1 387/2
+0301-1900,same_site,1 Caban,1,299/2 387/3
+0301-1900,same_site,2 Eznab,2,211/1 299/3
+0301-1900,same_site,3 Cauac,0,123/1 211/2
+0301-1900,same_site,4 Ahau,0,123/2 211/3
+0301-1900,same_site,5 Imix,0,35/1 123/3
+0301-1900,same_site,6 Ik,1,35/2 352/1
+0301-1900,same_site,7 Akbal,0,35/3 264/1 352/2
+0301-1900,same_site,8 Kan,2,264/2 352/3
+0301-1900,same_site,9 Chicchan,2,176/1 264/3
+0301-1900,same_site,10 Cimi,1,88/1 176/2 405/1
+0301-1900,same_site,11 Manik,0,88/2 176/3 405/2
+0301-1900,same_site,12 Lamat,2,88/3 317/1 405/3
+0301-1900,same_site,13 Muluc,3,317/2
+0301-1900,same_site,1 Oc,2,229/1 317/3
+0301-1900,same_site,2 Chuen,0,141/1 229/2
+0301-1900,same_site,3 Eb,0,53/1 141/2 229/3
+0301-1900,same_site,4 Ben,2,53/2 141/3 370/1
+0301-1900,same_site,5 Ix,0,53/3 282/1 370/2
+0301-1900,same_site,6 Men,0,282/2 370/3
+0301-1900,same_site,7 Cib,0,194/1 282/3
+0301-1900,same_site,8 Caban,2,106/1 194/2
+0301-1900,same_site,9 Eznab,0,106/2 194/3
+0301-1900,same_site,10 Cauac,0,106/3 335/1
+0301-1900,same_site,11 Ahau,0,335/2
+0301-1900,same_site,12 Imix,0,335/3
+0301-1900,same_site,13 Ik,0,
+0301-1900,same_site,1 Akbal,0,71/1
+0301-1900,same_site,2 Kan,0,71/2
+0301-1900,same_site,3 Chicchan,0,71/3
+0301-1900,same_site,4 Cimi,1,
+0301-1900,same_site,5 Manik,0,
+0301-1900,same_site,6 Lamat,0,
+0301-1900,same_site,7 Muluc,0,
+0301-1900,same_site,8 Oc,0,
+0301-1900,same_site,9 Chuen,0,
+0301-1900,same_site,10 Eb,1,
+0301-1900,same_site,11 Ben,1,
+0301-1900,same_site,12 Ix,0,
+0301-1900,same_site,13 Men,0,
+0301-1900,same_site,1 Cib,0,
+0301-1900,same_site,2 Caban,0,
+0301-1900,same_site,3 Eznab,0,
+0301-1900,same_site,4 Cauac,0,
+0301-1900,same_site,5 Ahau,1,
+0301-1900,same_site,6 Imix,0,
+0301-1900,same_site,7 Ik,0,
+0301-1900,same_site,8 Akbal,0,
+0301-1900,same_site,9 Kan,0,
+0301-1900,same_site,10 Chicchan,0,
+0301-1900,same_site,11 Cimi,0,
+0301-1900,same_site,12 Manik,0,
+0301-1900,same_site,13 Lamat,0,
+0301-1900,same_site,1 Muluc,0,
+0301-1900,same_site,2 Oc,0,
+0301-1900,same_site,3 Chuen,0,
+0301-1900,same_site,4 Eb,0,
+0301-1900,same_site,5 Ben,1,
+0301-1900,same_site,6 Ix,0,
+0301-1900,same_site,7 Men,0,
+0301-1900,same_site,8 Cib,1,
+0301-1900,same_site,9 Caban,0,
+0301-1900,same_site,10 Eznab,0,
+0301-1900,same_site,11 Cauac,0,
+0301-1900,same_site,12 Ahau,0,
+0301-1900,same_site,13 Imix,0,
+0301-1900,same_site,1 Ik,1,
+0301-1900,same_site,2 Akbal,0,
+0301-1900,same_site,3 Kan,0,
+0301-1900,same_site,4 Chicchan,0,
+0301-1900,same_site,5 Cimi,0,
+0301-1900,same_site,6 Manik,3,
+0301-1900,same_site,7 Lamat,0,
+0301-1900,same_site,8 Muluc,0,
+0301-1900,same_site,9 Oc,0,
+0301-1900,same_site,10 Chuen,2,
+0301-1900,same_site,11 Eb,0,
+0301-1900,same_site,12 Ben,1,
+0301-1900,same_site,13 Ix,0,
+0301-1900,same_site,1 Men,0,
+0301-1900,same_site,2 Cib,0,152/1
+0301-1900,same_site,3 Caban,0,152/2
+0301-1900,same_site,4 Eznab,0,152/3 381/1
+0301-1900,same_site,5 Cauac,0,293/1 381/2
+0301-1900,same_site,6 Ahau,0,293/2 381/3
+0301-1900,same_site,7 Imix,0,293/3
+0301-1900,same_site,8 Ik,4,117/1
+0301-1900,same_site,9 Akbal,0,29/1 117/2
+0301-1900,same_site,10 Kan,0,29/2 117/3 346/1
+0301-1900,same_site,11 Chicchan,0,29/3 346/2
+0301-1900,same_site,12 Cimi,2,258/1 346/3
+0301-1900,same_site,13 Manik,0,258/2
+0301-1900,same_site,1 Lamat,1,170/1 258/3
+0301-1900,same_site,2 Muluc,0,82/1 170/2 399/1
+0301-1900,same_site,3 Oc,1,82/2 170/3 399/2
+0301-1900,same_site,4 Chuen,2,82/3 311/1 399/3
+0301-1900,same_site,5 Eb,0,311/2
+0301-1900,same_site,6 Ben,0,223/1 311/3
+0301-1900,same_site,7 Ix,0,135/1 223/2
+0301-1900,same_site,8 Men,2,47/1 135/2 223/3
+0301-1900,same_site,9 Cib,0,47/2 135/3 364/1
+0301-1900,same_site,10 Caban,1,47/3 276/1 364/2
+0301-1900,same_site,11 Eznab,0,276/2 364/3
+0301-1900,same_site,12 Cauac,2,188/1 276/3
+0301-1900,same_site,13 Ahau,0,100/1 188/2
+0301-1900,same_site25,1 Imix,0,12/1 100/2 188/3
+0301-1900,same_site25,2 Ik,1,12/2 100/3 329/1
+0301-1900,same_site25,3 Akbal,0,12/3 329/2
+0301-1900,same_site25,4 Kan,0,241/1 329/3
+0301-1900,same_site25,5 Chicchan,0,241/2
+0301-1900,same_site25,6 Cimi,1,65/1 241/3
+0301-1900,same_site25,7 Manik,0,65/2
+0301-1900,same_site25,8 Lamat,0,65/3
+0301-1900,same_site25,9 Muluc,0,
+0301-1900,same_site25,10 Oc,2,206/1
+0301-1900,same_site25,11 Chuen,0,206/2
+0301-1900,same_site25,12 Eb,0,206/3
+0301-1900,same_site25,13 Ben,0,
+0301-1900,same_site25,1 Ix,0,
+0301-1900,same_site25,2 Men,0,
+0301-1900,same_site25,3 Cib,0,
+0301-1900,same_site25,4 Caban,0,
+0301-1900,same_site25,5 Eznab,0,
+0301-1900,same_site25,6 Cauac,0,
+0301-1900,same_site25,7 Ahau,0,
+0301-1900,same_site25,8 Imix,0,
+0301-1900,same_site25,9 Ik,1,
+0301-1900,same_site25,10 Akbal,0,
+0301-1900,same_site25,11 Kan,0,
+0301-1900,same_site25,12 Chicchan,0,
+0301-1900,same_site25,13 Cimi,2,
+0301-1900,same_site25,1 Manik,0,
+0301-1900,same_site25,2 Lamat,0,
+0301-1900,same_site25,3 Muluc,0,
+0301-1900,same_site25,4 Oc,0,
+0301-1900,same_site25,5 Chuen,1,
+0301-1900,same_site25,6 Eb,0,
+0301-1900,same_site25,7 Ben,0,
+0301-1900,same_site25,8 Ix,0,
+0301-1900,same_site25,9 Men,0,
+0301-1900,same_site25,10 Cib,0,
+0301-1900,same_site25,11 Caban,0,
+0301-1900,same_site25,12 Eznab,0,
+0301-1900,same_site25,13 Cauac,0,
+0301-1900,same_site25,1 Ahau,0,
+0301-1900,same_site25,2 Imix,0,
+0301-1900,same_site25,3 Ik,0,
+0301-1900,same_site25,4 Akbal,0,
+0301-1900,same_site25,5 Kan,0,
+0301-1900,same_site25,6 Chicchan,0,
+0301-1900,same_site25,7 Cimi,0,
+0301-1900,same_site25,8 Manik,0,
+0301-1900,same_site25,9 Lamat,0,
+0301-1900,same_site25,10 Muluc,1,
+0301-1900,same_site25,11 Oc,0,
+0301-1900,same_site25,12 Chuen,1,
+0301-1900,same_site25,13 Eb,0,
+0301-1900,same_site25,1 Ben,1,
+0301-1900,same_site25,2 Ix,0,
+0301-1900,same_site25,3 Men,1,
+0301-1900,same_site25,4 Cib,0,
+0301-1900,same_site25,5 Caban,0,
+0301-1900,same_site25,6 Eznab,0,
+0301-1900,same_site25,7 Cauac,2,
+0301-1900,same_site25,8 Ahau,0,
+0301-1900,same_site25,9 Imix,0,
+0301-1900,same_site25,10 Ik,0,287/1
+0301-1900,same_site25,11 Akbal,1,287/2
+0301-1900,same_site25,12 Kan,2,287/3
+0301-1900,same_site25,13 Chicchan,0,111/1
+0301-1900,same_site25,1 Cimi,0,23/1 111/2
+0301-1900,same_site25,2 Manik,0,23/2 111/3 340/1
+0301-1900,same_site25,3 Lamat,1,23/3 340/2
+0301-1900,same_site25,4 Muluc,0,252/1 340/3
+0301-1900,same_site25,5 Oc,1,164/1 252/2
+0301-1900,same_site25,6 Chuen,0,76/1 164/2 252/3
+0301-1900,same_site25,7 Eb,1,76/2 164/3 393/1
+0301-1900,same_site25,8 Ben,0,76/3 393/2
+0301-1900,same_site25,9 Ix,0,305/1 393/3
+0301-1900,same_site25,10 Men,0,305/2
+0301-1900,same_site25,11 Cib,0,129/1 217/1 305/3
+0301-1900,same_site25,12 Caban,0,129/2 217/2
+0301-1900,same_site25,13 Eznab,0,41/1 129/3 217/3
+0301-1900,same_site25,1 Cauac,0,41/2 358/1
+0301-1900,same_site25,2 Ahau,0,41/3 270/1 358/2
+0301-1900,same_site25,3 Imix,0,270/2 358/3
+0301-1900,same_site25,4 Ik,0,182/1 270/3
+0301-1900,same_site25,5 Akbal,0,94/1 182/2
+0301-1900,same_site25,6 Kan,0,6/1 94/2 182/3
+0301-1900,same_site25,7 Chicchan,0,6/2 94/3 323/1
+0301-1900,same_site25,8 Cimi,0,6/3 323/2
+0301-1900,same_site25,9 Manik,1,235/1 323/3
+0301-1900,same_site25,10 Lamat,0,147/1 235/2
+0301-1900,same_site25,11 Muluc,2,59/1 147/2 235/3
+0301-1900,same_site25,12 Oc,0,59/2 147/3 376/1
+0301-1900,same_site25,13 Chuen,1,59/3 376/2
+0301-1900,same_site25,1 Eb,0,376/3
+0301-1900,same_site25,2 Ben,1,200/1
+0301-1900,same_site25,3 Ix,0,200/2
+0301-1900,same_site25,4 Men,2,200/3
+0301-1900,same_site25,5 Cib,1,
+0301-1900,same_site25,6 Caban,1,
+0301-1900,same_site25,7 Eznab,0,
+0301-1900,same_site25,8 Cauac,0,
+0301-1900,same_site25,9 Ahau,1,
+0301-1900,same_site25,10 Imix,0,
+0301-1900,same_site25,11 Ik,0,
+0301-1900,same_site25,12 Akbal,0,
+0301-1900,same_site25,13 Kan,0,
+0301-1900,same_site25,1 Chicchan,0,
+0301-1900,same_site25,2 Cimi,0,
+0301-1900,same_site25,3 Manik,0,
+0301-1900,same_site25,4 Lamat,0,
+0301-1900,same_site25,5 Muluc,0,
+0301-1900,same_site25,6 Oc,0,
+0301-1900,same_site25,7 Chuen,0,
+0301-1900,same_site25,8 Eb,0,
+0301-1900,same_site25,9 Ben,0,
+0301-1900,same_site25,10 Ix,0,
+0301-1900,same_site25,11 Men,0,
+0301-1900,same_site25,12 Cib,1,
+0301-1900,same_site25,13 Caban,0,
+0301-1900,same_site25,1 Eznab,1,
+0301-1900,same_site25,2 Cauac,0,
+0301-1900,same_site25,3 Ahau,1,
+0301-1900,same_site25,4 Imix,0,
+0301-1900,same_site25,5 Ik,0,
+0301-1900,same_site25,6 Akbal,0,
+0301-1900,same_site25,7 Kan,0,
+0301-1900,same_site25,8 Chicchan,0,
+0301-1900,same_site25,9 Cimi,0,
+0301-1900,same_site25,10 Manik,0,
+0301-1900,same_site25,11 Lamat,1,
+0301-1900,same_site25,12 Muluc,0,
+0301-1900,same_site25,13 Oc,0,
+0301-1900,same_site25,1 Chuen,0,
+0301-1900,same_site25,2 Eb,0,
+0301-1900,same_site25,3 Ben,1,
+0301-1900,same_site25,4 Ix,0,
+0301-1900,same_site25,5 Men,0,
+0301-1900,same_site25,6 Cib,0,
+0301-1900,same_site25,7 Caban,0,
+0301-1900,same_site25,8 Eznab,0,
+0301-1900,same_site25,9 Cauac,2,
+0301-1900,same_site25,10 Ahau,0,
+0301-1900,same_site25,11 Imix,1,
+0301-1900,same_site25,12 Ik,0,
+0301-1900,same_site25,13 Akbal,1,
+0301-1900,same_site25,1 Kan,0,
+0301-1900,same_site25,2 Chicchan,0,
+0301-1900,same_site25,3 Cimi,0,
+0301-1900,same_site25,4 Manik,1,
+0301-1900,same_site25,5 Lamat,0,
+0301-1900,same_site25,6 Muluc,1,17/1
+0301-1900,same_site25,7 Oc,0,17/2
+0301-1900,same_site25,8 Chuen,0,17/3
+0301-1900,same_site25,9 Eb,0,246/1
+0301-1900,same_site25,10 Ben,0,158/1 246/2
+0301-1900,same_site25,11 Ix,0,158/2 246/3
+0301-1900,same_site25,12 Men,0,158/3 387/1
+0301-1900,same_site25,13 Cib,0,299/1 387/2
+0301-1900,same_site25,1 Caban,0,299/2 387/3
+0301-1900,same_site25,2 Eznab,0,211/1 299/3
+0301-1900,same_site25,3 Cauac,0,123/1 211/2
+0301-1900,same_site25,4 Ahau,0,123/2 211/3
+0301-1900,same_site25,5 Imix,0,35/1 123/3
+0301-1900,same_site25,6 Ik,1,35/2 352/1
+0301-1900,same_site25,7 Akbal,0,35/3 264/1 352/2
+0301-1900,same_site25,8 Kan,0,264/2 352/3
+0301-1900,same_site25,9 Chicchan,1,176/1 264/3
+0301-1900,same_site25,10 Cimi,1,88/1 176/2 405/1
+0301-1900,same_site25,11 Manik,0,88/2 176/3 405/2
+0301-1900,same_site25,12 Lamat,2,88/3 317/1 405/3
+0301-1900,same_site25,13 Muluc,1,317/2
+0301-1900,same_site25,1 Oc,1,229/1 317/3
+0301-1900,same_site25,2 Chuen,0,141/1 229/2
+0301-1900,same_site25,3 Eb,0,53/1 141/2 229/3
+0301-1900,same_site25,4 Ben,1,53/2 141/3 370/1
+0301-1900,same_site25,5 Ix,0,53/3 282/1 370/2
+0301-1900,same_site25,6 Men,0,282/2 370/3
+0301-1900,same_site25,7 Cib,0,194/1 282/3
+0301-1900,same_site25,8 Caban,0,106/1 194/2
+0301-1900,same_site25,9 Eznab,0,106/2 194/3
+0301-1900,same_site25,10 Cauac,0,106/3 335/1
+0301-1900,same_site25,11 Ahau,0,335/2
+0301-1900,same_site25,12 Imix,0,335/3
+0301-1900,same_site25,13 Ik,0,
+0301-1900,same_site25,1 Akbal,0,71/1
+0301-1900,same_site25,2 Kan,0,71/2
+0301-1900,same_site25,3 Chicchan,0,71/3
+0301-1900,same_site25,4 Cimi,0,
+0301-1900,same_site25,5 Manik,0,
+0301-1900,same_site25,6 Lamat,0,
+0301-1900,same_site25,7 Muluc,0,
+0301-1900,same_site25,8 Oc,0,
+0301-1900,same_site25,9 Chuen,0,
+0301-1900,same_site25,10 Eb,0,
+0301-1900,same_site25,11 Ben,1,
+0301-1900,same_site25,12 Ix,0,
+0301-1900,same_site25,13 Men,0,
+0301-1900,same_site25,1 Cib,0,
+0301-1900,same_site25,2 Caban,0,
+0301-1900,same_site25,3 Eznab,0,
+0301-1900,same_site25,4 Cauac,0,
+0301-1900,same_site25,5 Ahau,0,
+0301-1900,same_site25,6 Imix,0,
+0301-1900,same_site25,7 Ik,0,
+0301-1900,same_site25,8 Akbal,0,
+0301-1900,same_site25,9 Kan,0,
+0301-1900,same_site25,10 Chicchan,0,
+0301-1900,same_site25,11 Cimi,0,
+0301-1900,same_site25,12 Manik,0,
+0301-1900,same_site25,13 Lamat,0,
+0301-1900,same_site25,1 Muluc,0,
+0301-1900,same_site25,2 Oc,0,
+0301-1900,same_site25,3 Chuen,0,
+0301-1900,same_site25,4 Eb,0,
+0301-1900,same_site25,5 Ben,1,
+0301-1900,same_site25,6 Ix,0,
+0301-1900,same_site25,7 Men,0,
+0301-1900,same_site25,8 Cib,0,
+0301-1900,same_site25,9 Caban,0,
+0301-1900,same_site25,10 Eznab,0,
+0301-1900,same_site25,11 Cauac,0,
+0301-1900,same_site25,12 Ahau,0,
+0301-1900,same_site25,13 Imix,0,
+0301-1900,same_site25,1 Ik,0,
+0301-1900,same_site25,2 Akbal,0,
+0301-1900,same_site25,3 Kan,0,
+0301-1900,same_site25,4 Chicchan,0,
+0301-1900,same_site25,5 Cimi,0,
+0301-1900,same_site25,6 Manik,0,
+0301-1900,same_site25,7 Lamat,0,
+0301-1900,same_site25,8 Muluc,0,
+0301-1900,same_site25,9 Oc,0,
+0301-1900,same_site25,10 Chuen,2,
+0301-1900,same_site25,11 Eb,0,
+0301-1900,same_site25,12 Ben,0,
+0301-1900,same_site25,13 Ix,0,
+0301-1900,same_site25,1 Men,0,
+0301-1900,same_site25,2 Cib,0,152/1
+0301-1900,same_site25,3 Caban,0,152/2
+0301-1900,same_site25,4 Eznab,0,152/3 381/1
+0301-1900,same_site25,5 Cauac,0,293/1 381/2
+0301-1900,same_site25,6 Ahau,0,293/2 381/3
+0301-1900,same_site25,7 Imix,0,293/3
+0301-1900,same_site25,8 Ik,1,117/1
+0301-1900,same_site25,9 Akbal,0,29/1 117/2
+0301-1900,same_site25,10 Kan,0,29/2 117/3 346/1
+0301-1900,same_site25,11 Chicchan,0,29/3 346/2
+0301-1900,same_site25,12 Cimi,2,258/1 346/3
+0301-1900,same_site25,13 Manik,0,258/2
+0301-1900,same_site25,1 Lamat,0,170/1 258/3
+0301-1900,same_site25,2 Muluc,0,82/1 170/2 399/1
+0301-1900,same_site25,3 Oc,0,82/2 170/3 399/2
+0301-1900,same_site25,4 Chuen,2,82/3 311/1 399/3
+0301-1900,same_site25,5 Eb,0,311/2
+0301-1900,same_site25,6 Ben,0,223/1 311/3
+0301-1900,same_site25,7 Ix,0,135/1 223/2
+0301-1900,same_site25,8 Men,1,47/1 135/2 223/3
+0301-1900,same_site25,9 Cib,0,47/2 135/3 364/1
+0301-1900,same_site25,10 Caban,0,47/3 276/1 364/2
+0301-1900,same_site25,11 Eznab,0,276/2 364/3
+0301-1900,same_site25,12 Cauac,0,188/1 276/3
+0301-1900,same_site25,13 Ahau,0,100/1 188/2

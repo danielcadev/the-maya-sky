@@ -1,0 +1,7 @@
+model,lifetime,a,b,count_a,count_b,shared,same,shared_residues
+223,retain,23,246,1,1,1,1,23
+223,retain,158,381,1,1,1,1,158
+358,retain,23,381,1,1,1,1,23
+M1,retain,23,246,5,5,1,0,246
+M1,retain,23,381,5,5,4,0,23 604 962 1320
+M1,retain,158,381,5,5,1,0,381

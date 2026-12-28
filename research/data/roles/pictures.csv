@@ -1,0 +1,11 @@
+picture,after_column,picture_page,locator
+1,3,53a,Between columns 3 and 4
+2,13,55a,Left of column 14 after D54a
+3,19,56a,Between columns 19 and 20
+4,26,57a,Right of column 26 before D58a
+5,36,52b,Left of column 37 after D51b
+6,42,53b,Between columns 42 and 43
+7,49,54b,Between columns 49 and 50
+8,58,56b,Left of column 59 after D55b
+9,65,57b,Between columns 65 and 66
+10,69,58b,Right of the last column

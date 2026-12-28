@@ -1,0 +1,6 @@
+k,global_date_tt,month,elapsed_global_days,overlap_cases,rectangle,boxes,conjunction_day_before,conjunction_same_day
+-13216,0931-06-18,0,0,72,yes,1,0,24
+-12858,0960-05-28,358,10572,0,no,3,23,1
+-12500,0989-05-08,716,21144,0,no,11,24,0
+-12142,1018-04-18,1074,31716,72,yes,1,0,24
+-11766,1048-09-10,1450,42819,72,yes,3,0,24

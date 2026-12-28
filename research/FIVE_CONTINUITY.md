@@ -1,0 +1,9 @@
+# Can a switch be a continuous calendar?
+
+*27 December 2026 · Follow-up to [the gap calculation](FIVE_GAPS.md)*
+
+At a free phase, with a change from the reference list to a new list at restart, the five Madrid offsets can be covered in three phases of 223 and one of 358. One placement in each uses month 23 for the fourth warning. This possibility was found after the fixed-list test. An independent new center for each table does not necessarily describe one continuous calendar.
+
+- Carry the center to the next launch using its calendar length minus the expected elapsed half eclipse years. Compare each internally consistent elapsed-day series, the rounded nominal lengths and the mean month. Test every permitted pair of launch dates in the two-table calculation. Record the minimum center displacement needed for the named list changes. Contrast it with the largest possible drift during that transition under ordinary clocks.
+- Give an independent time bound on any five-month gap. Use all 5-lunation spans in the same NASA conjunction tables and the supplementary modeled crescent calendar. Count 5-lunation eclipse pairs in the solar and lunar samples. Compare a 23.55-day window with date uncertainty on both ends. Test the lower-interval placement separately to distinguish an arbitrary column assignment from a lunation sequence. Check whether the upper-clock rounding exceptions identified in the first sweep can reach 55 positions in the same window. For the incomplete readings test all surviving sign or coefficient information separately.
+- Use simple necessary conditions where possible. The angular width is a model of membership, without a historical claim that readers used a continuous interval criterion. A cross-table calendar identity does not supply the missing epigraphic instruction.

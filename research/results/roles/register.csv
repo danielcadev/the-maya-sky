@@ -1,0 +1,70 @@
+column,page,slub_image,plate_pdf_page,month,fig1_class,plate_upper,plate_lower,guthe_raw_upper,guthe_raw_lower,from_previous,from_following,raw_first,inferred_first,inferred_middle,inferred_third,fig1_first,name_matches,guthe_edited,fig1_days,gap,before_picture,after_picture,place_in_group,steps_to_picture,linear88,location,comment
+1,53a,56,8,6,I,,,157,177,177,176,6 Kan,6 Kan,7 Chicchan,8 Cimi,6 Kan,1,177,177,6,,,1,2,94,,
+2,53a,56,8,12,I,,,353,177,334,354,1 Imix,1 Imix,2 Ik,3 Akbal,1 Imix,1,354,354,6,,,2,1,100,,
+3,53a,56,8,17,C,1.7.2,7.8,502,148,501,497,6 Muluc,6 Muluc,7 Oc,8 Chuen,6 Muluc,1,502,502,5,1,,3,0,,Third from left before picture 1,First short step in the reconstructed table
+4,53a,56,8,23,C,1.15.14,8.17,674,177,679,679,1 Cimi,1 Cimi,2 Manik,3 Lamat,1 Cimi,1,679,679,6,,1,1,9,111,First right of picture 1,Two bars below four dots in the units place. The restored count needs one more bar
+5,53a,56,8,29,I,,,856,177,851,856,9 Akbal,9 Akbal,10 Kan,11 Chicchan,9 Akbal,1,856,856,6,,,2,8,117,,
+6,53a,56,8,35,I,,,1033,177,1033,1034,4 (Ahau),,,,4 Ahau,,1034,1033,6,,,3,7,123,,
+7,54a,57,9,41,I,,,1211,177,1210,1211,(13) Enzab,,,,13 Eznab,,1211,1211,6,,,4,6,129,,
+8,54a,57,9,47,I,,,1388,177,1388,1388,8 Men,8 Men,9 Cib,10 Caban,8 Men,1,1388,1388,6,,,5,5,135,,
+9,54a,57,9,53,I,,,1565,177,1565,1571,3 Eb,3 Eb,4 Ben,5 Ix,3 Eb,1,1565,1565,6,,,6,4,141,,
+10,54a,57,9,59,I,,,1748,177,1742,1742,11 Muluc,11 Muluc,12 Oc,13 Chuen,11 Muluc,1,1742,1742,6,,,7,3,147,,
+11,54a,57,9,65,C,5.5.19,8.17,1919,177,1925,1839,6 Cib,6 Cib,7 Caban,8 Eznab,6 Cimi,0,1919,1919,6,,,8,2,,Fifth of seven in D54a,Day sign in Guthe is Cib before emendation to Cimi. The interval and the sign are separate issues
+12,54a,57,9,71,C,5.10.16,8.17,2016,177,2096,2096,1 Akbal,1 Akbal,2 Kan,3 Chicchan,1 Akbal,1,2096,2096,6,,,9,1,,Sixth of seven in D54a,Two bars in the twenties place. A date of 2096 adds four twenties
+13,54a,57,9,76,I,,,2244,148,2164,2965,6 Chuen,6 Chuen,7 Eb,8 Ben,6 Chuen,1,2244,2244,5,2,,10,0,164,,
+14,55a,58,10,82,I,,,3142,177,2421,2421,2 Muluc,2 Muluc,3 Oc,4 Chuen,2 Muluc,1,2422,2422,6,,2,1,5,170,,
+15,55a,58,10,88,I,,,2598,177,3319,2599,10 Cimi,10 Cimi,11 Manik,12 Lamat,10 Cimi,1,2599,2599,6,,,2,4,0 176,,
+16,55a,58,10,94,I,,,2776,177,2775,2776,5 Akbal,5 Akbal,6 Kan,7 Chicchan,5 Akbal,1,2776,2776,6,,,3,3,6 182,,
+17,55a,58,10,100,I,,,2953,177,2953,2953,13 Ahau,13 Ahau,1 Imix,2 Ik,13 Ahau,1,2953,2953,6,,,4,2,12 188,,
+18,55a,58,10,106,I,,,3130,177,3130,3130,8 ?,,,,8 Caban,,3130,3130,6,,,5,1,194,,
+19,56a,59,11,111,C,9.1.18,7.8,3278,148,3278,3278,? Chicchan,,,,13 Chicchan,,3278,3278,5,3,,6,0,23,Left edge before picture 3,Damaged edge. Use Guthe for the upper group and leave his first day coefficient unknown
+20,56a,59,11,117,I,,,3455,177,3455,3455,8 Ik,8 Ik,9 Akbal,10 Kan,8 Ik,1,3455,3455,6,,3,1,6,29,,
+21,56a,59,11,123,I,,,3632,177,3632,3632,3 Cauac,3 Cauac,4 Ahau,5 Imix,3 Cauac,1,3632,3632,6,,,2,5,35 211,,
+22,56a,59,11,129,I,,,3809,177,3809,3808,11 Cib,11 Cib,12 Caban,13 Eznab,11 Cib,1,3809,3809,6,,,3,4,41 217,,
+23,57a,60,12,135,I,,,3986,178,3987,3987,7 Ix,7 Ix,8 Men,9 Cib,7 Ix,1,3986,3987,6,,,4,3,47 223,,
+24,57a,60,12,141,I,,,4164,177,4163,4163,2 Chuen,2 Chuen,3 Eb,4 Ben,2 Chuen,1,4163,4164,6,,,5,2,53 229,,
+25,57a,60,12,147,I,,,4340,177,4341,4311,10 Lamat,10 Lamat,11 Muluc,12 Oc,10 Lamat,1,4340,4341,6,,,6,1,59 235,,
+26,57a,60,12,152,C,12.8.8,8.17,4488,177,4517,,2 Cib,2 Cib,3 Caban,4 Eznab,2 Cib,1,4488,4489,5,4,,7,0,,Fourth before picture 4,Lower group gives 177 while the difference of adjoining totals is 148
+27,58a,61,13,158,C,?,8.17,?,177,4665,4665,10 Ben,10 Ben,11 Ix,12 Men,10 Ben,1,4665,4666,6,,4,1,9,246,First in D58a after picture 4,Units affected by damage. Do not fill them in from the model
+28,58a,61,13,164,I,,,4842,177,,4843,5 Oc,5 Oc,6 Chuen,7 Eb,5 Oc,1,4842,4843,6,,,2,8,76 252,,
+29,58a,61,13,170,I,,,5020,177,5019,5020,1 Lamat,1 Lamat,2 Muluc,3 Oc,1 Lamat,1,5020,5021,6,,,3,7,82 258,,
+30,58a,61,13,176,I,,,5197,177,5197,5197,9 Chicchan,9 Chicchan,10 Cimi,11 Manik,9 Chicchan,1,5197,5198,6,,,4,6,88 264,,
+31,51b,54,6,182,I,,,5374,177,5374,5374,4 Ik,4 Ik,5 Akbal,6 Kan,4 Ik,1,5374,5375,6,,,5,5,94 270,,
+32,51b,54,6,188,I,,,5551,177,5551,5551,12 Cauac,12 Cauac,13 Ahau,1 Imix,12 Cauac,1,5551,5552,6,,,6,4,100 276,,
+33,51b,54,6,194,I,,,5728,177,5728,5728,7 Cib,7 Cib,8 Caban,9 Eznab,7 Cib,1,5728,5729,6,,,7,3,106 282,,
+34,51b,54,6,200,C,16.7.5,8.17,5905,177,5905,5905,2 Ben,2 Ben,3 Ix,4 Men,2 Ben,1,5905,5906,6,,,8,2,,Fourth of six in D51b,Between two regular six-month steps
+35,51b,54,6,206,C,16.16.2,8.17,6082,177,6082,6082,10 Oc,10 Oc,11 Chuen,12 Eb,10 Oc,1,6082,6083,6,,,9,1,,Fifth of six in D51b,Next step ends at picture 5
+36,51b,54,6,211,I,,,6230,148,6230,6231,2 Enzab,2 Eznab,3 Cauac,4 Ahau,2 Eznab,1,6230,6231,5,5,,10,0,123 299,,
+37,52b,55,7,217,I,,,6408,177,6407,6408,11 Cib,11 Cib,12 Caban,13 Eznab,11 Cib,1,6408,6409,6,,5,1,5,129 305,,
+38,52b,55,7,223,I,,,6585,177,6585,6585,6 Ben,6 Ben,7 Ix,8 Men,6 Ben,1,6585,6586,6,,,2,4,135 311,,
+39,52b,55,7,229,I,,,6762,177,6762,6762,1 Oc,1 Oc,2 Chuen,3 Eb,1 Oc,1,6762,6763,6,,,3,3,141 317,,
+40,52b,55,7,235,I,,,6939,177,6939,6939,9 Manik,9 Manik,10 Lamat,11 Muluc,9 Manik,1,6939,6940,6,,,4,2,147 323,,
+41,53b,56,8,241,I,,,7116,177,7116,7116,4 Kan,4 Kan,5 Chicchan,6 Cimi,4 Kan,1,7116,7117,6,,,5,1,329,,
+42,53b,56,8,246,C,1.0.3.4,7.8,7264,148,7264,7264,9 Eb,9 Eb,10 Ben,11 Ix,9 Eb,1,7264,7265,5,6,,6,0,158,Second before picture 6,Red shell in the 360s place. Upper total one day below Figure 1
+43,53b,56,8,252,I,,,7441,177,7441,7441,4 Muluc,4 Muluc,5 Oc,6 Chuen,4 Muluc,1,7441,7442,6,,6,1,6,164 340,,
+44,53b,56,8,258,I,,,7618,177,7618,7618,12 Cimi,12 Cimi,13 Manik,1 Lamat,12 Cimi,1,7618,7619,6,,,2,5,170 346,,
+45,53b,56,8,264,I,,,7795,177,7795,7795,7 Akbal,7 Akbal,8 Kan,9 Chicchan,7 Akbal,1,7795,7796,6,,,3,4,176 352,,
+46,54b,57,9,270,I,,,7972,177,7972,7972,2 Ahau,2 Ahau,3 Imix,4 Ik,2 Ahau,1,7972,7973,6,,,4,3,182 358,,
+47,54b,57,9,276,I,,,8149,177,8149,8149,10 Caban,10 Caban,11 Eznab,12 Cauac,10 Caban,1,8149,8150,6,,,5,2,188 364,,
+48,54b,57,9,282,I,,,8326,177,8326,8326,5 Ix,5 Ix,6 Men,7 Cib,5 Ix,1,8326,8327,6,,,6,1,194 370,,
+49,54b,57,9,287,C,1.3.9.14,7.8,8474,148,8474,8494,10 Ik,10 Ik,11 Akbal,12 Kan,10 Ik,1,8474,8475,5,7,,7,0,,Fourth before picture 7,Upper total one day below Figure 1
+50,54b,57,9,293,C,1.4.0.11,7.17,8651,157,8631,8651,5 Cauac,5 Cauac,6 Ahau,7 Imix,5 Cauac,1,8651,8652,6,,7,1,8,381,Right edge after picture 7,Lower group at worn edge reads 157 in Guthe. Upper difference gives 177
+51,55b,58,10,299,I,,,8828,177,8828,8829,13 Cib,13 Cib,1 Caban,2 Eznab,13 Cib,1,8828,8829,6,,,2,7,211 387,,
+52,55b,58,10,305,I,,,9006,177,9005,9006,9 Ix,9 Ix,10 Men,11 Cib,9 Ix,1,9006,9007,6,,,3,6,217 393,,
+53,55b,58,10,311,I,,,9183,177,9183,9183,4 Chuen,4 Chuen,5 Eb,6 Ben,4 Chuen,1,9183,9184,6,,,4,5,223 399,,
+54,55b,58,10,317,I,,,9360,177,9360,9360,12 Lamat,12 Lamat,13 Muluc,1 Oc,12 Lamat,1,9360,9361,6,,,5,4,229 405,,
+55,55b,58,10,323,I,,,9537,177,9537,9537,7 Chicchan,7 Chicchan,8 Cimi,9 Manik,7 Chicchan,1,9537,9538,6,,,6,3,235,,
+56,55b,58,10,329,I,,,9714,177,9714,9714,2 Ik,2 Ik,3 Akbal,4 Kan,2 Ik,1,9714,9715,6,,,7,2,241,,
+57,55b,58,10,335,C,1.7.8.11,8.17,9891,177,9891,9891,10 Cauac,10 Cauac,11 Ahau,12 Imix,10 Cauac,1,9891,9892,6,,,8,1,,Seventh of eight in D55b,Followed by a five-month step before picture 8
+58,55b,58,10,340,I,,,10039,148,10039,10039,2 Manik,2 Manik,3 Lamat,4 Muluc,2 Manik,1,10039,10040,5,8,,9,0,252,,
+59,56b,59,11,346,I,,,10216,177,10216,10217,10 Kan,10 Kan,11 Chicchan,12 Cimi,10 Kan,1,10216,10217,6,,8,1,6,258,,
+60,56b,59,11,352,I,,,10394,177,10393,10394,6 Ik,6 Ik,7 Akbal,8 Kan,6 Ik,1,10394,10395,6,,,2,5,264,,
+61,56b,59,11,358,I,,,10571,177,10571,10571,1 Cauac,1 Cauac,2 Ahau,3 Imix,1 Cauac,1,10571,10572,6,,,3,4,270,,
+62,56b,59,11,364,I,,,10748,177,10748,10748,9 Cib,9 Cib,10 Caban,11 Eznab,9 Cib,1,10748,10749,6,,,4,3,276,,
+63,57b,60,12,370,I,,,10925,177,10925,10925,4 Ben,4 Ben,5 Ix,6 Men,4 Ben,1,10925,10926,6,,,5,2,282,,
+64,57b,60,12,376,I,,,11102,177,11102,11102,12 Oc,12 Oc,13 Chuen,1 Eb,12 Oc,1,11102,11103,6,,,6,1,,,
+65,57b,60,12,381,C,1.11.4.10,7.8,11250,148,11250,11250,4 Eznab,4 Eznab,5 Cauac,6 Ahau,4 Eznab,1,11250,11251,5,9,,7,0,293,Third before picture 9,Two bars in the units place. Previous column is month 376
+66,57b,60,12,387,I,,,11427,177,11427,11427,12 Men,12 Men,13 Cib,1 Caban,12 Men,1,11427,11428,6,,9,1,3,299,,
+67,57b,60,12,393,I,,,11604,177,11604,11604,7 Eb,7 Eb,8 Ben,9 Ix,7 Eb,1,11604,11605,6,,,2,2,305,,
+68,58b,61,13,399,I,,,11781,177,11781,11781,2 Muluc,2 Muluc,3 Oc,4 Chuen,2 Muluc,1,11781,11782,6,,,3,1,311,,
+69,58b,61,13,405,I,,,11958,177,11958,,10 Cimi,10 Cimi,11 Manik,12 Lamat,10 Cimi,1,11958,11959,6,10,,4,0,317,,

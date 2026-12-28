@@ -1,0 +1,11 @@
+# Madrid follow-up design
+
+*27 December 2026 · Defined after the initial page test*
+
+Milbrath (2017, pp. 491–493) reports five eclipse predictions attributed to the Madrid almanac by Bricker and Bricker (2011, pp. 588–589, Table 11-17). Their five events fall at offsets 0, 6, 12, 17, 23 lunations, with 177, 178, 147 and 177 intervening days. They propose references on Madrid 13b, 12b, 17b, 12b and 17b. The first event is on 14b, in a trecena starting on 13b. Both of the events assigned to 17b occur before its first trecena start. Retain separate physical, trecena, union and position-specific criteria.
+
+Those month offsets also describe the opening of the standard Dresden month map including a hypothetical starting warning. Nine cyclic stretches have the same month offsets. The four named layouts omit at least one of the five at each passage, even in the three fixed retained streams. Test all phases and the actual backward projections. Include changed dates, side effects of requiring 17 and 23 and the role of the free window. Test whether the strongest alternative evidence concerns a *different kind* of five.
+
+Reconstruct the five Gregorian dates reported by Milbrath and compare them to catalog dates, local mean dates at conjunction and the five named days. Control for a 5-day Gregorian–Julian difference, the last event near midnight UT and a possible common one-day convention for Haab numbers. Use the three previous correlation constants and a transparent fourth sensitivity value of 584284. Use every comparable group of five consecutive catalog eclipses in 301–1500. Score month shape, 679 days, 13–12–17–12–17 references, row order and local geometry separately. Test the standard all-six pattern and a single movable five-month interval. These filters omit some seasonal and epigraphic constraints in the Bricker reconstruction. A duplicate in this search cannot refute a uniqueness claim based on stronger constraints.
+
+An additional 1 Cimi recurrence in September 1419 was apparent in our first scan. Include that earlier date, compare the whole three-event chain and test a 25% obscured-area cutoff. Keep Milbrath's 2016 n. 7 and 2017 Table 2 distinct from each other and from the 1452 June–December pair.

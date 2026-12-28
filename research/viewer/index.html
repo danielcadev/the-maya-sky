@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Maya Sky | When should the eclipse table restart?</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="#top"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="18" cy="21" r="16" fill="#ffd17c"/><circle cx="24" cy="16" r="14" fill="#10283f"/><circle cx="24" cy="16" r="14" fill="none" stroke="#8fded5" stroke-width="1.2"/></svg>The Maya Sky</a>
+    <nav aria-label="Sections"><a href="#calendar">Days</a><a href="#orders">Order test</a><a href="#example">1048</a><a href="#sources">Sources</a></nav>
+  </div>
+</header>
+<main id="top">
+  <div class="wrap intro">
+    <h1>When should the eclipse table restart?</h1>
+    <p>Test eight ways to reuse the Dresden Codex eclipse table. Each dot represents one modeled solar eclipse in the selected sky. A match means a warning fell in its lunar month. <a href="#station65">Compare the three day counts for 1048.</a></p>
+    <div class="controls">
+      <label>Candidate start<select id="year"><option>1043</option><option>1076</option><option selected>1083</option><option>1116</option></select></label>
+      <label>After a restart<select id="policy"><option value="retain">Keep both tables</option><option value="replace">Retire the old table</option></select></label>
+      <label>Warnings<select id="mask"><option value="intended">55 intended stations</option><option value="all">All 69 stations</option></select></label>
+      <label>Sky sample<select id="sky"></select></label>
+    </div>
+  </div>
+  <section class="sky wrap" aria-label="Regional eclipse comparison">
+    <div class="topline">
+      <div class="disc" aria-hidden="true"><svg viewBox="0 0 218 150" id="discs">
+        <defs><clipPath id="sun"><circle cx="77" cy="75" r="60"/></clipPath></defs>
+        <circle cx="77" cy="75" r="66" fill="none" stroke="#456177" stroke-width="1" stroke-dasharray="1 7"/>
+        <circle cx="77" cy="75" r="60" fill="#FFD17C"/>
+        <circle id="shadow" cx="150" cy="75" r="60" fill="#10283f" clip-path="url(#sun)"/>
+        <circle id="moon" cx="150" cy="75" r="60" fill="#1D4059" stroke="#89c0c5" stroke-width="1"/>
+      </svg></div>
+      <div class="view">
+        <div class="move"><button id="back" aria-label="Previous eclipse">‹</button><h2 id="date" aria-live="polite"></h2><button id="next" aria-label="Next eclipse">›</button></div>
+        <div class="location"><select aria-label="Site for the eclipse diagram" id="site"></select><span id="area"></span></div>
+        <p id="alt"></p>
+      </div>
+      <div class="selected">
+        <strong id="selectStatus"></strong>
+        <p id="selectedDesc"></p>
+        <button id="jump">Next phase difference</button>
+      </div>
+    </div>
+    <div class="matrix">
+      <div class="rules" id="names"></div>
+      <div class="columns">
+        <div id="rail" aria-label="Eclipse matches in chronological order" role="group">
+          <div id="strip"><svg id="dots" aria-hidden="true"></svg><div id="marker"></div></div>
+        </div>
+      </div>
+      <div class="rules totals" id="values"></div>
+    </div>
+    <div class="key"><span><i></i>Matched</span><span><i class="hollow"></i>Missed</span><span id="nEvents"></span><span id="where"></span></div>
+    <input id="slider" type="range" min="0" value="0" aria-label="Choose an eclipse by date">
+    <div class="edges"><span id="first"></span><span id="last"></span></div>
+    <p class="phasekey">M1–M5 place the single 223-month restart first through fifth among four 358-month restarts.</p>
+    <details id="trace">
+      <summary>Trace this eclipse to the table columns</summary>
+      <p id="traceNote"></p>
+      <div class="tablewrap"><table><caption class="sr">Active table positions for this eclipse</caption><thead><tr><th>Rule</th><th>Month</th><th>Restored column and page</th><th>Days</th><th>Alert</th></tr></thead><tbody id="traceRows"></tbody></table></div>
+      <p>The day count is the reconstructed within-table value. A link opens the corresponding SLUB scan. “Gap” means no column, and “Excluded” means a station outside the selected 55. Both tables may warn in one month.</p>
+    </details>
+    <details>
+      <summary>How to read the comparison</summary>
+      <p>Select a column or move the slider. Eclipses are equally spaced in chronological order. Each row counts a lunar month once, even when more than one site or table qualifies. The first three rows always restart after the indicated number of lunations. M1 through M5 place a single 223-month step first through fifth in a repeating block with four 358-month steps.</p>
+      <p id="skyNotes"></p>
+      <p>The diagram uses projected radii and separation at the selected site's peak. The Moon is placed to the right for comparison. Its compass direction is schematic. The selected site changes the diagram only. The sky sample controls which events count.</p>
+    </details>
+  </section>
+  <div class="wrap bodytext">
+    <div class="explain">
+      <div><h2>What changes the result?</h2><p id="insight" aria-live="polite"></p></div>
+      <div><h3>With the same warning budget</h3><p id="budget"></p></div>
+    </div>
+    <section id="blocks">
+      <div class="sectionhead">
+        <div><h2>Can a 405-month block catch up?</h2><p>Keep 55 alerts per block. A modern control selects the months closest to a mean node passage. Either repeat the first selection or recompute from elapsed months at each new block. The selection uses no eclipse catalog.</p></div>
+        <div class="blockSettings"><label>Mean days between node passages<select id="rate"><option>173.30906</option><option selected>173.31000</option></select></label>
+        <label>Terminal month<select id="terminal"><option value="forced">Always include month 405</option><option value="free">Let the ranking decide</option></select></label></div>
+      </div>
+      <p id="blockSample"></p>
+      <div class="tablewrap"><table><caption class="sr">Recomputed and fixed 405-month blocks compared to 358</caption><thead><tr><th>Rule</th><th>Hits</th><th>Warnings</th><th>Only this rule</th><th>Only 358</th></tr></thead><tbody id="blockRows"></tbody></table></div>
+      <p id="blockFinding" aria-live="polite"></p>
+    </section>
+    <section id="calendar">
+      <div class="sectionhead">
+        <div><h2>A month is easier to match than a day</h2><p id="dayIntro"></p></div>
+        <button id="readDays" aria-expanded="false" aria-controls="dayData">Compare day counts</button>
+      </div>
+      <div id="dayData" hidden>
+        <div class="tablewrap"><table><caption>Regional matches within one local day of the warning</caption><thead><tr><th>Restart</th><th>Month</th><th>Restored days</th><th>Rounded days</th><th>Mean clock</th></tr></thead><tbody id="dayRows"></tbody></table></div>
+        <p>Restored steps use 11,959, 10,572 and 6,586 days for 405, 358 and 223 months. Rounded steps use 11,960, 10,572 and 6,585 days. The mean clock rounds elapsed months times 29.53059 days. The historical adjustment is unknown.</p>
+      </div>
+    </section>
+    <section id="orders">
+      <div class="sectionhead">
+        <div><h2>How many histories fit?</h2><p>Look backward over 8,275 lunations. Each history contains twenty long steps and five short ones. The three nested families allow progressively more freedom in their order.</p></div>
+        <label>Reconstructed target list<select id="list"><option value="fig9">Figure 9, all panels</option><option value="fig2">Figure 2, matched dates</option><option value="union">Both lists combined</option><option value="S5">Four sites, geometry</option><option value="linear_area">Four sites, area proxy</option></select></label>
+      </div>
+      <div class="compactControls">
+        <label>End at<select id="end"><option>1043</option><option>1076</option><option selected>1083</option><option>1116</option></select></label>
+        <label>Overlaps<select id="pastPolicy"><option value="retain">Keep both tables</option><option value="replace">Retire the old table</option></select></label>
+      </div>
+      <p id="orderIntro"></p>
+      <div class="tablewrap"><table><caption class="sr">Orders and their distinct event sets</caption><thead><tr><th>Family</th><th>Orders</th><th>Hit range</th><th>Hit sets</th><th>All events matched</th></tr></thead><tbody id="orderRows"></tbody></table></div>
+      <p id="orderNote"></p>
+      <details id="paired">
+        <summary>Two orders with the same matches and warning count</summary>
+        <div class="pair"><label>Periodic phase<select id="phase"><option>M1</option><option>M2</option><option>M3</option><option selected>M4</option><option>M5</option></select></label><p id="pairedText"></p></div>
+        <div id="paths"></div>
+        <p>Each line reads from the earliest table to the anchor. Short, gold steps span 223 lunations. Long, teal steps span 358. This example always uses the Figure 9 union and the backward controls above.</p>
+      </details>
+    </section>
+    <section id="station65" aria-labelledby="station65-title">
+      <h2 id="station65-title">Why does one day matter at D54a?</h2>
+      <p>Column 11 falls 65 lunations after the proposed starting point. The three counts below answer different questions.</p>
+      <div class="counts65">
+        <div><h3>Copán model</h3><strong>@@MODEL@@ <small>days</small></strong><p>The strict 223-month model allows ten groups of 177 days and one of 148 before month 65.</p></div>
+        <div><h3>Dresden · D54a</h3><strong>@@UPPER@@ <small>days</small></strong><p>The upper number is 5.5.19. The interval directly below it is 177 days. The extra day appears earlier.</p></div>
+        <div><h3>Julian dates</h3><strong>@@JULIAN@@ <small>days</small></strong><p>9 June 1043 to 10 September 1048. The two eclipse maxima are @@TT@@ days apart in dynamical time.</p></div>
+      </div>
+      <p><b>The mismatch already exists by month 41.</b> Months 29 to 41 take 355 days in the upper numbers. The strict model gives 354. Adding a day at 65 would leave that earlier discrepancy in place.</p>
+      <details id="math65">
+        <summary>Check the arithmetic and the day signs</summary>
+        <p>5 × 360 + 5 × 20 + 19 = 1,919. Hide column 11 and count from either side. Month 53 gives 1,565 + 177 + 177. Month 76 gives 2,244 − 148 − 177. Both give 1,919 under the usual group lengths.</p>
+        <p>With 11 Manik as day zero, day 1,920 is 7 Manik, the middle of the edited three-day sequence. The reported sequence starts at 6 Cib. Changing it to 6 Cimi shifts the name by 130 days in the 260-day cycle. A one-day adjustment cannot make that change.</p>
+        <p>Month 65 is a connecting station in the 55-warning reconstruction. A match here cannot establish a Maya warning for 1048.</p>
+      </details>
+      <p class="refs65"><a href="RESEARCH.md#station-65">Final report</a> · <a href="results/correction/registers.csv">All 69 columns</a> · <a href="https://digital.slub-dresden.de/id280742827/57">SLUB manuscript</a> · <a href="https://eclipse.gsfc.nasa.gov/SEcat5/SE1001-1100.html">NASA catalog</a></p>
+    </section>
+    <section id="example">
+      <h2>One eclipse, three final steps</h2>
+      <p>The 10 September 1048 solar eclipse appears in both published reconstructions. Change the three final steps to see whether any active table warns for it. Both endpoints below are later than the eclipse.</p>
+      <div class="compactControls">
+        <label>End at<select id="caseYear"><option>1076</option><option selected>1083</option></select></label>
+        <label>Step 23<select id="g23"><option>358</option><option>223</option></select></label>
+        <label>Step 24<select id="g24"><option>358</option><option selected>223</option></select></label>
+        <label>Step 25<select id="g25"><option>358</option><option>223</option></select></label>
+      </div>
+      <div id="case" aria-live="polite"></div>
+      <p>Only the 55 intended stations count here. These are mathematical alternatives. There is no surviving record of which alerts were issued.</p>
+    </section>
+    <section id="sources">
+      <h2>Evidence and limits</h2>
+      <p>The <a href="https://www.slub-dresden.de/entdecken/handschriften/maya-handschrift-codex-dresdensis">Dresden manuscript</a> preserves the table. <a href="https://doi.org/10.1126/sciadv.adt9039">Justeson and Lowry</a> propose the station classes, dates and mixed resets. Their <a href="https://doi.org/10.1126/sciadv.aem8465">2026 correction</a> concerns Figure 7. <a href="https://mariuscomper.uk/dresden-eclipse-table/">Marius Comper</a> compares global matches. This experiment counts distinct events in a regional model.</p>
+      <p><a href="https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html">NASA solar catalogs</a> supply lunations and <a href="https://eclipse.gsfc.nasa.gov/JSEX/JSEX-index.html">eclipse elements</a>. Dates refer to global greatest eclipse in dynamical time. Calendar dates are Julian through 4 October 1582 and Gregorian from 15 October. S5 denotes <a href="https://s3-eu-west-1.amazonaws.com/pstorage-rs-4828782598/26513566/rspa20200776_si_001.pdf#page=35">Morrison et al., Table S5</a>.</p>
+      <p>Solar overlap is modeled at sea level with a flat horizon. Weather, refraction, landscape and human attention are unknown. Matches establish neither observation nor use of a particular rule. All controls work offline. Source links open external publications.</p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">The Maya Sky &nbsp; / &nbsp; Independent, noncommercial research by Daniel Castrillón</div></footer>
+<script>const DATA=/* DATA */;
+/* SCRIPT */</script>
+</body>
+</html>

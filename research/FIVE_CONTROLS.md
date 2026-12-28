@@ -1,0 +1,9 @@
+# Additional model checks
+
+*27 December 2026 · After seeing the Madrid family result*
+
+The three successful starts among 52 late local starts have a single 405 phase. Several assignments that match the month with 358 fail with unchanged printed names. A fixed 260-day name is an especially favorable assumption for a 405 replay. Carry the calendar forward from each start, using a shared arithmetic clock for the elapsed time to the issuing table and the reconstructed day at its station. Treat the anchor event as first, middle or last day with the same choice on every issue. Compare with advancing the calendar directly to each warned month. Recompute the full 1151–1500 sample, the same sample without the selected dates, the Madrid eight and a 25% area threshold. Check how many distinct civil days get covered. Explicitly separate a three-day opportunity from a hit on any day of a lunation.
+
+Test all 52 candidate origins with a common evaluation period sufficiently late to avoid pre-launch forecasts. Keep the two earlier dates as the primary comparison. Check the first-name filter, alternative Earth rotation curves and visibility thresholds. Test a circular shift of the months of real events with the schedules held fixed. Use whole 405-month blocks and all cyclic issues as separate descriptive controls. Calendar rotations, shared long cycles and overlapping event windows cannot supply independent trials. No statistical significance or historical probabilities will be assigned.
+
+Slide the one-day discrepancy from column 23 to all other columns once, holding the other totals at Guthe's edited readings. Check shifts with a calendar-plausible short or long step separately. Test whether the same two missing endpoints are necessary, whether gap lengths remain diagnostic, and what additional assumptions would be required to turn modern model fits into evidence for a warning.

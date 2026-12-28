@@ -1,0 +1,7 @@
+sample,scenario,months,de441_positive,nasa_positive,de441_only,nasa_only,max_area_gap,median_area_gap
+1048_September,S5,1,12,12,0,0,7.7e-05,6.71e-05
+1048_September,NASA,1,12,12,0,0,9.83e-05,7.29e-05
+1048_September,all,1,72,72,0,0,0.0001263,6.76e-05
+all_selected,S5,586,464,464,0,0,0.0020849,0.0001764
+all_selected,NASA,586,463,463,0,0,0.0020831,0.0001763
+all_selected,all,586,2783,2784,0,1,0.0020882,0.0001771

@@ -1,0 +1,9 @@
+# Extensions to the 1048 plan
+
+27 December 2026, after inspecting the earlier NASA scores, before computing DE441 scores. The first Horizons tracks have been downloaded. This is exploratory work.
+
+- Go beyond the 335 distinct lunations in the two phase tests. Add the other global solar eclipses in the NASA catalog for 301–1500 and all locations in time where two adjacent steps in the earlier 25-step test can exchange a warning. This supplies a denominator for common misses and a full comparison for the Guatemalan study. An absent NASA eclipse is checked with DE441 where the phase or order can change. Elsewhere the catalog defines the candidate pool.
+- In addition to the four northern points use the published USAC test point at 18° N, 90.5° W, the site of Stela 3 as given by Hayakawa and colleagues, and an evenly spaced sensitivity grid at 14, 16, 18, 20 and 22° N by 94, 92, 90, 88 and 86° W. The grid includes sea. Report separately. It represents no polity. Run the grid under S5 only, and the northern points under all six clocks.
+- The 2025 article's three 88-month lists enumerate 52 months despite the stated 55. Contrast those literal lists with Figure 1, the one-step completions consistent with 69 stations, and the complete 69-station mask. Preserve the labels in the original study.
+- Extend the adjacent exchange to arbitrary arrangements of 20 long and five short steps. Identify the exact comparison that a 1048 warning would encode, count orders satisfying each dated constraint and combinations, and check against all 53,130 schedules. Distinguish observed eclipses, conditional no-miss requirements and hypothetical documented warnings. Preserve endpoints and censoring of the earlier experiment.
+- Look for earlier sources on each proposed extension. A failed search does not establish priority.

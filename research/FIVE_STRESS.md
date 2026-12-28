@@ -1,0 +1,9 @@
+# What can a changed group count rescue?
+
+*27 December 2026 · Exploratory sensitivity after the four-record test*
+
+The 38-group calendar cannot put an exact five at 211, because the final 90 moons are all in sixes. Preliminary arithmetic suggests that 39 groups might produce both fives. This test was motivated by that exception. It imposes no bound on the number of groups beyond the ordinal readings and group sizes.
+
+1. At 223, count every arrangement of five- and six-month groups compatible with the four primary records by group count. Ask for either or both exact five-boundary patterns starting at 76 and 211 relative to the start of M’s group, with and without a boundary at 23. Run the day and month-length test for 6,585 and 6,586 days. Count distinct group orders, irrespective of the number of possible day fillings. Report at least one explicit witness if the joint configuration is possible. Report the order of C variants separately and test agreement with the proposed base date.
+2. Independently of the choice of 38 or 39, check the earlier date in panel 1, the uncertain date and coefficient at Stela 12 and the disputed panel 3 reading against every period. Also reset at M by omitting A. The interval from panel 1 to panel 2 appears to leave eight moons after two 223 cycles. If panel 3 contains a sixth count, it appears to require a group start too near 223. Test all six coefficients as alternatives. Vary the age at panel 3 from 0 to 29. Distinguish the two related dates 20 days apart, without assigning a Lunar Series to the other panel as a historical fact.
+3. Report model exclusions as conditional on the readings and continuity of the calendar. Neither an earlier event on a later panel nor a disputed coefficient is independent proof of a warning. The astronomical replay lists and their origins stay fixed.

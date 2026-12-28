@@ -1,0 +1,7 @@
+sample,target,k,number1,year1,magnitude1,number2,year2,magnitude2,inside_mixed,inside_double
+early,umbral,-27759,4227,-245,0.0555,4228,-244,0.0021,0,0
+early,umbral,-21450,5462,265,0.0033,5463,266,0.0063,0,0
+central,umbral,-13844,6943,880,0.043,6944,881,0.0053,1,0
+all,umbral,-27759,4227,-245,0.0555,4228,-244,0.0021,0,0
+all,umbral,-21450,5462,265,0.0033,5463,266,0.0063,0,0
+all,umbral,-13844,6943,880,0.043,6944,881,0.0053,1,0

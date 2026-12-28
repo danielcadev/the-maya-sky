@@ -1,0 +1,55 @@
+anchor,policy,criterion,covers_1048,with_qualifying_issuer,eligible_stations,cyclic_phases
+1076,retain,any,53130,53130,106 241 329 376,M1 M2 M3 M4 M5
+1076,retain,overlap,53130,33880,329 376,M1 M2 M3
+1076,retain,area25,53130,33880,329 376,M1 M2 M3
+1076,retain,area50,53130,33649,376,M1 M2 M3
+1076,retain,linear_area,53130,231,329,
+1076,retain,linear_magnitude,53130,231,329,
+1076,replace,any,10626,10626,106 241 329 376,M5
+1076,replace,overlap,10626,0,329 376,
+1076,replace,area25,10626,0,329 376,
+1076,replace,area50,10626,0,376,
+1076,replace,linear_area,10626,0,329,
+1076,replace,linear_magnitude,10626,0,329,
+1076,through18,any,53130,53130,106 241 329 376,M1 M2 M3 M4 M5
+1076,through18,overlap,53130,33649,329 376,M1 M2 M3
+1076,through18,area25,53130,33649,329 376,M1 M2 M3
+1076,through18,area50,53130,33649,376,M1 M2 M3
+1076,through18,linear_area,53130,0,329,
+1076,through18,linear_magnitude,53130,0,329,
+1083,retain,any,4851,4851,241 376,
+1083,retain,overlap,4851,4620,376,
+1083,retain,area25,4851,4620,376,
+1083,retain,area50,4851,4620,376,
+1083,retain,linear_area,4851,0,,
+1083,retain,linear_magnitude,4851,0,,
+1083,replace,any,0,0,241 376,
+1083,replace,overlap,0,0,376,
+1083,replace,area25,0,0,376,
+1083,replace,area50,0,0,376,
+1083,replace,linear_area,0,0,,
+1083,replace,linear_magnitude,0,0,,
+1083,through18,any,1771,1771,241 376,
+1083,through18,overlap,1771,1540,376,
+1083,through18,area25,1771,1540,376,
+1083,through18,area50,1771,1540,376,
+1083,through18,linear_area,1771,0,,
+1083,through18,linear_magnitude,1771,0,,
+1116,retain,any,53130,53130,59 106 194 241 282 329,M1 M2 M3 M4 M5
+1116,retain,overlap,53130,7980,329,
+1116,retain,area25,53130,7980,329,
+1116,retain,area50,53130,0,,
+1116,retain,linear_area,53130,7980,329,
+1116,retain,linear_magnitude,53130,7980,329,
+1116,replace,any,53130,53130,59 106 194 241 282 329,M1 M2 M3 M4 M5
+1116,replace,overlap,53130,3990,329,
+1116,replace,area25,53130,3990,329,
+1116,replace,area50,53130,0,,
+1116,replace,linear_area,53130,3990,329,
+1116,replace,linear_magnitude,53130,3990,329,
+1116,through18,any,53130,53130,59 106 194 241 282 329,M1 M2 M3 M4 M5
+1116,through18,overlap,53130,3990,329,
+1116,through18,area25,53130,3990,329,
+1116,through18,area50,53130,0,,
+1116,through18,linear_area,53130,3990,329,
+1116,through18,linear_magnitude,53130,3990,329,

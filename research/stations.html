@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fourteen stations | The Maya Sky</title>
+<style>*{box-sizing:border-box}
+:root{--sea:#10283f;--aqua:#9be5d4;--amber:#ffd17c;--jade:#006f68;--pale:#f3f8f7;--slate:#466273;--line:#bcd0d1;--serif:Georgia,"Liberation Serif",serif}
+html{color:var(--sea);font:17px/1.5 "Segoe UI","Liberation Sans",sans-serif;background:white;font-variant-numeric:tabular-nums}
+body,figure,h1,h2,h3,p{margin:0}
+.wrap{width:min(1120px,91%);margin:auto}
+h1,h2{font:normal clamp(2rem,3.5vw,2.8rem)/1.1 var(--serif);letter-spacing:-.025em}
+h1{font-size:clamp(2.6rem,4.6vw,3.55rem);margin:.34em 0 .26em;max-width:17ch}
+h3{font:normal 1.46rem/1.15 var(--serif)}
+p{max-width:76ch;margin:.62em 0}
+a{color:var(--jade);text-underline-offset:4px}
+button,select{cursor:pointer;font:inherit;color:inherit;border:1px solid var(--line);border-radius:6px;background:white;font-size:.94rem;padding:9px 12px;min-height:44px;line-height:1.16}
+button:hover,select:hover{border-color:var(--jade);background:#e9f7f2}
+:focus-visible{outline:3px solid #1978b2;outline-offset:4px}
+header,.night{background:var(--sea);color:#fff}
+header .wrap,.brand,nav,.inspect,.heading,.switchhead,.actions,.audit{display:flex;align-items:center}
+header .wrap,.heading,.switchhead{justify-content:space-between;gap:16px}
+.mast{padding:18px 0;border-bottom:1px solid #405d72}
+header a{color:white;text-decoration:none}
+header a:hover{text-decoration:underline}
+nav{gap:24px;font-size:.9rem}
+.brand{font:1.41rem var(--serif);gap:10px}
+.reading{padding:35px 0 40px;display:grid;grid-template-columns:1.13fr 1fr;gap:6%;align-items:center}
+.inspect{gap:7px}
+.inspect :is(button,select){color:white;background:#15354e;border-color:#527485}
+.inspect :is(button,select):hover{border-color:var(--aqua)}
+.inspect button{font:1.75rem/.8 var(--serif);min-width:42px}
+.inspect a{margin-left:12px;color:var(--aqua);font-size:.88rem}
+.night :focus-visible,header :focus-visible{outline-color:var(--amber)}
+.caption{font:1.22rem/1.38 var(--serif);color:var(--amber)}
+#context,#more{color:#e2edee;font-size:.96rem}
+#more{max-width:62ch}
+details{margin-top:15px}
+summary{color:var(--aqua);cursor:pointer;font-size:.94rem;min-height:33px}
+figure svg{width:100%;height:auto;display:block}
+figure{max-width:490px;justify-self:center;width:100%}
+figcaption{font-size:.8rem;color:#bad4dc;text-align:center;margin:8px auto 0;max-width:48ch}
+.lab,#cases .wrap,footer.wrap{padding-block:45px}
+.heading{align-items:baseline}
+#reset,.actions button,#demo{border-color:#86afad;color:#005d57;font-weight:600;font-size:.89rem}
+.inputs{margin:24px 0 28px;display:grid;grid-template-columns:.63fr 1.4fr 1.15fr 1.45fr;gap:12px}
+label{display:block;color:var(--slate);font-size:.87rem}
+label select{color:var(--sea);width:100%;display:block;margin-top:6px;min-width:0}
+#count{color:var(--jade);font-size:.94rem}
+#switches{display:grid;grid-template-columns:repeat(14,1fr);gap:6px;margin-top:14px}
+#switches button{background:var(--pale);display:flex;justify-content:center;align-items:center;gap:4px;min-height:48px;padding:6px 0}
+#switches button span{color:var(--jade);font-size:.91em}
+#switches button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:white}
+#switches button[aria-pressed=true] span{color:white}
+#switches button[aria-current=true]{box-shadow:0 3px #e99523}
+#switches button:hover{border-color:var(--jade)}
+.fine,#notes,#targetNote{color:var(--slate);font-size:.88rem}
+#notes{max-width:none}
+.results{margin:24px 0 8px}
+#targetNote{background:var(--pale);padding:14px 16px;line-height:1.45;border-left:3px solid var(--jade)}
+table{width:100%;border-collapse:collapse;text-align:right}
+th,td{padding:13px 10px;border-bottom:1px solid var(--line)}
+thead th{font-weight:500;color:var(--slate);font-size:.86rem}
+tbody th,th:first-child{text-align:left}
+#scores td{font-size:1.07rem}
+#scores td:nth-child(2){color:var(--jade);font-weight:600;width:32%}
+.meter{display:flex;align-items:center;gap:12px;justify-content:flex-end}
+.meter b{flex:1;height:9px;background:#e3eeee;border-radius:3px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--jade)}
+.meter span{min-width:3.6ch}
+.actions{justify-content:space-between;gap:8px;flex-wrap:wrap;margin-block:16px}
+.audit{align-items:stretch;gap:5%;margin-top:38px}
+.audit>div{width:47.5%;border-top:2px solid var(--sea);padding-top:20px}
+.audit label{display:inline-block;margin:18px 12px 6px 0}
+.audit p{font-size:.95rem}
+.equation{margin:16px 0;font:2rem/1.2 var(--serif);color:var(--jade)}
+#changed{max-height:190px;overflow:auto;font-size:.9rem}
+#changed span{white-space:nowrap;margin-right:10px}
+#cases{background:#eaf4f1}
+#caseHead{color:var(--jade);font-weight:600;margin-top:20px}
+.cases th,.cases td{text-align:center}
+.cases th:first-child{text-align:left}
+.cases .position{display:inline-block;min-width:48px;margin:3px;background:#fff;border:1px solid #7b9799;padding:5px 7px;border-radius:4px}
+.cases .on{color:white;background:var(--jade);border-color:var(--jade)}
+footer p{color:var(--slate);font-size:.94rem}
+[hidden]{display:none!important}
+
+@media(max-width:980px){
+  .inputs{grid-template-columns:1fr 1fr}
+  #switches{grid-template-columns:repeat(7,1fr)}
+  .reading{gap:3%}
+  .inspect a{margin-left:2px}
+  h1{font-size:2.52rem}
+  #scores td:nth-child(2){width:22%}
+}
+@media(max-width:810px){
+  html{font-size:16px}
+  .reading{grid-template-columns:1fr;gap:20px;padding-block:23px}
+  h1{max-width:unset;font-size:clamp(2.05rem,6vw,2.7rem)}
+  figure{max-width:408px}
+  .mast,nav{flex-wrap:wrap}
+  nav{gap:14px}
+  #scores td:nth-child(2){width:auto}
+  .meter b{display:none}
+  .lab,#cases .wrap,footer.wrap{padding-block:32px}
+  .audit{display:block}
+  .audit>div{width:100%;margin-top:26px}
+}
+@media(max-width:610px){
+  .mast{padding-block:14px;gap:12px!important}
+  nav{justify-content:space-between;font-size:.85rem;width:100%;gap:6px}
+  section h2,footer h2{font-size:1.86rem}
+  .inputs{grid-template-columns:1fr;gap:8px;margin:15px 0 21px}
+  .inputs label{display:grid;align-items:center;grid-template-columns:28% 72%;font-size:.85rem}
+  label select{margin-top:0;padding-inline:7px;font-size:.91rem}
+  .heading,.switchhead{align-items:center;gap:12px}
+  .switchhead h3{font-size:1.24rem}
+  .switchhead span{font-size:.84rem;flex-shrink:0}
+  #switches button{flex-direction:column;font-size:.92rem;gap:1px}
+  #switches{gap:4px}
+  .heading button{padding:8px}
+  .inspect select{flex:1;min-width:0}
+  .inspect button{min-width:38px}
+  th,td{padding:10px 3px}
+  thead th{font-size:.78rem;line-height:1.2}
+  .cases,.cases th{font-size:.88rem}
+  .cases th:first-child{max-width:6.6em}
+  .cases .position{min-width:33px;font-size:.87rem;padding:5px}
+  .meter span{min-width:0}
+  #scores td{font-size:.95rem}
+  #scores thead th:nth-child(3),#scores tbody td:nth-child(3){display:none}
+  .actions button{font-size:.85rem;flex-grow:1}
+  #targetNote{padding:12px}
+}
+@media(max-width:390px){
+  #scores th,#scores td{padding-inline:2px}
+  #scores thead th{font-size:.73rem}
+  .inputs label{display:block}
+  .inputs select{margin-top:4px}
+  .inspect a{font-size:.81rem}
+  .inspect select{font-size:.87rem;padding-inline:5px}
+}
+@media print{
+  .mast nav,.actions,#demo,#reset,.inspect button,#scan{display:none}
+  body{font-size:11pt}
+  .reading{grid-template-columns:1fr 1fr}
+  .night,header{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .lab,.reading,#cases .wrap,footer.wrap{padding-block:14px}
+  section,figure,table{break-inside:avoid}
+  #changed{max-height:unset}
+}
+
+#calendar{border-bottom:1px solid var(--line)}
+#calendar summary{color:var(--jade);font-weight:600;padding-block:8px}
+#calendar .audit{margin-top:25px}
+.countgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.countgrid>div{background:var(--pale);padding:18px 20px;border-top:3px solid var(--jade);min-width:0}
+.countgrid strong{display:block;color:var(--jade);font:normal clamp(1.45rem,3.2vw,2.05rem)/1.2 var(--serif);overflow-wrap:anywhere}
+.countgrid p{margin:0 0 5px}
+.countgrid .fine{margin:6px 0 0}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links button{color:var(--jade)}
+#dayRead{font-weight:500}
+@media(min-width:981px){.calinputs{grid-template-columns:.65fr 1.8fr 1.28fr 1.08fr}}
+@media(max-width:720px){.countgrid{grid-template-columns:1fr;gap:12px}}
+@media(max-width:480px){.calinputs label{display:block}.calinputs label select{margin-top:4px}}
+@media(max-width:370px){nav{font-size:.77rem}}
+
+
+#copan{border-bottom:1px solid var(--line)}
+#copan .links{align-items:center}
+#copan .links a{font-size:.92rem}
+#cpNote{background:var(--pale);padding:14px 16px;line-height:1.45;border-left:3px solid var(--jade);font-size:.89rem;color:var(--slate)}
+#cpScores td:nth-child(2){color:var(--jade);font-weight:600;width:32%}
+#cpCompare{font-size:.95rem;margin:18px 0}
+@media(min-width:811px){.cpinputs{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:810px){#cpScores td:nth-child(2){width:auto}}
+@media(max-width:610px){
+  #cpScores thead th:nth-child(3),#cpScores tbody td:nth-child(3){display:none}
+  #cpScores th,#cpScores td{padding-inline:2px}
+  #cpScores thead th{font-size:.73rem}
+  .cpinputs label{display:block}
+  .cpinputs label select{margin-top:4px}
+  nav{flex-wrap:wrap}
+}
+@media(max-width:416px){nav{display:grid;grid-template-columns:repeat(3,1fr);row-gap:10px;font-size:.85rem}}
+
+
+#case503{border-top:2px solid var(--sea);margin-top:30px;padding-top:22px}
+#case503 button[aria-pressed=true]{border-color:var(--jade);background:var(--pale);font-weight:600}
+#cp503note{font-weight:600;margin-top:1.3em}
+#cp503heads{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;max-width:740px}
+#cp503heads>span{text-align:center;padding:12px 2px;border:1px solid var(--jade);border-radius:5px}
+#cp503heads .found{background:var(--jade);color:#fff}
+#cp503heads .absent{border-style:dashed}
+#case503 .sr{clip-path:inset(50%);width:1px;height:1px;overflow:hidden;position:absolute;white-space:nowrap}
+@media(max-width:520px){#cp503heads{grid-template-columns:repeat(3,1fr)}}
+
+
+#phase{margin-top:32px;padding-top:24px;border-top:2px solid var(--sea)}
+#phase .links{align-items:center;font-size:.93rem}
+.phaseControls{display:grid;grid-template-columns:1fr 160px;gap:28px;align-items:center;margin:22px 0 10px}
+.phaseLine{min-height:46px;display:flex;gap:18px;align-items:center}
+#center{width:100%;min-width:0;cursor:pointer;accent-color:var(--jade)}
+#centerValue{min-width:6.3em;color:var(--jade);text-align:right;font-weight:600}
+#freeDays,#freeButtons{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#freeDays{color:var(--slate);font-size:.87rem}
+#freeButtons label{display:flex;align-items:center;gap:6px;min-height:36px;cursor:pointer}
+#freeButtons input{width:18px;height:18px;accent-color:var(--jade)}
+#phaseMonths{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;max-width:695px}
+#phaseMonths span{text-align:center;border-radius:4px;border:1px solid var(--line);padding:6px 2px;color:var(--slate)}
+#phaseMonths .included{background:var(--jade);color:white;border-color:var(--jade)}
+#phaseMonths span:nth-child(10){grid-column:1}
+#phaseTitle{font-weight:600}
+#phaseTest{font-size:.92rem}
+#phaseTable{margin:12px 0 18px}
+#phaseTable td:nth-child(2){font-weight:600;color:var(--jade)}
+@media(max-width:630px){.phaseControls{grid-template-columns:1fr;gap:10px}#phaseMonths{font-size:.85rem;gap:3px}#phase .links button{font-size:.87rem}}
+@media(max-width:390px){#phaseMonths{font-size:.78rem;gap:2px}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<a class="brand" href="#read"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="18" cy="21" r="16" fill="#ffd17c"/><circle cx="24" cy="16" r="14" fill="#10283f" stroke="#9be5d4" stroke-width="1.3"/></svg>The Maya Sky</a>
+<nav aria-label="Sections"><a href="#read">Manuscript</a><a href="#compare">Compare</a><a href="#cases">Cases</a><a href="#calendar">Day names</a><a href="#copan">Copán</a><a href="#sources">Sources</a></nav>
+</div></header>
+<main>
+<section class="night" id="read"><div class="wrap reading">
+<div>
+<div class="inspect">
+<button type="button" id="prev" aria-label="Previous connecting station">‹</button>
+<select id="focus" aria-label="Inspect one station"></select>
+<button type="button" id="next" aria-label="Next connecting station">›</button>
+<a id="scan" target="_blank" rel="noopener">Open scan</a>
+</div>
+<h1 id="question">Was month 23 a warning?</h1>
+<p id="caption" class="caption"></p>
+<p id="context"></p>
+<details><summary>Check the dates and the sky</summary><div id="more"></div></details>
+</div>
+<figure>
+<svg id="numerals" viewBox="0 0 460 272" role="img" aria-labelledby="numericTitle"></svg>
+<figcaption id="legend">Modern numerical diagrams. Each bar is five and each dot is one. The empty oval marks zero.</figcaption>
+</figure>
+</div></section>
+<section class="wrap lab" id="compare">
+<div class="heading"><h2>How many eclipses does each rule cover?</h2><button id="reset">Reset choices</button></div>
+<p>Choose a reading for all models over 1151–1500. Restart intervals are in lunations. Each month counts once, even if two tables issue it.</p>
+<div class="inputs">
+<label>Table start<select id="year"><option>1043</option><option>1076</option><option>1083</option><option selected>1116</option></select></label>
+<label>Solar target<select id="target">
+<option value="north">Four sites · any overlap</option>
+<option value="area25">Four sites · 25% or more</option>
+<option value="area50">Four sites · 50% or more</option>
+<option value="region">Rectangle · any overlap</option>
+<option value="region25">Rectangle · 25% or more</option>
+<option value="region50">Rectangle · 50% or more</option>
+<option value="world">Worldwide · any solar eclipse</option>
+</select></label>
+<label>Older table<select id="lifetime"><option value="retain">Finish all 405 months</option><option value="through18">Keep 18 more months</option><option value="replace">End at restart</option></select></label>
+<label>Station reading<select id="preset">
+<option value="base55">55 reference positions</option>
+<option value="plus_linked6">Add six with 88-month links</option>
+<option value="plus_other8">Add the other eight</option>
+<option value="plus_first3">Add first three successors</option>
+<option value="plus_before">Add those before pictures</option>
+<option value="plus_after">Add those after pictures</option>
+<option value="all69">All 69 positions</option>
+<option value="swap23">Use 23 in place of 376</option>
+<option value="shift_two">Use 23 and 111 for 376 and 59</option>
+<option value="triple23">Swap the 23, 158, 293 group</option>
+<option value="triple111">Swap the 111, 246, 381 group</option>
+<option value="triple_both">Swap both groups</option>
+<option value="band5">Swap five using the day names</option>
+<option value="band6">Swap six using the day names</option>
+<option value="open111_147">Use 111 in place of 147</option>
+<option value="open111_340">Use 111 in place of 340</option>
+<option value="open111_376">Use 111 in place of 376</option>
+<option value="linear60">All 60 linked positions</option>
+<option value="listed52">52 listed in the text</option>
+<option value="custom" disabled>Custom selection</option>
+</select></label>
+</div>
+<div class="switchhead"><h3>Include a connecting station</h3><span id="count"></span></div>
+<div id="switches" role="group" aria-label="Include or remove connecting stations"></div>
+<p id="notes" class="fine"></p>
+<div class="results" aria-live="polite" aria-atomic="true">
+<div id="targetNote"></div>
+<table id="scores"><thead><tr><th scope="col">Restart</th><th scope="col">Hits</th><th scope="col">Missed</th><th scope="col">Warnings</th><th scope="col">Unmatched</th><th scope="col">Hits per 100</th></tr></thead><tbody id="fixed"></tbody><tbody id="mixed" hidden></tbody></table>
+</div>
+<div class="actions"><button id="showmixed" aria-expanded="false" aria-controls="mixed">Show five mixed phases</button><button id="csv">Save comparison as CSV</button></div>
+<p class="fine" id="mixednote" hidden>M1 through M5 repeat one step of 223 and four of 358. The number gives the place of the short step. The same phase extends backward for the earlier case dates.</p>
+<div class="audit">
+<div><h3>What changed from 55?</h3><label for="detail" class="fine">Inspect a restart rule</label>
+<select id="detail"><option>223</option><option selected>358</option><option>405</option><option>M1</option><option>M2</option><option>M3</option><option>M4</option><option>M5</option></select>
+<p id="delta"></p><div id="changed"></div></div>
+<div><h3 id="aliasTitle">One month, two issuers</h3>
+<div class="equation" id="equation"></div><p id="explain"></p>
+<button id="demo">Try the overlapping pair</button></div>
+</div>
+</section>
+<section id="cases"><div class="wrap">
+<h2>Two eclipse dates put the reading to a test</h2>
+<p>In each row, the numbers show every possible source position in the reconstructed table, even when it is switched off. Both dates stay in view when you change the solar target.</p>
+<div id="caseHead"></div>
+<table class="cases"><thead><tr><th scope="col">Solar eclipse</th><th scope="col">223</th><th scope="col">358</th><th scope="col">405</th></tr></thead><tbody id="casesBody"></tbody></table>
+<p class="fine">A filled label means the position is active. An outlined label means it is available but inactive. A dash means the rule cannot place that date on any of the 69 positions. Earlier dates use a backward projection.</p>
+</div></section>
+<section class="wrap lab" id="calendar">
+<h2>Which positions fit the same calendar?</h2>
+<p>Start with the first named day in each column. Subtract one mean half eclipse year per column and place the results on the 260-day cycle. Can 55 positions fit inside one window, wherever it starts? This test uses no eclipse dates.</p>
+<div class="inputs calinputs">
+<label>Month<select id="bandMonth"></select></label>
+<label>Day labels<select id="bandReading">
+<option value="raw">Leave four incomplete labels open</option>
+<option value="bridge" selected>Restore columns 18 and 19</option>
+<option value="edited">Use all of Guthe’s edits</option>
+</select></label>
+<label>Window width in days<select id="bandWidth">
+<option value="23.55">23.55 · published limit</option>
+<option value="24.55">24.55 · one extra day</option>
+<option value="25.55">25.55 · two extra days</option>
+<option value="30.0">30 · wider control</option>
+</select></label>
+<label>Spacing in days<select id="bandH">
+<option value="173.30906">173.30906</option><option value="173.31">173.31 · rounded</option>
+</select></label>
+</div>
+<div class="calendarOut" aria-live="polite" aria-atomic="true">
+<div class="countgrid">
+<div><p>Any 55 positions</p><strong id="dayCount"></strong><p class="fine" id="dayFree"></p></div>
+<div><p>Six or seven per group</p><strong id="dayGroup"></strong><p class="fine" id="dayShape"></p></div>
+</div>
+<p id="dayRead"></p>
+</div>
+<p class="fine">Each count is the number of selections that include the chosen month, out of all selections that fit. The second test keeps one consecutive run of six positions in eight groups and seven in the ninth. Unread first names are unconstrained. Counts are not probabilities.</p>
+<div class="audit">
+<div><h3>Two labels on D53</h3>
+<div class="equation" id="separation"></div>
+<p id="arcExplain"></p>
+<p>1 Cimi at month 23 and 4 Kan at month 241 lie 37 columns apart. Their nearest compatible gap to the expected interval is 6,438 days. Both months must fit if both are warnings under one unchanged rule.</p>
+</div>
+<div><h3>7 Mar 973 and 10 Sep 1048</h3>
+<div class="equation" id="acceptance"></div>
+<p id="pairExplain"></p>
+<p>The two eclipses were 934 lunations apart. This separate test checks only the two issuing positions, with any order of 223 and 358. The 973 eclipse covered less than 2% at the four sites. No record of either warning is known here.</p></div>
+</div>
+<details><summary>Compare the three readings that fit after the local repairs</summary>
+<p>At 23.55 days and a spacing of 173.30906 days, two alternatives keep 55 positions by allowing groups of five. Both replace months 106, 194, 241, 329 and 376 with 23, 158, 246, 293 and 381. The last also replaces 59 with 111. Try each in the restart comparison.</p>
+<div class="links"><button data-test="base55">Reference 55</button><button data-test="band5">Swap five</button><button data-test="band6">Swap six</button></div>
+</details>
+<div id="phase">
+<h3>What if the list can be shorter than 55?</h3>
+<p>The same window can select every first day inside it. Move the center in days relative to 11 Manik, keeping that proposed base inside. The labels, width and spacing above apply. The solar scores here always use the four sites in 1151–1500 and complete retention.</p>
+<div class="links">
+<button data-short="55">55 positions · 1083</button>
+<button data-short="50">50 positions · 1083</button>
+<button data-short="45">45 positions · 1116</button>
+</div>
+<div class="phaseControls">
+<div><label for="center">Window center in days</label><div class="phaseLine"><input type="range" min="-1177500" max="1177500" step="1" value="-267000" id="center"><output for="center" id="centerValue"></output></div></div>
+<label>Solar start<select id="phaseYear"><option>1083</option><option>1116</option></select></label>
+</div>
+<div id="freeDays"><span>Include incomplete labels</span><div id="freeButtons"></div></div>
+<div id="phaseResult" aria-live="polite" aria-atomic="true">
+<p id="phaseTitle"></p>
+<div id="phaseMonths" aria-label="The fourteen connecting positions"></div>
+<p id="phaseTest"></p>
+<table id="phaseTable"><thead><tr><th scope="col">Restart</th><th scope="col">Hits</th><th scope="col">Warnings</th><th scope="col">Hits per 100</th></tr></thead><tbody id="phaseRows"></tbody></table>
+</div>
+<div class="links"><button id="applyPhase">Use this list in the solar comparison</button><a href="CAPACITY.md">Check the 14 limits</a></div>
+<p class="fine">Filled numbers are active. The two rows group positions by which side of the node their edited labels imply. With the edits, even the closest pair across the two rows needs 25.94496 days at the more precise spacing. Unedited 65 is an outlier. A missing part of a name leaves the position optional in this test.</p>
+</div>
+</section>
+<section class="wrap lab" id="copan">
+<h2>What changes at Copán?</h2>
+<p>Take the first date in <a href="https://camjol.info/index.php/CE/article/download/17083/20356#page=11">Iwaniszewski’s lunar example</a> or any of 249 other local lunar eclipses. Each leaves a complete 405-month window before 601. These are modern tests. No historical table start is known here.</p>
+<div class="inputs cpinputs">
+<label>Local lunar date<select id="cpOrigin"></select></label>
+<label>Later target<select id="cpKind"><option value="lunar">601–802 · lunar</option><option value="solar">601–802 · solar</option><option value="endpoints">601–802 · Table 7</option><option value="0803-1150">803–1150 · lunar</option><option value="1151-1500">1151–1500 · lunar</option><option value="1501-1900">1501–1900 · lunar</option></select></label>
+<label>Shift the start only<select id="cpOffset"><option value="0">Keep the same index</option><option value="-1">One month earlier</option><option value="1">One month later</option></select></label>
+</div>
+<div class="links"><button data-epoch="0">9 May 301</button><button data-epoch="135">7 Apr 312</button><button data-epoch="669">11 Jun 355</button><button data-epoch="2500">25 Jun 503</button></div>
+<div class="results" aria-live="polite" aria-atomic="true">
+<div id="cpNote"></div>
+<table id="cpScores"><thead><tr><th scope="col">Restart</th><th scope="col">Hits</th><th scope="col">Missed</th><th scope="col">Warnings</th><th scope="col">Unmatched</th><th scope="col">Hits per 100</th></tr></thead><tbody id="cpRows"></tbody></table>
+<p id="cpCompare"></p>
+</div>
+<div class="links"><button id="cpBase">Use the reference 55</button><button id="cp65">Use the 55 plus month 65</button><a href="#compare">Change stations above</a></div>
+<div class="audit">
+<div><h3>The first 405 months</h3>
+<p id="cpEarly"></p>
+<p id="cpCase"></p></div>
+<div><h3>What counts as a match?</h3>
+<p>The same station selection applies above and here. Copán keeps the older table to month 405. Each full moon uses the index of its preceding new moon. The solar control uses the new moon itself.</p>
+<p>Any of five lunar samples above 0° qualifies. The solar test requires disk overlap above the horizon. Both use the NASA rotation estimate. <a href="COPAN.md">Read the tests and limits</a>.</p>
+</div></div>
+<div id="case503">
+<h3>Why test 25 June 503?</h3>
+<p>Two overlapping sequences in <a href="https://camjol.info/index.php/CE/article/download/17083/20356#page=13">Table 7</a> suggest the same start for the five substitutions. Compare all three readings. Each button also sets the controls above to the 503 start and the 601–802 lunar target.</p>
+<div class="links"><button data-503="base55">Reference 55</button><button data-503="band5">Swap five</button><button data-503="band6">Swap six</button></div>
+<div aria-live="polite" aria-atomic="true">
+<p id="cp503note"></p>
+<div id="cp503heads" aria-label="First month in each of the nine groups"></div>
+<p id="cp503test"></p>
+</div>
+<p class="fine">A filled number marks a group whose first position coincides with a local lunar eclipse. The joint test requires all nine starts and coverage of all 36 opportunities. Month 23 falls on 3 May 505 locally, 678 days after the base. Its day name fails the fixed-calendar test.</p>
+<p class="fine">The later comparison spans 1,018 overlapping windows at Copán in 803–1900. The two later reference matches are 669 lunations apart. A match does not date the manuscript. <a href="COPAN.md">Inspect the evidence and counterexamples</a>.</p>
+</div>
+</section>
+</main>
+<footer class="wrap" id="sources">
+<h2>How to read this experiment</h2>
+<p>The 55 positions follow Justeson and Lowry’s Figure 1. Calling a month a warning is a hypothesis about its use. A simulated match cannot establish observation or an advance prediction. The remaining 14 positions can have a calendrical role even when they add no eclipse matches.</p>
+<p>Month numbers count lunations from a table start. The upper numbers count days. Solar eclipse dates use Julian calendar labels for the instant of greatest eclipse in dynamical time. Copán lunar dates use local mean solar time. The comparison window uses UT new moons. The model assumes each restart follows its chosen interval even if the previous table is still running.</p>
+<p>Read the <a href="ROLES.md">results</a>, <a href="results/roles/station_index.csv">14-station CSV</a>, <a href="ROLE_SOURCES.md">source audit</a> and <a href="ROLE_METHODS.md">calculation notes</a>. Explore <a href="evidence.html">September 1048</a> or the <a href="explore.html">earlier restart study</a>.</p>
+<p>Check the <a href="https://digital.slub-dresden.de/id280742827/56">Dresden manuscript</a>, <a href="https://www.gutenberg.org/files/42346/42346-h/42346-h.htm#table_2">Guthe’s Table II</a>, <a href="https://revistas.unlp.edu.ar/cosmovisiones/article/download/16911/19149/90812#page=6">Iwaniszewski’s Table 1</a> and <a href="https://doi.org/10.1126/sciadv.adt9039">Justeson and Lowry</a>.</p>
+</footer>
+<script>const DATA = {"copan":{"starts":[[-21010,"0301-05-09","111 158 246 293 381",""],[-21004,"0301-11-02","111 158 246 293 381","152 287"],[-20957,"0305-08-20","23 111 246 293 381","152 287"],[-20934,"0307-07-01","",""],[-20916,"0308-12-14","23 111 158 246 293 381","17 152 287"],[-20899,"0310-04-30","","200 335"],[-20893,"0310-10-24","",""],[-20881,"0311-10-14","381",""],[-20875,"0312-04-07","23 111 158 246 293 381",""],[-20852,"0314-02-16","","71"],[-20846,"0314-08-11","","65"],[-20840,"0315-02-06","",""],[-20805,"0317-12-04","","335"],[-20781,"0319-11-14","23 111 158 246","17 152 287"],[-20764,"0321-03-29","","65 200"],[-20758,"0321-09-22","",""],[-20746,"0322-09-11","246 381",""],[-20717,"0325-01-15","",""],[-20711,"0325-07-12","","335"],[-20705,"0326-01-04","",""],[-20699,"0326-07-01","",""],[-20670,"0328-11-04","","200 335"],[-20664,"0329-04-29","",""],[-20629,"0332-02-28","","65 335"],[-20623,"0332-08-22","","335"],[-20617,"0333-02-16","",""],[-20611,"0333-08-11","111 246 381",""],[-20582,"0335-12-16","","206 335"],[-20576,"0336-06-10","","200"],[-20570,"0336-12-04","",""],[-20564,"0337-05-30","381",""],[-20535,"0339-10-04","","65 200 335"],[-20529,"0340-03-30","",""],[-20523,"0340-09-22","23 158 293 381",""],[-20500,"0342-08-02","","65 206"],[-20494,"0343-01-27","","200 206"],[-20482,"0344-01-16","",""],[-20476,"0344-07-12","111 246 293 381",""],[-20470,"0345-01-04","111 246 293 381","287"],[-20441,"0347-05-10","","65"],[-20435,"0347-11-04","293",""],[-20388,"0351-08-23","23 158 246 293 381",""],[-20376,"0352-08-11","23 111 158 246","17 152 287"],[-20365,"0353-07-02","","71"],[-20359,"0353-12-26","","65 71 206"],[-20353,"0354-06-21","","65 200"],[-20341,"0355-06-11","111 158 246 293 381",""],[-20335,"0355-12-05","111 158 246 293 381","152 287"],[-20294,"0359-03-30","111 158 246 293","152 287"],[-20288,"0359-09-22","23 111 158 246","152 287"],[-20265,"0361-08-02","","65"],[-20247,"0363-01-16","23 111 158 246 293 381","17 152 287"],[-20230,"0364-05-31","",""],[-20224,"0364-11-25","","71"],[-20218,"0365-05-21","","65"],[-20212,"0365-11-15","",""],[-20206,"0366-05-10","23 111 158 246 381",""],[-20200,"0366-11-04","23 111 158 246","17 152"],[-20183,"0368-03-20","","200"],[-20177,"0368-09-12","",""],[-20171,"0369-03-09","",""],[-20153,"0370-08-23","23 111 293 381","17 152 287"],[-20142,"0371-07-14","","65 71 200 335"],[-20136,"0372-01-07","","65 335"],[-20130,"0372-07-02","",""],[-20124,"0372-12-26","",""],[-20095,"0375-05-01","",""],[-20089,"0375-10-25","",""],[-20077,"0376-10-13","",""],[-20071,"0377-04-10","23 111 246 381",""],[-20048,"0379-02-17","","65"],[-20042,"0379-08-14","","335"],[-20036,"0380-02-06","",""],[-20007,"0382-06-12","","65 200 206 335"],[-20001,"0382-12-07","","200 335"],[-19983,"0384-05-21","23 111 158 293",""],[-19960,"0386-04-01","","335"],[-19954,"0386-09-24","","335"],[-19948,"0387-03-21","",""],[-19942,"0387-09-13","",""],[-19901,"0391-01-07","",""],[-19872,"0393-05-12","","65 71 200 206 335"],[-19866,"0393-11-05","","65 200 335"],[-19860,"0394-05-01","",""],[-19854,"0394-10-25","",""],[-19825,"0397-02-28","","200 206 335"],[-19813,"0398-02-17","",""],[-19807,"0398-08-13","381",""],[-19801,"0399-02-06","111 246 293 381",""],[-19772,"0401-06-11","","65"],[-19766,"0401-12-06","",""],[-19719,"0405-09-24","293",""],[-19707,"0406-09-13","23 111 158 246","17 152 287"],[-19690,"0408-01-28","","65 71 200 206"],[-19684,"0408-07-23","","65 200"],[-19672,"0409-07-12","246 381",""],[-19666,"0410-01-06","111 158 246 293",""],[-19637,"0412-05-12","",""],[-19625,"0413-05-01","158 293",""],[-19619,"0413-10-25","23 111 158 246","152 287"],[-19596,"0415-09-04","","65"],[-19584,"0416-08-24","158 293 381",""],[-19578,"0417-02-17","23 111 158 246 381","152 287"],[-19555,"0418-12-28","","65 71"],[-19549,"0419-06-23","","65 335"],[-19543,"0419-12-18","",""],[-19537,"0420-06-11","111 246 381",""],[-19531,"0420-12-06","23 111 158",""],[-19508,"0422-10-15","","335"],[-19502,"0423-04-11","",""],[-19490,"0424-03-30","23 158 293","287"],[-19484,"0424-09-24","23 111 293 381","17 152 287"],[-19467,"0426-02-08","","65 200 335"],[-19461,"0426-08-04","","335"],[-19455,"0427-01-28","",""],[-19449,"0427-07-24","23 158 246 293 381",""],[-19426,"0429-06-02","",""],[-19420,"0429-11-26","","206 335"],[-19408,"0430-11-15","",""],[-19402,"0431-05-13","111 246 381",""],[-19373,"0433-09-15","","200 335"],[-19367,"0434-03-10","",""],[-19332,"0437-01-08","","65 200 206 335"],[-19314,"0438-06-23","23 111 158 246 293 381",""],[-19291,"0440-05-02","","206"],[-19279,"0441-04-22","","65"],[-19273,"0441-10-15","",""],[-19267,"0442-04-11","111 246 381",""],[-19232,"0445-02-08","",""],[-19214,"0446-07-23","23 111 246","17 152 287"],[-19203,"0447-06-14","","65 71 200 206 335"],[-19197,"0447-12-08","","65 71 200 206 335"],[-19191,"0448-06-02","","65 200"],[-19185,"0448-11-26","",""],[-19173,"0449-11-15","111 246 293 381","17 152 287"],[-19156,"0451-04-01","","71 206"],[-19144,"0452-03-21","",""],[-19138,"0452-09-14","381",""],[-19132,"0453-03-10","111 246 293 381",""],[-19126,"0453-09-03","23 158 246","287"],[-19103,"0455-07-14","","65 200"],[-19097,"0456-01-08","",""],[-19085,"0456-12-27","23 158 246 293 381","17 152 287"],[-19068,"0458-05-14","","65 71 200 206 335"],[-19062,"0458-11-06","","65 71 200"],[-19038,"0460-10-15","111 158 246","17 152 287"],[-19021,"0462-03-01","","71"],[-19003,"0463-08-14","246 381",""],[-18997,"0464-02-09","111 158 246 293",""],[-18991,"0464-08-03","23 111 293 381","152 287"],[-18968,"0466-06-14","","65 335"],[-18950,"0467-11-27","23 111 158 246 381","17 152 287"],[-18933,"0469-04-12","","65 71 200 335"],[-18927,"0469-10-06","","65"],[-18915,"0470-09-26","158 293",""],[-18909,"0471-03-22","23 111 158 246 381","152 287"],[-18903,"0471-09-15","23 111 293 381","17 152"],[-18886,"0473-01-29","",""],[-18880,"0473-07-25","","335"],[-18874,"0474-01-19","",""],[-18868,"0474-07-14","111 246 381",""],[-18862,"0475-01-08","23 111 158 293",""],[-18839,"0476-11-17","","206 335"],[-18827,"0477-11-06","",""],[-18798,"0480-03-12","","65 200 335"],[-18792,"0480-09-04","","335"],[-18786,"0481-03-01","",""],[-18780,"0481-08-25","23 158 293",""],[-18757,"0483-07-05","",""],[-18751,"0483-12-29","","206"],[-18739,"0484-12-18","",""],[-18733,"0485-06-13","111 246 381",""],[-18704,"0487-10-18","","71 200 335"],[-18698,"0488-04-11","","65"],[-18663,"0491-02-10","","65 200 206 335"],[-18645,"0492-07-25","23 158 293 381",""],[-18633,"0493-07-14","23 111 158 246",""],[-18622,"0494-06-04","",""],[-18610,"0495-05-24","","65 200"],[-18604,"0495-11-18","",""],[-18598,"0496-05-12","111 246 381",""],[-18569,"0498-09-16","","65 200 335"],[-18563,"0499-03-13","",""],[-18545,"0500-08-24","23 111 158 246","17 152 287"],[-18528,"0502-01-09","","65 71 200 206 335"],[-18522,"0502-07-05","","65 200"],[-18510,"0503-06-25","23 158 246 293 381",""],[-18504,"0503-12-18","111 246 293 381","17 152 287"],[-18487,"0505-05-03","","206"],[-18475,"0506-04-23","","65"],[-18469,"0506-10-17","",""],[-18463,"0507-04-12","111 246 293 381",""],[-18457,"0507-10-06","23 158 246","287"],[-18434,"0509-08-15","","65 200"],[-18428,"0510-02-09","",""],[-18410,"0511-07-26","23 111 293 381","17 152 287"],[-18393,"0512-12-08","","65 71 200"],[-18387,"0513-06-04","","65"],[-18375,"0514-05-24","23 111 158 246 293 381",""],[-18369,"0514-11-18","111 158 246","17 152 287"],[-18352,"0516-04-02","","71"],[-18334,"0517-09-15","",""],[-18328,"0518-03-13","111 158 246 293",""],[-18322,"0518-09-05","23 111 293","152 287"],[-18299,"0520-07-16","","65 335"],[-18293,"0521-01-08","",""],[-18281,"0521-12-29","23 111 158 246 381","17 152 287"],[-18264,"0523-05-15","","65 71 200 335"],[-18258,"0523-11-08","","65 335"],[-18246,"0524-10-28","",""],[-18240,"0525-04-23","23 111 158 246 381",""],[-18234,"0525-10-17","23 111 381","17 152"],[-18217,"0527-03-03","",""],[-18211,"0527-08-27","","335"],[-18205,"0528-02-21","",""],[-18199,"0528-08-15","",""],[-18193,"0529-02-09","23 111 158 293",""],[-18170,"0530-12-20","","206 335"],[-18158,"0531-12-09","",""],[-18129,"0534-04-14","","65 200 206 335"],[-18123,"0534-10-07","","200 335"],[-18117,"0535-04-03","",""],[-18111,"0535-09-27","",""],[-18082,"0538-01-30","","206"],[-18070,"0539-01-20","",""],[-18064,"0539-07-16","381",""],[-18035,"0541-11-19","","71 200 206 335"],[-18029,"0542-05-14","","65 200"],[-17994,"0545-03-14","","65 71 200 206 335"],[-17976,"0546-08-27","293",""],[-17964,"0547-08-16","111 158 246",""],[-17935,"0549-12-20","",""],[-17929,"0550-06-14","246 381",""],[-17923,"0550-12-09","23 158 293 381",""],[-17900,"0552-10-18","","65 71 200 335"],[-17894,"0553-04-14","","65"],[-17876,"0554-09-26","23 111 158 246 381","17 152 287"],[-17859,"0556-02-11","","65 71 200 206 335"],[-17853,"0556-08-06","","65 200"],[-17841,"0557-07-27","158 293 381",""],[-17835,"0558-01-19","111 246 293 381","152 287"],[-17829,"0558-07-16","23 111 293 381","287"],[-17806,"0560-05-25","","65 335"],[-17800,"0560-11-18","",""],[-17794,"0561-05-14","111 246 293 381",""],[-17788,"0561-11-07","23 158 246 293","287"],[-17765,"0563-09-17","","65 200"],[-17741,"0565-08-27","23 111 246 293 381","17 152 287"],[-17724,"0567-01-10","","65 71 200"],[-17718,"0567-07-06","","65"]],"first":-21010,"windows":{"lunar":[-17303,-14813],"solar":[-17303,-14813],"endpoints":[-17303,-14813],"0803-1150":[-14804,-10501],"1151-1500":[-10500,-6172],"1501-1900":[-6171,-1226]},"lunar":[-17301,-17295,-17266,-17254,-17248,-17231,-17225,-17207,-17190,-17172,-17166,-17160,-17143,-17137,-17131,-17125,-17119,-17096,-17072,-17055,-17049,-17037,-17031,-16996,-16990,-16984,-16961,-16955,-16949,-16937,-16920,-16908,-16902,-16896,-16873,-16867,-16861,-16855,-16826,-16820,-16814,-16785,-16779,-16773,-16767,-16732,-16667,-16644,-16638,-16632,-16626,-16585,-16579,-16562,-16556,-16538,-16521,-16503,-16497,-16491,-16474,-16468,-16462,-16450,-16427,-16403,-16386,-16374,-16368,-16362,-16327,-16292,-16286,-16280,-16268,-16251,-16239,-16233,-16227,-16204,-16192,-16186,-16157,-16151,-16145,-16116,-16104,-16098,-16092,-16086,-16063,-15998,-15975,-15969,-15963,-15957,-15916,-15910,-15893,-15887,-15875,-15869,-15846,-15834,-15828,-15822,-15799,-15793,-15781,-15775,-15758,-15752,-15746,-15740,-15734,-15717,-15705,-15699,-15693,-15664,-15658,-15623,-15611,-15599,-15582,-15570,-15564,-15558,-15523,-15505,-15482,-15476,-15447,-15435,-15429,-15423,-15417,-15394,-15329,-15312,-15294,-15288,-15282,-15247,-15241,-15224,-15218,-15206,-15200,-15194,-15177,-15171,-15165,-15159,-15153,-15130,-15112,-15106,-15089,-15083,-15077,-15071,-15065,-15030,-15024,-14995,-14989,-14954,-14942,-14936,-14930,-14924,-14901,-14895,-14889,-14860,-14854,-14836,-14813],"solar":[-17289,-17207,-17195,-17189,-17154,-17101,-17078,-17048,-17031,-17013,-16937,-16925,-16890,-16872,-16837,-16790,-16737,-16696,-16667,-16661,-16620,-16538,-16532,-16526,-16520,-16432,-16409,-16268,-16256,-16209,-16203,-16168,-16127,-16121,-16068,-16033,-16027,-15992,-15951,-15933,-15916,-15869,-15857,-15851,-15728,-15628,-15593,-15540,-15534,-15458,-15452,-15440,-15364,-15358,-15323,-15264,-15247,-15223,-15200,-15188,-15153,-15123,-15106,-15047,-15012,-14959,-14924,-14918,-14871,-14865,-14830],"endpoints":[-17266,-17231,-17190,-17137,-17096,-17055,-16996,-16961,-16920,-16873,-16826,-16785,-16732,-16667,-16644,-16585,-16562,-16521,-16468,-16427,-16386,-16327,-16292,-16251,-16192,-16157,-16116,-16063,-15998,-15975,-15916,-15893,-15834,-15799,-15752,-15717,-15664,-15623,-15582,-15523,-15482,-15447,-15394,-15329,-15312,-15241,-15224,-15177,-15130,-15089,-15030,-14995,-14954,-14901,-14860,-14813],"case503":[6,23,35,41,47,53,76,82,100,117,123,135,141,158,176,182,188,211,217,229,246,252,264,270,276,293,299,305,311,317,340,352,381,387,393,399],"0803-1150":[-14795,-14766,-14760,-14754,-14748,-14725,-14701,-14678,-14666,-14660,-14643,-14625,-14619,-14613,-14590,-14572,-14560,-14537,-14531,-14525,-14508,-14502,-14496,-14490,-14484,-14461,-14449,-14437,-14420,-14408,-14402,-14396,-14361,-14355,-14343,-14337,-14320,-14314,-14302,-14285,-14273,-14267,-14261,-14255,-14232,-14226,-14220,-14185,-14167,-14144,-14138,-14132,-14126,-14120,-14097,-14085,-14056,-14032,-14015,-14009,-13997,-13991,-13974,-13950,-13944,-13921,-13903,-13891,-13868,-13862,-13856,-13850,-13844,-13839,-13833,-13827,-13821,-13815,-13792,-13780,-13768,-13762,-13751,-13739,-13733,-13727,-13709,-13692,-13686,-13674,-13668,-13651,-13645,-13633,-13627,-13604,-13598,-13592,-13586,-13557,-13551,-13539,-13516,-13510,-13498,-13463,-13457,-13451,-13428,-13416,-13398,-13363,-13346,-13340,-13328,-13322,-13281,-13275,-13263,-13252,-13246,-13240,-13234,-13228,-13222,-13199,-13193,-13187,-13181,-13175,-13158,-13152,-13146,-13134,-13123,-13117,-13111,-13093,-13070,-13064,-13058,-13040,-13023,-12982,-12976,-12964,-12958,-12935,-12929,-12923,-12917,-12888,-12876,-12870,-12847,-12841,-12829,-12794,-12788,-12782,-12759,-12747,-12729,-12694,-12688,-12659,-12653,-12612,-12606,-12600,-12594,-12577,-12571,-12559,-12553,-12530,-12524,-12518,-12512,-12506,-12483,-12477,-12465,-12442,-12436,-12424,-12401,-12395,-12389,-12377,-12371,-12354,-12342,-12307,-12295,-12289,-12266,-12260,-12254,-12248,-12236,-12207,-12201,-12178,-12160,-12125,-12119,-12113,-12107,-12101,-12090,-12078,-12060,-12043,-12025,-12019,-12013,-11990,-11984,-11966,-11949,-11937,-11925,-11908,-11902,-11890,-11884,-11878,-11861,-11855,-11849,-11837,-11814,-11796,-11773,-11767,-11726,-11720,-11714,-11708,-11685,-11673,-11638,-11626,-11620,-11597,-11591,-11585,-11579,-11567,-11538,-11532,-11526,-11497,-11491,-11485,-11479,-11450,-11438,-11432,-11397,-11391,-11374,-11362,-11356,-11344,-11321,-11315,-11303,-11297,-11280,-11256,-11233,-11221,-11215,-11209,-11192,-11186,-11180,-11168,-11145,-11127,-11104,-11098,-11057,-11051,-11045,-11039,-11016,-11004,-10998,-10969,-10957,-10951,-10939,-10916,-10910,-10898,-10863,-10828,-10822,-10816,-10810,-10804,-10781,-10763,-10728,-10722,-10699,-10693,-10687,-10675,-10652,-10646,-10634,-10628,-10611,-10605,-10593,-10587,-10564,-10552,-10546,-10540,-10523,-10517,-10511],"1151-1500":[-10499,-10493,-10476,-10458,-10435,-10429,-10423,-10417,-10411,-10388,-10376,-10358,-10347,-10341,-10329,-10323,-10300,-10288,-10282,-10270,-10241,-10235,-10229,-10223,-10212,-10194,-10182,-10159,-10153,-10147,-10141,-10135,-10112,-10094,-10071,-10059,-10053,-10030,-10024,-10018,-10006,-10000,-9983,-9977,-9965,-9959,-9942,-9936,-9924,-9918,-9895,-9889,-9883,-9877,-9871,-9848,-9842,-9830,-9807,-9801,-9789,-9760,-9754,-9748,-9742,-9719,-9707,-9672,-9660,-9654,-9619,-9613,-9601,-9572,-9566,-9560,-9554,-9525,-9513,-9490,-9484,-9478,-9472,-9466,-9443,-9437,-9425,-9419,-9402,-9390,-9384,-9378,-9361,-9355,-9349,-9337,-9331,-9314,-9290,-9273,-9267,-9255,-9249,-9243,-9226,-9220,-9214,-9208,-9196,-9179,-9161,-9138,-9132,-9120,-9091,-9085,-9079,-9073,-9061,-9050,-9038,-9003,-8985,-8979,-8950,-8944,-8932,-8903,-8897,-8891,-8885,-8862,-8856,-8850,-8844,-8815,-8809,-8803,-8797,-8774,-8768,-8756,-8733,-8727,-8721,-8715,-8709,-8692,-8686,-8680,-8668,-8662,-8645,-8621,-8598,-8586,-8580,-8557,-8551,-8545,-8527,-8510,-8492,-8480,-8469,-8463,-8451,-8410,-8404,-8392,-8369,-8334,-8316,-8310,-8304,-8281,-8275,-8263,-8257,-8228,-8222,-8216,-8199,-8193,-8181,-8175,-8169,-8146,-8140,-8134,-8128,-8105,-8093,-8087,-8064,-8058,-8052,-8046,-8040,-8017,-8011,-7999,-7993,-7976,-7970,-7964,-7958,-7917,-7911,-7882,-7876,-7858,-7841,-7823,-7811,-7788,-7782,-7776,-7741,-7729,-7723,-7700,-7682,-7653,-7647,-7641,-7635,-7612,-7606,-7594,-7588,-7559,-7547,-7530,-7512,-7506,-7500,-7477,-7471,-7459,-7453,-7436,-7424,-7418,-7395,-7389,-7383,-7371,-7348,-7342,-7330,-7324,-7318,-7307,-7295,-7289,-7248,-7242,-7230,-7213,-7207,-7189,-7183,-7154,-7142,-7119,-7113,-7107,-7095,-7072,-7060,-7054,-7019,-7013,-6984,-6978,-6972,-6966,-6937,-6925,-6919,-6902,-6878,-6843,-6837,-6831,-6808,-6802,-6790,-6784,-6755,-6749,-6743,-6737,-6726,-6714,-6702,-6679,-6667,-6649,-6626,-6620,-6596,-6579,-6573,-6561,-6555,-6538,-6514,-6485,-6473,-6450,-6444,-6438,-6432,-6426,-6403,-6385,-6350,-6344,-6338,-6315,-6309,-6297,-6285,-6268,-6256,-6250,-6233,-6215,-6209,-6174],"1501-1900":[-6168,-6162,-6150,-6133,-6121,-6109,-6086,-6080,-6074,-6045,-6039,-6033,-6021,-5998,-5980,-5951,-5945,-5927,-5910,-5904,-5892,-5886,-5857,-5845,-5816,-5804,-5792,-5775,-5769,-5763,-5757,-5734,-5716,-5710,-5681,-5675,-5669,-5646,-5640,-5628,-5616,-5587,-5581,-5575,-5546,-5540,-5534,-5522,-5505,-5499,-5493,-5487,-5481,-5464,-5452,-5440,-5417,-5411,-5405,-5376,-5370,-5364,-5352,-5346,-5329,-5323,-5299,-5282,-5276,-5258,-5241,-5235,-5223,-5217,-5211,-5188,-5176,-5153,-5147,-5141,-5135,-5123,-5106,-5094,-5088,-5065,-5047,-5012,-5006,-5000,-4988,-4971,-4959,-4953,-4947,-4912,-4906,-4877,-4871,-4865,-4853,-4842,-4836,-4830,-4824,-4818,-4812,-4783,-4771,-4748,-4742,-4736,-4707,-4701,-4695,-4683,-4677,-4660,-4654,-4636,-4630,-4613,-4607,-4595,-4589,-4572,-4566,-4554,-4548,-4542,-4519,-4507,-4478,-4472,-4466,-4454,-4437,-4425,-4419,-4413,-4384,-4378,-4349,-4343,-4337,-4331,-4319,-4302,-4290,-4284,-4278,-4243,-4208,-4202,-4196,-4184,-4167,-4149,-4143,-4114,-4102,-4079,-4073,-4067,-4049,-4032,-4014,-4008,-3991,-3985,-3961,-3944,-3938,-3932,-3926,-3914,-3903,-3897,-3885,-3879,-3873,-3850,-3838,-3803,-3797,-3791,-3785,-3779,-3768,-3756,-3750,-3744,-3715,-3709,-3703,-3697,-3674,-3668,-3662,-3650,-3633,-3621,-3615,-3609,-3586,-3580,-3574,-3556,-3539,-3533,-3527,-3521,-3515,-3498,-3474,-3445,-3433,-3410,-3404,-3398,-3380,-3363,-3345,-3339,-3322,-3316,-3292,-3275,-3269,-3263,-3257,-3245,-3228,-3216,-3210,-3204,-3181,-3169,-3157,-3134,-3128,-3122,-3116,-3110,-3099,-3081,-3075,-3046,-3040,-3034,-3028,-3022,-3005,-2999,-2993,-2981,-2946,-2940,-2917,-2911,-2905,-2887,-2870,-2864,-2852,-2846,-2829,-2805,-2776,-2764,-2735,-2729,-2717,-2711,-2694,-2676,-2670,-2647,-2641,-2635,-2606,-2600,-2594,-2588,-2576,-2559,-2547,-2541,-2535,-2506,-2500,-2488,-2459,-2453,-2447,-2412,-2400,-2377,-2371,-2365,-2359,-2353,-2336,-2324,-2312,-2306,-2289,-2277,-2271,-2248,-2242,-2236,-2218,-2201,-2195,-2183,-2177,-2171,-2136,-2107,-2101,-2095,-2083,-2066,-2060,-2048,-2042,-2025,-2007,-2001,-1972,-1966,-1960,-1948,-1931,-1925,-1919,-1907,-1872,-1866,-1837,-1831,-1819,-1813,-1790,-1784,-1778,-1772,-1743,-1731,-1708,-1702,-1696,-1690,-1684,-1667,-1655,-1643,-1637,-1620,-1573,-1567,-1549,-1532,-1514,-1508,-1502,-1467,-1444,-1438,-1432,-1426,-1414,-1397,-1385,-1379,-1373,-1338,-1332,-1303,-1297,-1291,-1279,-1262,-1250,-1238]},"connectors":[17,23,65,71,111,152,158,200,206,246,287,293,335,381],"card":{"17":{"column":"3","page":"53a","slub_image":"56","plate_pdf_page":"8","month":"17","fig1_class":"C","plate_upper":"1.7.2","plate_lower":"7.8","guthe_raw_upper":"502","guthe_raw_lower":"148","from_previous":"501","from_following":"497","raw_first":"6 Muluc","inferred_first":"6 Muluc","inferred_middle":"7 Oc","inferred_third":"8 Chuen","fig1_first":"6 Muluc","name_matches":"1","guthe_edited":"502","fig1_days":"502","gap":"5","before_picture":"1","after_picture":"","place_in_group":"3","steps_to_picture":"0","linear88":"","location":"Third from left before picture 1","comment":"First short step in the reconstructed table","cases":[],"world":4,"origins":8,"lag_pairs":33},"23":{"column":"4","page":"53a","slub_image":"56","plate_pdf_page":"8","month":"23","fig1_class":"C","plate_upper":"1.15.14","plate_lower":"8.17","guthe_raw_upper":"674","guthe_raw_lower":"177","from_previous":"679","from_following":"679","raw_first":"1 Cimi","inferred_first":"1 Cimi","inferred_middle":"2 Manik","inferred_third":"3 Lamat","fig1_first":"1 Cimi","name_matches":"1","guthe_edited":"679","fig1_days":"679","gap":"6","before_picture":"","after_picture":"1","place_in_group":"1","steps_to_picture":"9","linear88":"111","location":"First right of picture 1","comment":"Two bars below four dots in the units place. The restored count needs one more bar","cases":[],"world":8,"origins":8,"lag_pairs":20},"65":{"column":"11","page":"54a","slub_image":"57","plate_pdf_page":"9","month":"65","fig1_class":"C","plate_upper":"5.5.19","plate_lower":"8.17","guthe_raw_upper":"1919","guthe_raw_lower":"177","from_previous":"1925","from_following":"1839","raw_first":"6 Cib","inferred_first":"6 Cib","inferred_middle":"7 Caban","inferred_third":"8 Eznab","fig1_first":"6 Cimi","name_matches":"0","guthe_edited":"1919","fig1_days":"1919","gap":"6","before_picture":"","after_picture":"","place_in_group":"8","steps_to_picture":"2","linear88":"","location":"Fifth of seven in D54a","comment":"Day sign in Guthe is Cib before emendation to Cimi. The interval and the sign are separate issues","cases":["1048-09-10"],"world":8,"origins":8,"lag_pairs":71},"71":{"column":"12","page":"54a","slub_image":"57","plate_pdf_page":"9","month":"71","fig1_class":"C","plate_upper":"5.10.16","plate_lower":"8.17","guthe_raw_upper":"2016","guthe_raw_lower":"177","from_previous":"2096","from_following":"2096","raw_first":"1 Akbal","inferred_first":"1 Akbal","inferred_middle":"2 Kan","inferred_third":"3 Chicchan","fig1_first":"1 Akbal","name_matches":"1","guthe_edited":"2096","fig1_days":"2096","gap":"6","before_picture":"","after_picture":"","place_in_group":"9","steps_to_picture":"1","linear88":"","location":"Sixth of seven in D54a","comment":"Two bars in the twenties place. A date of 2096 adds four twenties","cases":[],"world":4,"origins":8,"lag_pairs":1},"111":{"column":"19","page":"56a","slub_image":"59","plate_pdf_page":"11","month":"111","fig1_class":"C","plate_upper":"9.1.18","plate_lower":"7.8","guthe_raw_upper":"3278","guthe_raw_lower":"148","from_previous":"3278","from_following":"3278","raw_first":"? Chicchan","inferred_first":"","inferred_middle":"","inferred_third":"","fig1_first":"13 Chicchan","name_matches":"","guthe_edited":"3278","fig1_days":"3278","gap":"5","before_picture":"3","after_picture":"","place_in_group":"6","steps_to_picture":"0","linear88":"23","location":"Left edge before picture 3","comment":"Damaged edge. Use Guthe for the upper group and leave his first day coefficient unknown","cases":[],"world":8,"origins":8,"lag_pairs":71},"152":{"column":"26","page":"57a","slub_image":"60","plate_pdf_page":"12","month":"152","fig1_class":"C","plate_upper":"12.8.8","plate_lower":"8.17","guthe_raw_upper":"4488","guthe_raw_lower":"177","from_previous":"4517","from_following":"","raw_first":"2 Cib","inferred_first":"2 Cib","inferred_middle":"3 Caban","inferred_third":"4 Eznab","fig1_first":"2 Cib","name_matches":"1","guthe_edited":"4488","fig1_days":"4489","gap":"5","before_picture":"4","after_picture":"","place_in_group":"7","steps_to_picture":"0","linear88":"","location":"Fourth before picture 4","comment":"Lower group gives 177 while the difference of adjoining totals is 148","cases":[],"world":3,"origins":8,"lag_pairs":9},"158":{"column":"27","page":"58a","slub_image":"61","plate_pdf_page":"13","month":"158","fig1_class":"C","plate_upper":"?","plate_lower":"8.17","guthe_raw_upper":"?","guthe_raw_lower":"177","from_previous":"4665","from_following":"4665","raw_first":"10 Ben","inferred_first":"10 Ben","inferred_middle":"11 Ix","inferred_third":"12 Men","fig1_first":"10 Ben","name_matches":"1","guthe_edited":"4665","fig1_days":"4666","gap":"6","before_picture":"","after_picture":"4","place_in_group":"1","steps_to_picture":"9","linear88":"246","location":"First in D58a after picture 4","comment":"Units affected by damage. Do not fill them in from the model","cases":["1194-04-22"],"world":8,"origins":8,"lag_pairs":54},"200":{"column":"34","page":"51b","slub_image":"54","plate_pdf_page":"6","month":"200","fig1_class":"C","plate_upper":"16.7.5","plate_lower":"8.17","guthe_raw_upper":"5905","guthe_raw_lower":"177","from_previous":"5905","from_following":"5905","raw_first":"2 Ben","inferred_first":"2 Ben","inferred_middle":"3 Ix","inferred_third":"4 Men","fig1_first":"2 Ben","name_matches":"1","guthe_edited":"5905","fig1_days":"5906","gap":"6","before_picture":"","after_picture":"","place_in_group":"8","steps_to_picture":"2","linear88":"","location":"Fourth of six in D51b","comment":"Between two regular six-month steps","cases":[],"world":7,"origins":8,"lag_pairs":28},"206":{"column":"35","page":"51b","slub_image":"54","plate_pdf_page":"6","month":"206","fig1_class":"C","plate_upper":"16.16.2","plate_lower":"8.17","guthe_raw_upper":"6082","guthe_raw_lower":"177","from_previous":"6082","from_following":"6082","raw_first":"10 Oc","inferred_first":"10 Oc","inferred_middle":"11 Chuen","inferred_third":"12 Eb","fig1_first":"10 Oc","name_matches":"1","guthe_edited":"6082","fig1_days":"6083","gap":"6","before_picture":"","after_picture":"","place_in_group":"9","steps_to_picture":"1","linear88":"","location":"Fifth of six in D51b","comment":"Next step ends at picture 5","cases":[],"world":5,"origins":8,"lag_pairs":14},"246":{"column":"42","page":"53b","slub_image":"56","plate_pdf_page":"8","month":"246","fig1_class":"C","plate_upper":"1.0.3.4","plate_lower":"7.8","guthe_raw_upper":"7264","guthe_raw_lower":"148","from_previous":"7264","from_following":"7264","raw_first":"9 Eb","inferred_first":"9 Eb","inferred_middle":"10 Ben","inferred_third":"11 Ix","fig1_first":"9 Eb","name_matches":"1","guthe_edited":"7264","fig1_days":"7265","gap":"5","before_picture":"6","after_picture":"","place_in_group":"6","steps_to_picture":"0","linear88":"158","location":"Second before picture 6","comment":"Red shell in the 360s place. Upper total one day below Figure 1","cases":[],"world":8,"origins":8,"lag_pairs":10},"287":{"column":"49","page":"54b","slub_image":"57","plate_pdf_page":"9","month":"287","fig1_class":"C","plate_upper":"1.3.9.14","plate_lower":"7.8","guthe_raw_upper":"8474","guthe_raw_lower":"148","from_previous":"8474","from_following":"8494","raw_first":"10 Ik","inferred_first":"10 Ik","inferred_middle":"11 Akbal","inferred_third":"12 Kan","fig1_first":"10 Ik","name_matches":"1","guthe_edited":"8474","fig1_days":"8475","gap":"5","before_picture":"7","after_picture":"","place_in_group":"7","steps_to_picture":"0","linear88":"","location":"Fourth before picture 7","comment":"Upper total one day below Figure 1","cases":[],"world":6,"origins":8,"lag_pairs":37},"293":{"column":"50","page":"54b","slub_image":"57","plate_pdf_page":"9","month":"293","fig1_class":"C","plate_upper":"1.4.0.11","plate_lower":"7.17","guthe_raw_upper":"8651","guthe_raw_lower":"157","from_previous":"8631","from_following":"8651","raw_first":"5 Cauac","inferred_first":"5 Cauac","inferred_middle":"6 Ahau","inferred_third":"7 Imix","fig1_first":"5 Cauac","name_matches":"1","guthe_edited":"8651","fig1_days":"8652","gap":"6","before_picture":"","after_picture":"7","place_in_group":"1","steps_to_picture":"8","linear88":"381","location":"Right edge after picture 7","comment":"Lower group at worn edge reads 157 in Guthe. Upper difference gives 177","cases":[],"world":8,"origins":8,"lag_pairs":14},"335":{"column":"57","page":"55b","slub_image":"58","plate_pdf_page":"10","month":"335","fig1_class":"C","plate_upper":"1.7.8.11","plate_lower":"8.17","guthe_raw_upper":"9891","guthe_raw_lower":"177","from_previous":"9891","from_following":"9891","raw_first":"10 Cauac","inferred_first":"10 Cauac","inferred_middle":"11 Ahau","inferred_third":"12 Imix","fig1_first":"10 Cauac","name_matches":"1","guthe_edited":"9891","fig1_days":"9892","gap":"6","before_picture":"","after_picture":"","place_in_group":"8","steps_to_picture":"1","linear88":"","location":"Seventh of eight in D55b","comment":"Followed by a five-month step before picture 8","cases":[],"world":7,"origins":8,"lag_pairs":57},"381":{"column":"65","page":"57b","slub_image":"60","plate_pdf_page":"12","month":"381","fig1_class":"C","plate_upper":"1.11.4.10","plate_lower":"7.8","guthe_raw_upper":"11250","guthe_raw_lower":"148","from_previous":"11250","from_following":"11250","raw_first":"4 Eznab","inferred_first":"4 Eznab","inferred_middle":"5 Cauac","inferred_third":"6 Ahau","fig1_first":"4 Eznab","name_matches":"1","guthe_edited":"11250","fig1_days":"11251","gap":"5","before_picture":"9","after_picture":"","place_in_group":"7","steps_to_picture":"0","linear88":"293","location":"Third before picture 9","comment":"Two bars in the units place. Previous column is month 376","cases":[],"world":8,"origins":8,"lag_pairs":38}},"bands":{"raw/173.30906/23.55":{"all":1708,"regular":4,"counts":{"17":[0,0],"23":[1540,0],"65":[0,0],"71":[0,0],"111":[1650,3],"152":[0,0],"158":[1595,0],"200":[0,0],"206":[0,0],"246":[1540,0],"287":[0,0],"293":[1595,0],"335":[0,0],"381":[1540,0]},"admits":6},"raw/173.30906/24.55":{"all":455238,"regular":4,"counts":{"17":[0,0],"23":[424270,0],"65":[0,0],"71":[0,0],"111":[424380,3],"152":[0,0],"158":[424270,0],"200":[55,0],"206":[0,0],"246":[424270,0],"287":[0,0],"293":[424270,0],"335":[55,0],"381":[424270,0]},"admits":8},"raw/173.30906/25.55":{"all":10529553,"regular":220,"counts":{"17":[55,0],"23":[5035645,0],"65":[0,0],"71":[0,0],"111":[9646966,129],"152":[29314,0],"158":[9617761,112],"200":[29260,20],"206":[0,0],"246":[9617761,112],"287":[29314,0],"293":[9617761,112],"335":[29260,20],"381":[9617761,112]},"admits":27},"raw/173.30906/30.0":{"all":31413024083,"regular":2404,"counts":{"17":[23667689815,624],"23":[26998724500,1616],"65":[0,0],"71":[54645976,0],"111":[27048364090,1352],"152":[23667689815,624],"158":[27043781974,1392],"200":[3430738135,420],"206":[5006386,20],"246":[26998724500,1340],"287":[23667689815,624],"293":[27043781974,1392],"335":[3430738135,412],"381":[26998724500,1340]},"admits":50},"bridge/173.30906/23.55":{"all":3,"regular":1,"counts":{"17":[0,0],"23":[2,0],"65":[0,0],"71":[0,0],"111":[1,0],"152":[0,0],"158":[2,0],"200":[0,0],"206":[0,0],"246":[2,0],"287":[0,0],"293":[2,0],"335":[0,0],"381":[2,0]},"admits":0},"bridge/173.30906/24.55":{"all":3193,"regular":1,"counts":{"17":[0,0],"23":[1594,0],"65":[0,0],"71":[0,0],"111":[55,0],"152":[0,0],"158":[3079,0],"200":[1,0],"206":[0,0],"246":[3079,0],"287":[0,0],"293":[3079,0],"335":[1,0],"381":[3079,0]},"admits":3},"bridge/173.30906/25.55":{"all":1306857,"regular":91,"counts":{"17":[1,0],"23":[820820,0],"65":[0,0],"71":[0,0],"111":[425810,0],"152":[1541,0],"158":[1215830,48],"200":[1540,8],"206":[0,0],"246":[1215830,48],"287":[1541,0],"293":[1215830,48],"335":[1540,8],"381":[1215830,48]},"admits":24},"bridge/173.30906/30.0":{"all":31363384493,"regular":2392,"counts":{"17":[23667689815,624],"23":[26998724500,1616],"65":[0,0],"71":[5401396,0],"111":[26998724500,1340],"152":[23667689815,624],"158":[27003306616,1392],"200":[3386075671,408],"206":[424270,8],"246":[26998724500,1340],"287":[23667689815,624],"293":[27003306616,1392],"335":[3386075671,405],"381":[26998724500,1340]},"admits":50},"edited/173.30906/23.55":{"all":3,"regular":1,"counts":{"17":[0,0],"23":[2,0],"65":[0,0],"71":[0,0],"111":[1,0],"152":[0,0],"158":[2,0],"200":[0,0],"206":[0,0],"246":[2,0],"287":[0,0],"293":[2,0],"335":[0,0],"381":[2,0]},"admits":0},"edited/173.30906/24.55":{"all":3303,"regular":4,"counts":{"17":[0,0],"23":[1594,0],"65":[110,3],"71":[0,0],"111":[55,0],"152":[0,0],"158":[3079,0],"200":[55,0],"206":[0,0],"246":[3079,0],"287":[0,0],"293":[3079,0],"335":[55,0],"381":[3079,0]},"admits":3},"edited/173.30906/25.55":{"all":1336117,"regular":111,"counts":{"17":[1,0],"23":[820820,0],"65":[29260,20],"71":[0,0],"111":[425810,0],"152":[1541,0],"158":[1215830,48],"200":[29260,20],"206":[0,0],"246":[1215830,48],"287":[1541,0],"293":[1215830,48],"335":[29260,20],"381":[1215830,48]},"admits":24},"edited/173.30906/30.0":{"all":78312132933,"regular":3459,"counts":{"17":[23667689815,624],"23":[67185700120,1616],"65":[46948748440,1067],"71":[54645976,63],"111":[67185700120,1892],"152":[43954281085,848],"158":[67230757594,1939],"200":[23717329405,675],"206":[5006386,32],"246":[67185700120,1892],"287":[43954281085,848],"293":[67230757594,1939],"335":[23717329405,662],"381":[67185700120,1892]},"admits":55},"raw/173.31/23.55":{"all":1708,"regular":4,"counts":{"17":[0,0],"23":[1540,0],"65":[0,0],"71":[0,0],"111":[1650,3],"152":[0,0],"158":[1595,0],"200":[0,0],"206":[0,0],"246":[1540,0],"287":[0,0],"293":[1595,0],"335":[0,0],"381":[1540,0]},"admits":6},"raw/173.31/24.55":{"all":455346,"regular":7,"counts":{"17":[0,0],"23":[424270,0],"65":[0,0],"71":[0,0],"111":[424486,5],"152":[0,0],"158":[424324,0],"200":[55,0],"206":[0,0],"246":[424270,0],"287":[0,0],"293":[424270,0],"335":[109,3],"381":[424270,0]},"admits":11},"raw/173.31/25.55":{"all":55588512,"regular":476,"counts":{"17":[1540,0],"23":[50094550,256],"65":[0,0],"71":[0,0],"111":[50123755,273],"152":[30745,0],"158":[50094550,256],"200":[29260,20],"206":[0,0],"246":[50094550,256],"287":[30745,0],"293":[50094550,256],"335":[29260,20],"381":[50094550,256]},"admits":29},"raw/173.31/30.0":{"all":31413024083,"regular":2404,"counts":{"17":[23667689815,624],"23":[26998724500,1616],"65":[0,0],"71":[54645976,0],"111":[27048364090,1352],"152":[23667689815,624],"158":[27043781974,1392],"200":[3430738135,420],"206":[5006386,20],"246":[26998724500,1340],"287":[23667689815,624],"293":[27043781974,1392],"335":[3430738135,412],"381":[26998724500,1340]},"admits":50},"bridge/173.31/23.55":{"all":3,"regular":1,"counts":{"17":[0,0],"23":[2,0],"65":[0,0],"71":[0,0],"111":[1,0],"152":[0,0],"158":[2,0],"200":[0,0],"206":[0,0],"246":[2,0],"287":[0,0],"293":[2,0],"335":[0,0],"381":[2,0]},"admits":0},"bridge/173.31/24.55":{"all":3195,"regular":2,"counts":{"17":[0,0],"23":[3025,0],"65":[0,0],"71":[0,0],"111":[1540,0],"152":[0,0],"158":[3080,0],"200":[1,0],"206":[0,0],"246":[3079,0],"287":[0,0],"293":[3079,0],"335":[2,1],"381":[3025,0]},"admits":7},"bridge/173.31/25.55":{"all":5889027,"regular":203,"counts":{"17":[55,0],"23":[5402989,112],"65":[0,0],"71":[0,0],"111":[425863,0],"152":[1594,0],"158":[5402989,112],"200":[1540,8],"206":[0,0],"246":[5402989,112],"287":[1594,0],"293":[5402989,112],"335":[1540,8],"381":[5402989,112]},"admits":26},"bridge/173.31/30.0":{"all":31363384493,"regular":2392,"counts":{"17":[23667689815,624],"23":[26998724500,1616],"65":[0,0],"71":[5401396,0],"111":[26998724500,1340],"152":[23667689815,624],"158":[27003306616,1392],"200":[3386075671,408],"206":[424270,8],"246":[26998724500,1340],"287":[23667689815,624],"293":[27003306616,1392],"335":[3386075671,405],"381":[26998724500,1340]},"admits":50},"edited/173.31/23.55":{"all":3,"regular":1,"counts":{"17":[0,0],"23":[2,0],"65":[0,0],"71":[0,0],"111":[1,0],"152":[0,0],"158":[2,0],"200":[0,0],"206":[0,0],"246":[2,0],"287":[0,0],"293":[2,0],"335":[0,0],"381":[2,0]},"admits":0},"edited/173.31/24.55":{"all":3304,"regular":5,"counts":{"17":[0,0],"23":[3025,0],"65":[109,3],"71":[0,0],"111":[1540,0],"152":[0,0],"158":[3080,0],"200":[55,0],"206":[0,0],"246":[3079,0],"287":[0,0],"293":[3079,0],"335":[109,3],"381":[3025,0]},"admits":7},"edited/173.31/25.55":{"all":5918287,"regular":223,"counts":{"17":[55,0],"23":[5402989,112],"65":[29260,20],"71":[0,0],"111":[425863,0],"152":[1594,0],"158":[5402989,112],"200":[29260,20],"206":[0,0],"246":[5402989,112],"287":[1594,0],"293":[5402989,112],"335":[29260,20],"381":[5402989,112]},"admits":26},"edited/173.31/30.0":{"all":78312132933,"regular":3459,"counts":{"17":[23667689815,624],"23":[67185700120,1616],"65":[46948748440,1067],"71":[54645976,63],"111":[67185700120,1892],"152":[43954281085,848],"158":[67230757594,1939],"200":[23717329405,675],"206":[5006386,32],"246":[67185700120,1892],"287":[43954281085,848],"293":[67230757594,1939],"335":[23717329405,662],"381":[67185700120,1892]},"admits":55}},"dayOffsets":{"raw":{"6":[1,-83],"12":[2,-166],"17":[3,-18],"23":[4,-101],"29":[5,76],"47":[8,88],"53":[9,5],"59":[10,-78],"65":[11,-31],"71":[12,16],"76":[13,-96],"82":[14,82],"88":[15,-1],"94":[16,-84],"100":[17,93],"117":[20,75],"123":[21,-8],"129":[22,-91],"135":[23,87],"141":[24,4],"147":[25,-79],"152":[26,69],"158":[27,-14],"164":[28,-97],"170":[29,81],"176":[30,-2],"182":[31,-85],"188":[32,92],"194":[33,9],"200":[34,-74],"206":[35,-157],"211":[36,-9],"217":[37,-91],"223":[38,86],"229":[39,3],"235":[40,-80],"241":[41,-163],"246":[42,-15],"252":[43,-98],"258":[44,79],"264":[45,-4],"270":[46,-87],"276":[47,90],"282":[48,7],"287":[49,-105],"293":[50,72],"299":[51,-11],"305":[52,-93],"311":[53,84],"317":[54,1],"323":[55,-82],"329":[56,-165],"335":[57,12],"340":[58,-100],"346":[59,77],"352":[60,-5],"358":[61,-88],"364":[62,89],"370":[63,6],"376":[64,-77],"381":[65,71],"387":[66,-12],"393":[67,-95],"399":[68,82],"405":[69,-1]},"bridge":{"6":[1,-83],"12":[2,-166],"17":[3,-18],"23":[4,-101],"29":[5,76],"47":[8,88],"53":[9,5],"59":[10,-78],"65":[11,-31],"71":[12,16],"76":[13,-96],"82":[14,82],"88":[15,-1],"94":[16,-84],"100":[17,93],"117":[20,75],"123":[21,-8],"129":[22,-91],"135":[23,87],"141":[24,4],"147":[25,-79],"152":[26,69],"158":[27,-14],"164":[28,-97],"170":[29,81],"176":[30,-2],"182":[31,-85],"188":[32,92],"194":[33,9],"200":[34,-74],"206":[35,-157],"211":[36,-9],"217":[37,-91],"223":[38,86],"229":[39,3],"235":[40,-80],"241":[41,-163],"246":[42,-15],"252":[43,-98],"258":[44,79],"264":[45,-4],"270":[46,-87],"276":[47,90],"282":[48,7],"287":[49,-105],"293":[50,72],"299":[51,-11],"305":[52,-93],"311":[53,84],"317":[54,1],"323":[55,-82],"329":[56,-165],"335":[57,12],"340":[58,-100],"346":[59,77],"352":[60,-5],"358":[61,-88],"364":[62,89],"370":[63,6],"376":[64,-77],"381":[65,71],"387":[66,-12],"393":[67,-95],"399":[68,82],"405":[69,-1],"111":[19,-102],"106":[18,10]},"edited":{"6":[1,-83],"12":[2,-166],"17":[3,-18],"23":[4,-101],"29":[5,76],"35":[6,-6],"41":[7,-89],"47":[8,88],"53":[9,5],"59":[10,-78],"65":[11,-161],"71":[12,16],"76":[13,-96],"82":[14,82],"88":[15,-1],"94":[16,-84],"100":[17,93],"106":[18,10],"111":[19,-102],"117":[20,75],"123":[21,-8],"129":[22,-91],"135":[23,87],"141":[24,4],"147":[25,-79],"152":[26,69],"158":[27,-14],"164":[28,-97],"170":[29,81],"176":[30,-2],"182":[31,-85],"188":[32,92],"194":[33,9],"200":[34,-74],"206":[35,-157],"211":[36,-9],"217":[37,-91],"223":[38,86],"229":[39,3],"235":[40,-80],"241":[41,-163],"246":[42,-15],"252":[43,-98],"258":[44,79],"264":[45,-4],"270":[46,-87],"276":[47,90],"282":[48,7],"287":[49,-105],"293":[50,72],"299":[51,-11],"305":[52,-93],"311":[53,84],"317":[54,1],"323":[55,-82],"329":[56,-165],"335":[57,12],"340":[58,-100],"346":[59,77],"352":[60,-5],"358":[61,-88],"364":[62,89],"370":[63,6],"376":[64,-77],"381":[65,71],"387":[66,-12],"393":[67,-95],"399":[68,82],"405":[69,-1]}},"sets":{"base55":[6,12,29,35,41,47,53,59,76,82,88,94,100,106,117,123,129,135,141,147,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,299,305,311,317,323,329,340,346,352,358,364,370,376,387,393,399,405],"all69":[6,12,17,23,29,35,41,47,53,59,65,71,76,82,88,94,100,106,111,117,123,129,135,141,147,152,158,164,170,176,182,188,194,200,206,211,217,223,229,235,241,246,252,258,264,270,276,282,287,293,299,305,311,317,323,329,335,340,346,352,358,364,370,376,381,387,393,399,405],"plus_linked6":[6,12,23,29,35,41,47,53,59,76,82,88,94,100,106,111,117,123,129,135,141,147,158,164,170,176,182,188,194,211,217,223,229,235,241,246,252,258,264,270,276,282,293,299,305,311,317,323,329,340,346,352,358,364,370,376,381,387,393,399,405],"plus_other8":[6,12,17,29,35,41,47,53,59,65,71,76,82,88,94,100,106,117,123,129,135,141,147,152,164,170,176,182,188,194,200,206,211,217,223,229,235,241,252,258,264,270,276,282,287,299,305,311,317,323,329,335,340,346,352,358,364,370,376,387,393,399,405],"plus_before":[6,12,17,29,35,41,47,53,59,76,82,88,94,100,106,111,117,123,129,135,141,147,152,164,170,176,182,188,194,211,217,223,229,235,241,246,252,258,264,270,276,282,287,299,305,311,317,323,329,340,346,352,358,364,370,376,381,387,393,399,405],"plus_after":[6,12,23,29,35,41,47,53,59,76,82,88,94,100,106,117,123,129,135,141,147,158,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,293,299,305,311,317,323,329,340,346,352,358,364,370,376,387,393,399,405],"plus_first3":[6,12,29,35,41,47,53,59,76,82,88,94,100,106,117,123,129,135,141,147,158,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,293,299,305,311,317,323,329,340,346,352,358,364,370,376,381,387,393,399,405],"swap23":[6,12,23,29,35,41,47,53,59,76,82,88,94,100,106,117,123,129,135,141,147,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,299,305,311,317,323,329,340,346,352,358,364,370,387,393,399,405],"triple23":[6,12,23,29,35,41,47,53,76,82,88,94,100,106,117,123,129,135,141,147,158,164,170,176,182,188,211,217,223,229,235,241,252,258,264,270,276,282,293,299,305,311,317,323,340,346,352,358,364,370,376,387,393,399,405],"triple111":[6,29,35,41,47,53,59,76,82,88,94,100,106,111,117,123,129,135,141,164,170,176,182,188,194,211,217,223,229,235,241,246,252,258,264,270,276,299,305,311,317,323,329,340,346,352,358,364,370,376,381,387,393,399,405],"triple_both":[6,23,29,35,41,47,53,76,82,88,94,100,106,111,117,123,129,135,141,158,164,170,176,182,188,211,217,223,229,235,241,246,252,258,264,270,276,293,299,305,311,317,323,340,346,352,358,364,370,376,381,387,393,399,405],"band5":[6,12,23,29,35,41,47,53,59,76,82,88,94,100,117,123,129,135,141,147,158,164,170,176,182,188,211,217,223,229,235,246,252,258,264,270,276,282,293,299,305,311,317,323,340,346,352,358,364,370,381,387,393,399,405],"band6":[6,12,23,29,35,41,47,53,76,82,88,94,100,111,117,123,129,135,141,147,158,164,170,176,182,188,211,217,223,229,235,246,252,258,264,270,276,282,293,299,305,311,317,323,340,346,352,358,364,370,381,387,393,399,405],"open111_147":[6,12,29,35,41,47,53,59,76,82,88,94,100,106,111,117,123,129,135,141,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,299,305,311,317,323,329,340,346,352,358,364,370,376,387,393,399,405],"open111_340":[6,12,29,35,41,47,53,59,76,82,88,94,100,106,111,117,123,129,135,141,147,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,299,305,311,317,323,329,346,352,358,364,370,376,387,393,399,405],"open111_376":[6,12,29,35,41,47,53,59,76,82,88,94,100,106,111,117,123,129,135,141,147,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,299,305,311,317,323,329,340,346,352,358,364,370,387,393,399,405],"listed52":[6,12,29,35,41,47,53,59,76,82,88,94,100,117,123,129,135,141,147,164,170,176,182,188,194,211,217,223,229,235,252,258,264,270,276,282,299,305,311,317,323,329,340,346,352,358,364,370,387,393,399,405],"linear60":[6,12,23,29,35,41,47,53,59,76,82,88,94,100,106,111,117,123,129,135,141,147,158,164,170,176,182,188,194,211,217,223,229,235,241,246,252,258,264,270,276,282,293,299,305,311,317,323,329,340,346,352,358,364,370,381,387,393,399,405],"shift_two":[6,12,23,29,35,41,47,53,76,82,88,94,100,106,111,117,123,129,135,141,147,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,299,305,311,317,323,329,340,346,352,358,364,370,387,393,399,405]},"rules":{"223":[223],"358":[358],"405":[405],"M1":[223,358,358,358,358],"M2":[358,223,358,358,358],"M3":[358,358,223,358,358],"M4":[358,358,358,223,358],"M5":[358,358,358,358,223]},"bases":{"1043":-11831,"1076":-11426,"1083":-11338,"1116":-10933},"window":[-10500,-6172],"targets":{"north":[-10493,-10481,-10446,-10393,-10317,-10264,-10252,-10217,-10176,-10141,-10123,-10088,-10076,-9988,-9982,-9965,-9935,-9900,-9888,-9853,-9824,-9724,-9648,-9636,-9595,-9583,-9548,-9507,-9472,-9419,-9319,-9313,-9266,-9231,-9219,-9184,-9155,-9096,-9049,-9014,-8979,-8967,-8914,-8885,-8838,-8820,-8803,-8703,-8644,-8615,-8562,-8550,-8515,-8474,-8427,-8345,-8327,-8298,-8245,-8192,-8157,-8151,-8110,-8057,-8040,-8022,-7975,-7946,-7916,-7893,-7881,-7869,-7846,-7805,-7758,-7717,-7676,-7658,-7629,-7523,-7488,-7482,-7476,-7441,-7388,-7371,-7353,-7306,-7294,-7265,-7212,-7200,-7177,-7136,-7118,-7089,-7083,-7048,-7036,-6989,-6960,-6948,-6895,-6878,-6872,-6813,-6784,-6772,-6719,-6684,-6596,-6584,-6549,-6543,-6467,-6449,-6420,-6414,-6379,-6367,-6332,-6291,-6279,-6256,-6226,-6209,-6191],"area25":[-10493,-10446,-10393,-10317,-10264,-10176,-10141,-10123,-10088,-10076,-9988,-9982,-9965,-9935,-9900,-9824,-9724,-9648,-9507,-9472,-9319,-9313,-9266,-9231,-9184,-9155,-9014,-8967,-8914,-8885,-8820,-8803,-8703,-8644,-8562,-8515,-8474,-8427,-8345,-8298,-8245,-8157,-8151,-8057,-8040,-8022,-7975,-7946,-7881,-7846,-7805,-7758,-7676,-7658,-7629,-7488,-7482,-7441,-7388,-7371,-7353,-7306,-7212,-7089,-7048,-6960,-6895,-6784,-6772,-6719,-6684,-6596,-6543,-6467,-6420,-6414,-6379,-6291,-6279,-6226],"area50":[-10493,-10446,-10393,-10317,-10264,-10176,-10141,-10123,-10088,-10076,-9982,-9935,-9824,-9648,-9507,-9472,-9313,-9266,-9155,-9014,-8914,-8820,-8644,-8515,-8474,-8427,-8345,-8298,-8157,-8151,-8057,-8022,-7975,-7846,-7758,-7629,-7482,-7388,-7353,-7212,-7089,-7048,-6960,-6895,-6772,-6719,-6596,-6467,-6420,-6414,-6291,-6279,-6226],"world":[-10499,-10493,-10487,-10481,-10475,-10469,-10464,-10463,-10458,-10452,-10446,-10440,-10434,-10428,-10423,-10422,-10417,-10416,-10411,-10405,-10399,-10393,-10387,-10381,-10376,-10370,-10369,-10364,-10358,-10352,-10346,-10340,-10334,-10329,-10328,-10323,-10317,-10311,-10305,-10299,-10293,-10288,-10287,-10282,-10281,-10276,-10270,-10264,-10258,-10252,-10246,-10241,-10240,-10235,-10229,-10223,-10217,-10211,-10205,-10200,-10199,-10194,-10193,-10188,-10182,-10176,-10170,-10164,-10158,-10153,-10152,-10147,-10146,-10141,-10135,-10129,-10123,-10117,-10111,-10106,-10105,-10100,-10094,-10088,-10082,-10076,-10070,-10065,-10064,-10059,-10058,-10053,-10047,-10041,-10035,-10029,-10023,-10018,-10017,-10012,-10006,-10000,-9994,-9988,-9982,-9977,-9976,-9970,-9965,-9959,-9953,-9947,-9941,-9935,-9930,-9929,-9924,-9923,-9918,-9912,-9906,-9900,-9894,-9888,-9883,-9882,-9877,-9871,-9865,-9859,-9853,-9847,-9842,-9841,-9836,-9835,-9830,-9824,-9818,-9812,-9806,-9800,-9795,-9794,-9789,-9788,-9783,-9777,-9771,-9765,-9759,-9753,-9747,-9742,-9736,-9730,-9724,-9718,-9712,-9707,-9706,-9701,-9700,-9695,-9689,-9683,-9677,-9671,-9665,-9660,-9659,-9654,-9653,-9648,-9642,-9636,-9630,-9624,-9619,-9618,-9613,-9612,-9607,-9601,-9595,-9589,-9583,-9577,-9572,-9571,-9566,-9565,-9560,-9554,-9548,-9542,-9536,-9530,-9524,-9519,-9513,-9507,-9501,-9495,-9489,-9484,-9483,-9478,-9477,-9472,-9466,-9460,-9454,-9448,-9442,-9437,-9436,-9431,-9430,-9425,-9419,-9413,-9407,-9401,-9395,-9390,-9389,-9384,-9378,-9372,-9366,-9360,-9354,-9349,-9348,-9343,-9342,-9337,-9331,-9325,-9319,-9313,-9307,-9301,-9296,-9295,-9290,-9284,-9278,-9272,-9266,-9260,-9255,-9254,-9249,-9243,-9237,-9231,-9225,-9219,-9214,-9213,-9208,-9207,-9202,-9196,-9190,-9184,-9178,-9172,-9166,-9161,-9155,-9149,-9143,-9137,-9131,-9126,-9125,-9120,-9119,-9114,-9108,-9102,-9096,-9090,-9084,-9078,-9073,-9072,-9067,-9061,-9055,-9049,-9043,-9037,-9032,-9031,-9026,-9020,-9014,-9008,-9002,-8996,-8991,-8990,-8985,-8984,-8979,-8973,-8967,-8961,-8955,-8949,-8943,-8938,-8932,-8926,-8920,-8914,-8908,-8903,-8902,-8896,-8891,-8885,-8879,-8873,-8867,-8861,-8855,-8850,-8849,-8844,-8838,-8832,-8826,-8820,-8814,-8809,-8808,-8803,-8797,-8791,-8785,-8779,-8773,-8768,-8767,-8762,-8761,-8756,-8750,-8744,-8738,-8732,-8726,-8720,-8715,-8709,-8703,-8697,-8691,-8685,-8680,-8679,-8673,-8668,-8662,-8656,-8650,-8644,-8638,-8632,-8627,-8626,-8621,-8615,-8609,-8603,-8597,-8591,-8585,-8580,-8574,-8568,-8562,-8556,-8550,-8545,-8544,-8539,-8538,-8533,-8527,-8521,-8515,-8509,-8503,-8497,-8492,-8486,-8480,-8474,-8468,-8462,-8457,-8456,-8450,-8445,-8439,-8433,-8427,-8421,-8415,-8409,-8404,-8403,-8398,-8392,-8386,-8380,-8374,-8368,-8362,-8357,-8351,-8345,-8339,-8333,-8327,-8322,-8321,-8315,-8310,-8304,-8298,-8292,-8286,-8280,-8274,-8269,-8268,-8263,-8257,-8251,-8245,-8239,-8233,-8227,-8222,-8216,-8210,-8204,-8198,-8192,-8186,-8181,-8180,-8175,-8169,-8163,-8157,-8151,-8145,-8139,-8134,-8128,-8122,-8116,-8110,-8104,-8099,-8098,-8092,-8087,-8081,-8075,-8069,-8063,-8057,-8051,-8046,-8045,-8040,-8034,-8028,-8022,-8016,-8010,-8004,-7999,-7993,-7987,-7981,-7975,-7969,-7963,-7958,-7957,-7952,-7946,-7940,-7934,-7928,-7922,-7916,-7911,-7910,-7905,-7899,-7893,-7887,-7881,-7875,-7869,-7864,-7858,-7852,-7846,-7840,-7834,-7828,-7823,-7822,-7817,-7811,-7805,-7799,-7793,-7787,-7781,-7776,-7770,-7764,-7758,-7752,-7746,-7740,-7735,-7734,-7729,-7723,-7717,-7711,-7705,-7699,-7693,-7688,-7687,-7682,-7676,-7670,-7664,-7658,-7652,-7646,-7641,-7635,-7629,-7623,-7617,-7611,-7605,-7600,-7599,-7594,-7588,-7582,-7576,-7570,-7564,-7558,-7553,-7552,-7547,-7541,-7535,-7529,-7523,-7517,-7511,-7506,-7500,-7494,-7488,-7482,-7476,-7470,-7465,-7464,-7459,-7453,-7447,-7441,-7435,-7429,-7423,-7418,-7412,-7406,-7400,-7394,-7388,-7382,-7376,-7371,-7365,-7359,-7353,-7347,-7341,-7335,-7330,-7329,-7324,-7318,-7312,-7306,-7300,-7294,-7288,-7283,-7277,-7271,-7265,-7259,-7253,-7247,-7242,-7241,-7236,-7230,-7224,-7218,-7212,-7206,-7200,-7195,-7189,-7183,-7177,-7171,-7165,-7159,-7153,-7148,-7142,-7136,-7130,-7124,-7118,-7112,-7107,-7106,-7101,-7095,-7089,-7083,-7077,-7071,-7065,-7060,-7054,-7048,-7042,-7036,-7030,-7024,-7019,-7018,-7013,-7007,-7001,-6995,-6989,-6983,-6977,-6972,-6966,-6960,-6954,-6948,-6942,-6936,-6930,-6925,-6919,-6913,-6907,-6901,-6895,-6889,-6884,-6883,-6878,-6872,-6866,-6860,-6854,-6848,-6842,-6837,-6831,-6825,-6819,-6813,-6807,-6801,-6796,-6795,-6790,-6784,-6778,-6772,-6766,-6760,-6754,-6749,-6743,-6737,-6731,-6725,-6719,-6713,-6707,-6702,-6696,-6690,-6684,-6678,-6672,-6666,-6661,-6660,-6655,-6649,-6643,-6637,-6631,-6625,-6619,-6614,-6608,-6602,-6596,-6590,-6584,-6578,-6572,-6567,-6561,-6555,-6549,-6543,-6537,-6531,-6526,-6525,-6520,-6514,-6508,-6502,-6496,-6490,-6484,-6479,-6473,-6467,-6461,-6455,-6449,-6443,-6438,-6437,-6432,-6426,-6420,-6414,-6408,-6402,-6396,-6391,-6385,-6379,-6373,-6367,-6361,-6355,-6349,-6344,-6338,-6332,-6326,-6320,-6314,-6308,-6303,-6302,-6297,-6291,-6285,-6279,-6273,-6267,-6261,-6256,-6250,-6244,-6238,-6232,-6226,-6220,-6215,-6214,-6209,-6203,-6197,-6191,-6185,-6179,-6173],"region":[-10493,-10481,-10446,-10428,-10393,-10352,-10317,-10264,-10258,-10252,-10217,-10176,-10141,-10123,-10088,-10076,-9988,-9982,-9965,-9935,-9912,-9900,-9888,-9859,-9853,-9841,-9824,-9777,-9771,-9724,-9683,-9648,-9636,-9595,-9589,-9583,-9548,-9507,-9489,-9472,-9419,-9407,-9354,-9319,-9313,-9266,-9231,-9219,-9184,-9155,-9143,-9096,-9055,-9049,-9014,-8979,-8967,-8920,-8914,-8885,-8861,-8838,-8820,-8803,-8750,-8703,-8685,-8644,-8615,-8562,-8550,-8515,-8486,-8474,-8433,-8427,-8380,-8345,-8327,-8298,-8251,-8245,-8216,-8192,-8169,-8157,-8151,-8110,-8057,-8040,-8022,-7975,-7946,-7916,-7893,-7881,-7869,-7846,-7805,-7758,-7717,-7676,-7658,-7629,-7617,-7611,-7541,-7523,-7488,-7482,-7476,-7453,-7441,-7388,-7371,-7353,-7306,-7294,-7265,-7212,-7200,-7177,-7136,-7118,-7089,-7083,-7048,-7036,-7007,-7001,-6989,-6960,-6948,-6895,-6878,-6872,-6813,-6801,-6784,-6772,-6719,-6707,-6684,-6596,-6584,-6549,-6543,-6467,-6449,-6420,-6414,-6379,-6367,-6332,-6320,-6291,-6279,-6256,-6226,-6209,-6191],"region25":[-10493,-10481,-10446,-10393,-10317,-10264,-10176,-10141,-10123,-10088,-10076,-9988,-9982,-9965,-9935,-9900,-9824,-9724,-9648,-9548,-9507,-9472,-9419,-9319,-9313,-9266,-9231,-9184,-9155,-9096,-9014,-8979,-8967,-8914,-8885,-8820,-8803,-8703,-8644,-8615,-8562,-8515,-8474,-8427,-8345,-8327,-8298,-8245,-8192,-8157,-8151,-8057,-8040,-8022,-7975,-7946,-7881,-7846,-7805,-7758,-7717,-7676,-7658,-7629,-7523,-7488,-7482,-7453,-7441,-7388,-7371,-7353,-7306,-7265,-7212,-7177,-7136,-7089,-7048,-7036,-6989,-6960,-6948,-6895,-6784,-6772,-6719,-6684,-6596,-6543,-6467,-6449,-6420,-6414,-6379,-6367,-6332,-6291,-6279,-6226,-6191],"region50":[-10493,-10481,-10446,-10393,-10317,-10264,-10176,-10141,-10123,-10088,-10076,-9988,-9982,-9965,-9935,-9900,-9824,-9724,-9648,-9548,-9507,-9472,-9319,-9313,-9266,-9231,-9155,-9014,-8967,-8914,-8820,-8703,-8644,-8615,-8562,-8515,-8474,-8427,-8345,-8327,-8298,-8245,-8157,-8151,-8057,-8022,-7975,-7846,-7805,-7758,-7658,-7629,-7488,-7482,-7441,-7388,-7353,-7306,-7212,-7089,-7048,-6989,-6960,-6895,-6784,-6772,-6719,-6684,-6596,-6543,-6467,-6420,-6414,-6379,-6291,-6279,-6226,-6191]},"dates":{"-10499":"1151-02-18","-10493":"1151-08-13","-10487":"1152-02-07","-10481":"1152-08-02","-10475":"1153-01-26","-10469":"1153-07-23","-10464":"1153-12-17","-10463":"1154-01-15","-10458":"1154-06-12","-10452":"1154-12-06","-10446":"1155-06-01","-10440":"1155-11-26","-10434":"1156-05-21","-10428":"1156-11-14","-10423":"1157-04-11","-10422":"1157-05-10","-10417":"1157-10-05","-10416":"1157-11-04","-10411":"1158-03-31","-10405":"1158-09-24","-10399":"1159-03-21","-10393":"1159-09-13","-10387":"1160-03-09","-10381":"1160-09-02","-10376":"1161-01-28","-10370":"1161-07-24","-10369":"1161-08-22","-10364":"1162-01-17","-10358":"1162-07-14","-10352":"1163-01-06","-10346":"1163-07-03","-10340":"1163-12-27","-10334":"1164-06-21","-10329":"1164-11-16","-10328":"1164-12-15","-10323":"1165-05-12","-10317":"1165-11-05","-10311":"1166-05-01","-10305":"1166-10-25","-10299":"1167-04-21","-10293":"1167-10-14","-10288":"1168-03-11","-10287":"1168-04-09","-10282":"1168-09-03","-10281":"1168-10-03","-10276":"1169-02-28","-10270":"1169-08-24","-10264":"1170-02-17","-10258":"1170-08-13","-10252":"1171-02-06","-10246":"1171-08-03","-10241":"1171-12-28","-10240":"1172-01-27","-10235":"1172-06-23","-10229":"1172-12-17","-10223":"1173-06-12","-10217":"1173-12-06","-10211":"1174-06-01","-10205":"1174-11-26","-10200":"1175-04-22","-10199":"1175-05-21","-10194":"1175-10-16","-10193":"1175-11-15","-10188":"1176-04-11","-10182":"1176-10-04","-10176":"1177-03-31","-10170":"1177-09-23","-10164":"1178-03-21","-10158":"1178-09-13","-10153":"1179-02-08","-10152":"1179-03-10","-10147":"1179-08-04","-10146":"1179-09-03","-10141":"1180-01-28","-10135":"1180-07-24","-10129":"1181-01-17","-10123":"1181-07-13","-10117":"1182-01-06","-10111":"1182-07-02","-10106":"1182-11-27","-10105":"1182-12-27","-10100":"1183-05-23","-10094":"1183-11-17","-10088":"1184-05-11","-10082":"1184-11-05","-10076":"1185-05-01","-10070":"1185-10-25","-10065":"1186-03-22","-10064":"1186-04-21","-10059":"1186-09-14","-10058":"1186-10-14","-10053":"1187-03-12","-10047":"1187-09-04","-10041":"1188-02-29","-10035":"1188-08-24","-10029":"1189-02-17","-10023":"1189-08-13","-10018":"1190-01-07","-10017":"1190-02-06","-10012":"1190-07-04","-10006":"1190-12-28","-10000":"1191-06-23","-9994":"1191-12-18","-9988":"1192-06-11","-9982":"1192-12-06","-9977":"1193-05-02","-9976":"1193-06-01","-9970":"1193-11-25","-9965":"1194-04-22","-9959":"1194-10-15","-9953":"1195-04-12","-9947":"1195-10-05","-9941":"1196-03-31","-9935":"1196-09-23","-9930":"1197-02-18","-9929":"1197-03-20","-9924":"1197-08-15","-9923":"1197-09-13","-9918":"1198-02-07","-9912":"1198-08-04","-9906":"1199-01-28","-9900":"1199-07-24","-9894":"1200-01-17","-9888":"1200-07-12","-9883":"1200-12-08","-9882":"1201-01-06","-9877":"1201-06-02","-9871":"1201-11-27","-9865":"1202-05-23","-9859":"1202-11-16","-9853":"1203-05-12","-9847":"1203-11-05","-9842":"1204-04-02","-9841":"1204-05-01","-9836":"1204-09-25","-9835":"1204-10-24","-9830":"1205-03-22","-9824":"1205-09-14","-9818":"1206-03-11","-9812":"1206-09-04","-9806":"1207-02-28","-9800":"1207-08-25","-9795":"1208-01-19","-9794":"1208-02-17","-9789":"1208-07-14","-9788":"1208-08-13","-9783":"1209-01-07","-9777":"1209-07-03","-9771":"1209-12-28","-9765":"1210-06-22","-9759":"1210-12-17","-9753":"1211-06-12","-9747":"1211-12-07","-9742":"1212-05-02","-9736":"1212-10-26","-9730":"1213-04-22","-9724":"1213-10-15","-9718":"1214-04-11","-9712":"1214-10-05","-9707":"1215-03-02","-9706":"1215-03-31","-9701":"1215-08-26","-9700":"1215-09-24","-9695":"1216-02-19","-9689":"1216-08-14","-9683":"1217-02-07","-9677":"1217-08-04","-9671":"1218-01-28","-9665":"1218-07-24","-9660":"1218-12-19","-9659":"1219-01-18","-9654":"1219-06-13","-9653":"1219-07-13","-9648":"1219-12-08","-9642":"1220-06-02","-9636":"1220-11-26","-9630":"1221-05-23","-9624":"1221-11-15","-9619":"1222-04-13","-9618":"1222-05-12","-9613":"1222-10-06","-9612":"1222-11-05","-9607":"1223-04-02","-9601":"1223-09-26","-9595":"1224-03-21","-9589":"1224-09-14","-9583":"1225-03-10","-9577":"1225-09-04","-9572":"1226-01-29","-9571":"1226-02-28","-9566":"1226-07-26","-9565":"1226-08-24","-9560":"1227-01-19","-9554":"1227-07-15","-9548":"1228-01-08","-9542":"1228-07-03","-9536":"1228-12-28","-9530":"1229-06-22","-9524":"1229-12-17","-9519":"1230-05-14","-9513":"1230-11-06","-9507":"1231-05-03","-9501":"1231-10-26","-9495":"1232-04-22","-9489":"1232-10-15","-9484":"1233-03-12","-9483":"1233-04-11","-9478":"1233-09-05","-9477":"1233-10-05","-9472":"1234-03-01","-9466":"1234-08-26","-9460":"1235-02-19","-9454":"1235-08-15","-9448":"1236-02-08","-9442":"1236-08-03","-9437":"1236-12-29","-9436":"1237-01-28","-9431":"1237-06-24","-9430":"1237-07-23","-9425":"1237-12-19","-9419":"1238-06-13","-9413":"1238-12-08","-9407":"1239-06-03","-9401":"1239-11-27","-9395":"1240-05-23","-9390":"1240-10-16","-9389":"1240-11-15","-9384":"1241-04-12","-9378":"1241-10-06","-9372":"1242-04-01","-9366":"1242-09-26","-9360":"1243-03-22","-9354":"1243-09-15","-9349":"1244-02-10","-9348":"1244-03-10","-9343":"1244-08-05","-9342":"1244-09-03","-9337":"1245-01-29","-9331":"1245-07-25","-9325":"1246-01-19","-9319":"1246-07-14","-9313":"1247-01-08","-9307":"1247-07-04","-9301":"1247-12-28","-9296":"1248-05-24","-9295":"1248-06-22","-9290":"1248-11-17","-9284":"1249-05-14","-9278":"1249-11-06","-9272":"1250-05-03","-9266":"1250-10-26","-9260":"1251-04-22","-9255":"1251-09-17","-9254":"1251-10-16","-9249":"1252-03-11","-9243":"1252-09-05","-9237":"1253-03-01","-9231":"1253-08-25","-9225":"1254-02-19","-9219":"1254-08-14","-9214":"1255-01-10","-9213":"1255-02-08","-9208":"1255-07-05","-9207":"1255-08-03","-9202":"1255-12-30","-9196":"1256-06-24","-9190":"1256-12-18","-9184":"1257-06-13","-9178":"1257-12-07","-9172":"1258-06-03","-9166":"1258-11-26","-9161":"1259-04-24","-9155":"1259-10-17","-9149":"1260-04-12","-9143":"1260-10-06","-9137":"1261-04-01","-9131":"1261-09-26","-9126":"1262-02-20","-9125":"1262-03-21","-9120":"1262-08-16","-9119":"1262-09-15","-9114":"1263-02-10","-9108":"1263-08-05","-9102":"1264-01-30","-9096":"1264-07-24","-9090":"1265-01-19","-9084":"1265-07-14","-9078":"1266-01-08","-9073":"1266-06-04","-9072":"1266-07-04","-9067":"1266-11-28","-9061":"1267-05-25","-9055":"1267-11-17","-9049":"1268-05-13","-9043":"1268-11-06","-9037":"1269-05-02","-9032":"1269-09-27","-9031":"1269-10-26","-9026":"1270-03-23","-9020":"1270-09-16","-9014":"1271-03-12","-9008":"1271-09-06","-9002":"1272-03-01","-8996":"1272-08-25","-8991":"1273-01-20","-8990":"1273-02-19","-8985":"1273-07-15","-8984":"1273-08-14","-8979":"1274-01-09","-8973":"1274-07-05","-8967":"1274-12-29","-8961":"1275-06-25","-8955":"1275-12-18","-8949":"1276-06-13","-8943":"1276-12-07","-8938":"1277-05-04","-8932":"1277-10-28","-8926":"1278-04-23","-8920":"1278-10-17","-8914":"1279-04-12","-8908":"1279-10-07","-8903":"1280-03-02","-8902":"1280-04-01","-8896":"1280-09-25","-8891":"1281-02-20","-8885":"1281-08-15","-8879":"1282-02-10","-8873":"1282-08-05","-8867":"1283-01-30","-8861":"1283-07-25","-8855":"1284-01-19","-8850":"1284-06-15","-8849":"1284-07-14","-8844":"1284-12-08","-8838":"1285-06-04","-8832":"1285-11-28","-8826":"1286-05-24","-8820":"1286-11-17","-8814":"1287-05-14","-8809":"1287-10-08","-8808":"1287-11-07","-8803":"1288-04-02","-8797":"1288-09-27","-8791":"1289-03-23","-8785":"1289-09-16","-8779":"1290-03-12","-8773":"1290-09-05","-8768":"1291-01-31","-8767":"1291-03-02","-8762":"1291-07-27","-8761":"1291-08-25","-8756":"1292-01-21","-8750":"1292-07-15","-8744":"1293-01-09","-8738":"1293-07-05","-8732":"1293-12-29","-8726":"1294-06-25","-8720":"1294-12-18","-8715":"1295-05-15","-8709":"1295-11-08","-8703":"1296-05-03","-8697":"1296-10-28","-8691":"1297-04-22","-8685":"1297-10-17","-8680":"1298-03-14","-8679":"1298-04-12","-8673":"1298-10-06","-8668":"1299-03-03","-8662":"1299-08-27","-8656":"1300-02-21","-8650":"1300-08-15","-8644":"1301-02-09","-8638":"1301-08-05","-8632":"1302-01-29","-8627":"1302-06-26","-8626":"1302-07-25","-8621":"1302-12-20","-8615":"1303-06-15","-8609":"1303-12-09","-8603":"1304-06-04","-8597":"1304-11-27","-8591":"1305-05-24","-8585":"1305-11-17","-8580":"1306-04-13","-8574":"1306-10-08","-8568":"1307-04-03","-8562":"1307-09-27","-8556":"1308-03-23","-8550":"1308-09-15","-8545":"1309-02-11","-8544":"1309-03-12","-8539":"1309-08-06","-8538":"1309-09-04","-8533":"1310-01-31","-8527":"1310-07-27","-8521":"1311-01-20","-8515":"1311-07-16","-8509":"1312-01-09","-8503":"1312-07-05","-8497":"1312-12-28","-8492":"1313-05-26","-8486":"1313-11-18","-8480":"1314-05-15","-8474":"1314-11-08","-8468":"1315-05-04","-8462":"1315-10-29","-8457":"1316-03-24","-8456":"1316-04-22","-8450":"1316-10-17","-8445":"1317-03-14","-8439":"1317-09-06","-8433":"1318-03-03","-8427":"1318-08-26","-8421":"1319-02-21","-8415":"1319-08-16","-8409":"1320-02-10","-8404":"1320-07-06","-8403":"1320-08-05","-8398":"1320-12-30","-8392":"1321-06-26","-8386":"1321-12-19","-8380":"1322-06-15","-8374":"1322-12-09","-8368":"1323-06-04","-8362":"1323-11-29","-8357":"1324-04-24","-8351":"1324-10-18","-8345":"1325-04-13","-8339":"1325-10-07","-8333":"1326-04-03","-8327":"1326-09-26","-8322":"1327-02-22","-8321":"1327-03-24","-8315":"1327-09-16","-8310":"1328-02-11","-8304":"1328-08-06","-8298":"1329-01-30","-8292":"1329-07-27","-8286":"1330-01-19","-8280":"1330-07-16","-8274":"1331-01-09","-8269":"1331-06-06","-8268":"1331-07-05","-8263":"1331-11-30","-8257":"1332-05-25","-8251":"1332-11-18","-8245":"1333-05-14","-8239":"1333-11-08","-8233":"1334-05-04","-8227":"1334-10-28","-8222":"1335-03-25","-8216":"1335-09-17","-8210":"1336-03-14","-8204":"1336-09-06","-8198":"1337-03-03","-8192":"1337-08-26","-8186":"1338-02-20","-8181":"1338-07-18","-8180":"1338-08-16","-8175":"1339-01-10","-8169":"1339-07-07","-8163":"1339-12-31","-8157":"1340-06-25","-8151":"1340-12-19","-8145":"1341-06-14","-8139":"1341-12-09","-8134":"1342-05-05","-8128":"1342-10-30","-8122":"1343-04-25","-8116":"1343-10-19","-8110":"1344-04-13","-8104":"1344-10-07","-8099":"1345-03-04","-8098":"1345-04-03","-8092":"1345-09-26","-8087":"1346-02-22","-8081":"1346-08-17","-8075":"1347-02-11","-8069":"1347-08-07","-8063":"1348-01-31","-8057":"1348-07-26","-8051":"1349-01-19","-8046":"1349-06-16","-8045":"1349-07-16","-8040":"1349-12-10","-8034":"1350-06-05","-8028":"1350-11-30","-8022":"1351-05-25","-8016":"1351-11-19","-8010":"1352-05-14","-8004":"1352-11-07","-7999":"1353-04-04","-7993":"1353-09-28","-7987":"1354-03-25","-7981":"1354-09-17","-7975":"1355-03-14","-7969":"1355-09-07","-7963":"1356-03-02","-7958":"1356-07-28","-7957":"1356-08-26","-7952":"1357-01-21","-7946":"1357-07-17","-7940":"1358-01-10","-7934":"1358-07-07","-7928":"1358-12-31","-7922":"1359-06-26","-7916":"1359-12-20","-7911":"1360-05-15","-7910":"1360-06-14","-7905":"1360-11-09","-7899":"1361-05-05","-7893":"1361-10-29","-7887":"1362-04-25","-7881":"1362-10-18","-7875":"1363-04-14","-7869":"1363-10-07","-7864":"1364-03-04","-7858":"1364-08-28","-7852":"1365-02-21","-7846":"1365-08-17","-7840":"1366-02-10","-7834":"1366-08-07","-7828":"1367-01-30","-7823":"1367-06-27","-7822":"1367-07-27","-7817":"1367-12-22","-7811":"1368-06-15","-7805":"1368-12-10","-7799":"1369-06-05","-7793":"1369-11-30","-7787":"1370-05-25","-7781":"1370-11-19","-7776":"1371-04-16","-7770":"1371-10-09","-7764":"1372-04-04","-7758":"1372-09-27","-7752":"1373-03-24","-7746":"1373-09-17","-7740":"1374-03-14","-7735":"1374-08-08","-7734":"1374-09-07","-7729":"1375-02-01","-7723":"1375-07-29","-7717":"1376-01-21","-7711":"1376-07-17","-7705":"1377-01-10","-7699":"1377-07-06","-7693":"1377-12-31","-7688":"1378-05-27","-7687":"1378-06-25","-7682":"1378-11-20","-7676":"1379-05-16","-7670":"1379-11-09","-7664":"1380-05-05","-7658":"1380-10-28","-7652":"1381-04-25","-7646":"1381-10-18","-7641":"1382-03-15","-7635":"1382-09-08","-7629":"1383-03-04","-7623":"1383-08-29","-7617":"1384-02-21","-7611":"1384-08-17","-7605":"1385-02-10","-7600":"1385-07-08","-7599":"1385-08-06","-7594":"1386-01-01","-7588":"1386-06-27","-7582":"1386-12-22","-7576":"1387-06-16","-7570":"1387-12-11","-7564":"1388-06-04","-7558":"1388-11-29","-7553":"1389-04-26","-7552":"1389-05-25","-7547":"1389-10-19","-7541":"1390-04-15","-7535":"1390-10-09","-7529":"1391-04-05","-7523":"1391-09-28","-7517":"1392-03-24","-7511":"1392-09-17","-7506":"1393-02-11","-7500":"1393-08-08","-7494":"1394-02-01","-7488":"1394-07-28","-7482":"1395-01-21","-7476":"1395-07-17","-7470":"1396-01-11","-7465":"1396-06-06","-7464":"1396-07-05","-7459":"1396-12-01","-7453":"1397-05-26","-7447":"1397-11-20","-7441":"1398-05-16","-7435":"1398-11-09","-7429":"1399-05-06","-7423":"1399-10-29","-7418":"1400-03-26","-7412":"1400-09-18","-7406":"1401-03-15","-7400":"1401-09-08","-7394":"1402-03-04","-7388":"1402-08-28","-7382":"1403-02-21","-7376":"1403-08-18","-7371":"1404-01-12","-7365":"1404-07-07","-7359":"1405-01-01","-7353":"1405-06-26","-7347":"1405-12-21","-7341":"1406-06-16","-7335":"1406-12-10","-7330":"1407-05-07","-7329":"1407-06-06","-7324":"1407-10-31","-7318":"1408-04-26","-7312":"1408-10-19","-7306":"1409-04-15","-7300":"1409-10-09","-7294":"1410-04-04","-7288":"1410-09-28","-7283":"1411-02-23","-7277":"1411-08-19","-7271":"1412-02-12","-7265":"1412-08-07","-7259":"1413-02-01","-7253":"1413-07-27","-7247":"1414-01-21","-7242":"1414-06-17","-7241":"1414-07-17","-7236":"1414-12-12","-7230":"1415-06-07","-7224":"1415-12-01","-7218":"1416-05-27","-7212":"1416-11-19","-7206":"1417-05-16","-7200":"1417-11-08","-7195":"1418-04-06","-7189":"1418-09-30","-7183":"1419-03-26","-7177":"1419-09-19","-7171":"1420-03-14","-7165":"1420-09-08","-7159":"1421-03-03","-7153":"1421-08-28","-7148":"1422-01-23","-7142":"1422-07-18","-7136":"1423-01-12","-7130":"1423-07-08","-7124":"1424-01-02","-7118":"1424-06-26","-7112":"1424-12-21","-7107":"1425-05-18","-7106":"1425-06-16","-7101":"1425-11-10","-7095":"1426-05-07","-7089":"1426-10-30","-7083":"1427-04-26","-7077":"1427-10-20","-7071":"1428-04-14","-7065":"1428-10-09","-7060":"1429-03-05","-7054":"1429-08-30","-7048":"1430-02-22","-7042":"1430-08-19","-7036":"1431-02-12","-7030":"1431-08-08","-7024":"1432-02-02","-7019":"1432-06-27","-7018":"1432-07-27","-7013":"1432-12-22","-7007":"1433-06-17","-7001":"1433-12-11","-6995":"1434-06-07","-6989":"1434-11-30","-6983":"1435-05-27","-6977":"1435-11-20","-6972":"1436-04-16","-6966":"1436-10-10","-6960":"1437-04-05","-6954":"1437-09-30","-6948":"1438-03-25","-6942":"1438-09-19","-6936":"1439-03-15","-6930":"1439-09-08","-6925":"1440-02-03","-6919":"1440-07-29","-6913":"1441-01-23","-6907":"1441-07-18","-6901":"1442-01-12","-6895":"1442-07-07","-6889":"1443-01-01","-6884":"1443-05-29","-6883":"1443-06-27","-6878":"1443-11-21","-6872":"1444-05-17","-6866":"1444-11-10","-6860":"1445-05-07","-6854":"1445-10-30","-6848":"1446-04-26","-6842":"1446-10-20","-6837":"1447-03-16","-6831":"1447-09-10","-6825":"1448-03-05","-6819":"1448-08-29","-6813":"1449-02-22","-6807":"1449-08-18","-6801":"1450-02-12","-6796":"1450-07-09","-6795":"1450-08-07","-6790":"1451-01-03","-6784":"1451-06-28","-6778":"1451-12-23","-6772":"1452-06-17","-6766":"1452-12-11","-6760":"1453-06-07","-6754":"1453-11-30","-6749":"1454-04-27","-6743":"1454-10-21","-6737":"1455-04-16","-6731":"1455-10-11","-6725":"1456-04-05","-6719":"1456-09-29","-6713":"1457-03-25","-6707":"1457-09-18","-6702":"1458-02-13","-6696":"1458-08-09","-6690":"1459-02-03","-6684":"1459-07-29","-6678":"1460-01-23","-6672":"1460-07-18","-6666":"1461-01-11","-6661":"1461-06-08","-6660":"1461-07-07","-6655":"1461-12-02","-6649":"1462-05-29","-6643":"1462-11-21","-6637":"1463-05-18","-6631":"1463-11-11","-6625":"1464-05-06","-6619":"1464-10-30","-6614":"1465-03-27","-6608":"1465-09-20","-6602":"1466-03-16","-6596":"1466-09-09","-6590":"1467-03-06","-6584":"1467-08-29","-6578":"1468-02-23","-6572":"1468-08-18","-6567":"1469-01-13","-6561":"1469-07-09","-6555":"1470-01-02","-6549":"1470-06-28","-6543":"1470-12-22","-6537":"1471-06-18","-6531":"1471-12-11","-6526":"1472-05-08","-6525":"1472-06-06","-6520":"1472-11-01","-6514":"1473-04-27","-6508":"1473-10-21","-6502":"1474-04-16","-6496":"1474-10-11","-6490":"1475-04-05","-6484":"1475-09-30","-6479":"1476-02-25","-6473":"1476-08-19","-6467":"1477-02-13","-6461":"1477-08-08","-6455":"1478-02-03","-6449":"1478-07-29","-6443":"1479-01-23","-6438":"1479-06-19","-6437":"1479-07-19","-6432":"1479-12-13","-6426":"1480-06-08","-6420":"1480-12-01","-6414":"1481-05-28","-6408":"1481-11-21","-6402":"1482-05-17","-6396":"1482-11-11","-6391":"1483-04-07","-6385":"1483-10-01","-6379":"1484-03-26","-6373":"1484-09-20","-6367":"1485-03-16","-6361":"1485-09-09","-6355":"1486-03-06","-6349":"1486-08-29","-6344":"1487-01-24","-6338":"1487-07-20","-6332":"1488-01-13","-6326":"1488-07-09","-6320":"1489-01-01","-6314":"1489-06-28","-6308":"1489-12-22","-6303":"1490-05-19","-6302":"1490-06-18","-6297":"1490-11-12","-6291":"1491-05-08","-6285":"1491-11-02","-6279":"1492-04-26","-6273":"1492-10-21","-6267":"1493-04-16","-6261":"1493-10-10","-6256":"1494-03-07","-6250":"1494-08-30","-6244":"1495-02-25","-6238":"1495-08-20","-6232":"1496-02-14","-6226":"1496-08-08","-6220":"1497-02-02","-6215":"1497-06-30","-6214":"1497-07-29","-6209":"1497-12-23","-6203":"1498-06-19","-6197":"1498-12-13","-6191":"1499-06-08","-6185":"1499-12-02","-6179":"1500-05-27","-6173":"1500-11-21","-11766":"1048-09-10"},"cases":[-11766,-9965]};</script>
+<script>'use strict';
+const el = id => document.getElementById(id);
+const C = DATA.connectors, reference = new Set(DATA.sets.base55);
+const all = DATA.sets.all69;
+let included = new Set(reference), inspect = 23, lastScores = [];
+const [low, high] = DATA.window;
+const fmt = d => {
+  const [y, m, a] = d.split('-');
+  return Number(a)+' '+('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[+m-1])+' '+Number(y);
+};
+const list = xs => [...xs].join(', ');
+const plural = (n, noun) => n+' '+noun+(n===1?'':'s');
+const diff = (a,b) => [...a].filter(k=>!b.has(k)).sort((x,y)=>x-y);
+function digits(n) {
+  return [Math.floor(n/7200), Math.floor(n/360)%20, Math.floor(n/20)%18, n%20];
+}
+function graphic(w) {
+  const raw = w.guthe_raw_upper, restored = w.fig1_days;
+  const start = restored >= 7200 ? 0 : 1;
+  const svg = el('numerals'), colors = ['#f3f8f7','#9be5d4'];
+  let markup = '<title id="numericTitle">Earlier transcription '+(raw==='?'?'incomplete':raw)+' and restored count '+restored+' days</title>';
+  const line = (x1,y1,x2,y2) => '<path stroke="#456276" stroke-width="1" d="M'+x1+' '+y1+'L'+x2+' '+y2+'"/>';
+  const txt = (x,y,label,color,size,serif=false) =>
+     '<text x="'+x+'" y="'+y+'" fill="'+color+'" text-anchor="middle" font-size="'+size+'"'+
+     (serif?' font-family="Georgia,serif"':'')+'>'+label+'</text>';
+  for (const [i,x] of [105,355].entries()) {
+    const n = i?restored:raw;
+    markup += txt(x,19,i?'Figure 1 restoration':'Guthe’s transcription',colors[i],15);
+    if(n==='?') {
+      markup+=txt(x,135,'?',colors[i],46,true)+txt(x,166,'Incomplete',colors[i],14);
+    }
+    const digs = digits(+n);
+    for(let b=start; b<=3; b++) {
+      const y = 32+(b-start+0.5)*186/(4-start);
+      if(!i) markup+=txt(230,y+5,['× 7,200','× 360','× 20','× 1'][b],'#bad4dc',14);
+      if(n==='?') continue;
+      const num = digs[b], dots = num%5, bars = Math.floor(num/5);
+      let top = y-((dots?10:0)+bars*10)/2;
+      const old = raw==='?'?null:digits(+raw)[b];
+      const mark = (extra) => i && old!==null && extra?'#ffd17c':colors[i];
+      if(!num) markup+='<ellipse cx="'+x+'" cy="'+y+'" rx="21" ry="8" fill="none" stroke="'+colors[i]+'" stroke-width="3"/>';
+      for(let z=0;z<dots;z++) {
+        markup+='<circle cx="'+(x+(z-(dots-1)/2)*15)+'" cy="'+(top+4)+'" r="4.6" fill="'+mark(z>=old%5)+'"/>';
+      }
+      if(dots) top+=11;
+      for(let j=0;j<bars;j++) {
+        markup+='<rect x="'+(x-32)+'" y="'+(top+1+j*10)+'" width="64" height="6.6" rx="2" fill="'+mark(j>=Math.floor(old/5))+'"/>';
+      }
+    }
+    markup+=line(x-88,30,x+88,30)+line(x-88,220,x+88,220);
+    markup+=txt(x,255,n==='?'?'Unknown':(+n).toLocaleString('en-US')+' days',colors[i],26,true);
+  }
+  markup+=txt(230,253,raw==='?'?'':(+restored>+raw?'+':'')+(+restored-raw),'#ffd17c',21);
+  svg.innerHTML=markup;
+}
+function read(m) {
+  inspect = +m;
+  const w = DATA.card[m];
+  el('focus').value=String(m);
+  el('scan').href='https://digital.slub-dresden.de/id280742827/'+w.slub_image;
+  el('question').textContent='Was month '+m+' a warning?';
+  const place = w.before_picture?'before picture '+w.before_picture:
+    w.after_picture?'after picture '+w.after_picture:'inside a group of columns';
+  el('caption').textContent=m===23?'Counting from either neighbor gives 679 days. The upper numeral reads 674, one bar less.':w.reading_note+'.';
+  const pair = w.linear88?'Month '+w.linear88+' is 88 lunations away.':'It has no 88-month partner inside a single table.';
+  el('context').textContent='Column '+w.column+' on D'+w.page+' falls '+place+'. '+pair+' '+
+     (w.cases.length?'The first three 405-month blocks give one regional match on '+fmt(w.cases[0])+'.':'Of '+w.origins+' dates in the first three 405-month blocks, none has a regional solar match.');
+  const tr = w.guthe_raw_upper==='?'?'The upper number is incomplete.':'Guthe transcribed the upper number as '+w.guthe_raw_upper+'.';
+  el('more').innerHTML='<p>'+tr+' His edited value is '+w.guthe_edited+'. Figure 1 gives '+w.fig1_days+' days. The first day sign in Guthe’s uncorrected column reads '+w.raw_first+'.</p>'+
+    '<p>The four proposed starts and the first two 405-month repetitions give '+w.origins+' distinct dates at this position. Of these, '+w.world+' have a solar eclipse somewhere on Earth. The regional check covers 14–21° N, 86–94° W and a five-minute range either side of the S5 rotation estimate.</p>'+
+    '<p>Without fixing a table start, '+plural(w.lag_pairs,'pair')+' of solar eclipses '+(w.lag_pairs===1?'has':'have')+' this separation at a common northern site in 301–1900. This shows physical possibility. It cannot establish a historical warning.</p>';
+  graphic(w);
+  el('bandMonth').value=String(m);
+  showBands();
+  for(const btn of el('switches').children) btn.setAttribute('aria-current',String(+btn.dataset.m===+m));
+}
+function showBands(){
+  phaseControls();
+  const h=el('bandH').value, width=el('bandWidth').value, mode=el('bandReading').value;
+  const sample=DATA.bands[[mode,h,width].join('/')], [n,q]=sample.counts[inspect];
+  const both=(a,b)=>a.toLocaleString('en-US')+' of '+b.toLocaleString('en-US');
+  el('dayCount').textContent=both(n,sample.all);
+  el('dayFree').textContent='Selections that include month '+inspect;
+  el('dayGroup').textContent=both(q,sample.regular);
+  el('dayShape').textContent='Regular selections that include month '+inspect;
+  el('dayRead').textContent=mode==='raw'?'Guthe leaves a sign or coefficient uncertain at months 35, 41, 106 and 111.':
+    mode==='bridge'?'The neighboring columns supply 8 Caban at month 106 and 13 Chicchan at month 111. Months 35 and 41 remain open.':
+    'The full edit also replaces 6 Cib with 6 Cimi at month 65.';
+  const spread=+(6438-37*Number(h)).toFixed(5);
+  el('separation').textContent=spread+' days of spread';
+  el('arcExplain').textContent=(spread>Number(width)?'Too far apart by ':'Within the window by ')+
+     +Math.abs(spread-Number(width)).toFixed(5)+' days. The calculation uses 6,438 − 37 × '+h+'.';
+  el('acceptance').textContent=sample.admits+' of 55 assignments fit';
+  el('pairExplain').textContent=mode==='raw'?'Six assignments have an incomplete day label and are counted as possible.':
+    sample.admits===0?'Every assignment exceeds the chosen width. The conclusion requires a single template and the reconstructed lunations.':
+    sample.admits===3&&width==='24.55'?'Each of the three solutions requires three 358-month steps.':
+    'Changing the width or rounding the spacing changes which assignments are possible.';
+}
+function settings(){
+  return {base:DATA.bases[el('year').value],goal:new Set(DATA.targets[el('target').value]),
+    extra:{retain:405,through18:18,replace:0}[el('lifetime').value]};
+}
+function issuers(model,a,from,to,extra,positions){
+  const steps=DATA.rules[model], cycle=steps.reduce((x,y)=>x+y,0);
+  const out = new Map();
+  for(let start=a+cycle*Math.floor((from-a-405)/cycle);start<to;){
+    for(const step of steps) {
+      for(const m of positions) {
+        const k=start+m;
+        if(k<from||k>to||m>step+extra) continue;
+        if(!out.has(k)) out.set(k,[]);
+        out.get(k).push(m);
+      }
+      start+=step;
+    }
+  }
+  return out;
+}
+function score(model,positions,opts) {
+  const warnings = new Set(issuers(model,opts.base,low,high,opts.extra,positions).keys());
+  const hits=new Set([...opts.goal].filter(k=>warnings.has(k)));
+  return {model,warnings,hits,n:opts.goal.size};
+}
+
+const fixed=['223','358','405'];
+const models=[...fixed,'M1','M2','M3','M4','M5'];
+function scoreRow(s, panel='model'){
+  const h=s.hits.size, n=s.warnings.size;
+  return '<tr data-'+panel+'="'+s.model+'"><th scope="row">'+s.model+'</th><td><div class="meter"><b aria-hidden="true"><i style="width:'+(h*100/s.n)+'%"></i></b><span>'+h+'</span></div></td>'+
+    '<td>'+(s.n-h)+'</td><td>'+n+'</td><td>'+(n-h)+'</td><td>'+(100*h/n).toFixed(2)+'</td></tr>';
+}
+function cases(opts){
+  el('caseHead').textContent='Start in '+el('year').value+' · '+el('lifetime').selectedOptions[0].textContent;
+  el('casesBody').innerHTML=DATA.cases.map(k=>'<tr><th scope="row">'+fmt(DATA.dates[k])+'</th>'+
+    fixed.map(j=>{
+      const source=issuers(j,opts.base,k,k,opts.extra,all).get(k)||[];
+      return '<td>'+(source.length?source.sort((a,b)=>a-b).map(m=>
+         '<span class="position'+(included.has(m)?' on':'')+'" aria-label="Month '+m+
+         (included.has(m)?' included':' excluded')+'">'+m+'</span>').join(''):'—')+'</td>';
+    }).join('')+'</tr>').join('');
+}
+function detail(){
+  const model=el('detail').value, opts=settings();
+  const now=score(model,included,opts), prior=score(model,reference,opts);
+  const add=diff(now.hits,prior.hits), drop=diff(prior.hits,now.hits);
+  const extra=diff(now.warnings,prior.warnings), lost=diff(prior.warnings,now.warnings);
+  el('delta').textContent=extra.length||lost.length ?
+    plural(extra.length,'warning month')+' added, '+lost.length+' removed. Matches gained '+add.length+' · lost '+drop.length+'.':
+    'The warning months match the reference schedule. The same solar eclipses are covered.';
+  function dates(ks,title) {
+    return ks.length?'<p><strong>'+title+'</strong></p>'+ks.map(k=>'<span>'+fmt(DATA.dates[k])+'</span>').join(''):'';
+  }
+  el('changed').innerHTML=dates(add,'New matches')+dates(drop,'Lost matches');
+  const retain=el('lifetime').value==='retain';
+  el('aliasTitle').textContent=model==='405'?'No overlap at 405':retain?'One month, two issuers':'The overlap ends early';
+  const rhs=model==='223'?246:381;
+  el('equation').textContent=model==='405'?'405 + 23 = 428':model==='223'?'223 + 23 = 246':'358 + 23 = 381';
+  el('explain').textContent=model==='405'?'A 405-month restart leaves no overlap. A new month 23 falls after the older table ends.':
+    !retain?'The older table ends too early to issue the later position after this step. Month 23 can still be used in the new table.':
+    model.startsWith('M')?'In four of five steps, 23 shares an alert with 381. After a short step, its partner is 246.':
+    'Month 23 in a new table and month '+rhs+' in the older one refer to the same lunation. Including both costs the same as choosing either alone.';
+  el('demo').textContent='Compare 23 and '+rhs+' together';
+  el('demo').hidden=!retain||model==='405'||model.startsWith('M');
+}
+function render(){
+  const opts=settings();
+  for(const b of el('switches').children){
+    const on=included.has(+b.dataset.m);
+    b.setAttribute('aria-pressed',String(on));
+    b.querySelector('span').textContent=on?'✓':'+';
+  }
+  el('count').textContent=included.size+' of 69 active';
+  const removed=diff(reference,included);
+  el('notes').textContent=(removed.length?'Omitted reference months include '+list(removed)+'. ':'The 55 reference months remain active. ')+
+    'The gold underline marks the column being inspected above.';
+  const key=el('target').value;
+  const hint=key==='world'?'The NASA catalog includes solar eclipses anywhere on Earth.':
+    key.startsWith('region')?'Somewhere in 14–21° N, 86–94° W with S5 ±300 s and the Sun at or above 0°. The location and rotation can vary by event.':
+    'At Chichén Itzá, Uxmal, Tulum or Cozumel with S5 rotation and the Sun at or above 3°.';
+  el('targetNote').textContent=opts.goal.size+' solar eclipses qualify. '+hint+(key.includes('25')||key.includes('50')?' Percentages refer to solar disk area.':'');
+  lastScores=models.map(j=>score(j,included,opts));
+  el('fixed').innerHTML=lastScores.slice(0,3).map(s=>scoreRow(s)).join('');
+  el('mixed').innerHTML=lastScores.slice(3).map(s=>scoreRow(s)).join('');
+  detail();
+  cases(opts);
+  showCopan();
+}
+function updatePreset() {
+  el('preset').value=Object.keys(DATA.sets).find(t=>{
+    const s=DATA.sets[t];return s.length===included.size && s.every(m=>included.has(m));
+  })||'custom';
+}
+function move(d) {
+  const idx=(C.indexOf(inspect)+d+C.length)%C.length;
+  read(C[idx]);
+}
+function toggle(m) {
+  if(included.has(m)) included.delete(m);else included.add(m);
+  updatePreset();read(m);render();
+}
+function reset() {
+  loadShort('55');
+  el('cpOrigin').value=DATA.copan.first;el('cpKind').value='lunar';el('cpOffset').value='0';
+  el('year').value='1116';el('target').value='north';el('lifetime').value='retain';
+  el('bandReading').value='bridge';el('bandWidth').value='23.55';el('bandH').value='173.30906';
+  el('detail').value='358';included=new Set(reference);updatePreset();read(23);render();
+}
+function saveCsv() {
+  const header='start,target,lifetime,months,model,events,warnings,hits,missed,unmatched,hits_per_100';
+  const rows=lastScores.map(s=>[el('year').value,el('target').value,el('lifetime').value,
+    '"'+[...included].sort((a,b)=>a-b).join(' ')+'"',s.model,s.n,s.warnings.size,s.hits.size,
+    s.n-s.hits.size,s.warnings.size-s.hits.size,(100*s.hits.size/s.warnings.size).toFixed(5)].join(','));
+  const url=URL.createObjectURL(new Blob([[header,...rows,''].join('\n')],{type:'text/csv'}));
+  const a=document.createElement('a');a.href=url;a.download='the-maya-sky-1151-1500.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+for(const m of C){
+  const opt=new Option('m'+m+' · D'+DATA.card[m].page,m);
+  el('focus').add(opt);
+  el('bandMonth').add(new Option('Month '+m,m));
+  const btn=document.createElement('button');
+  btn.setAttribute('aria-label','Include month '+m);btn.dataset.m=m;
+  btn.innerHTML='<span aria-hidden="true"></span>'+m;
+  btn.addEventListener('click',()=>toggle(m));
+  el('switches').append(btn);
+}
+el('bandMonth').onchange=()=>read(+el('bandMonth').value);
+for(const id of ['bandReading','bandH','bandWidth']) el(id).onchange=showBands;
+for(const btn of document.querySelectorAll('[data-test]')) btn.onclick=()=>{
+  included=new Set(DATA.sets[btn.dataset.test]);updatePreset();render();
+  el('preset').focus({preventScroll:true});el('compare').scrollIntoView();
+};
+el('focus').onchange=()=>read(+el('focus').value);
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);
+el('preset').onchange=()=>{included=new Set(DATA.sets[el('preset').value]);render();};
+for(const k of ['year','target','lifetime']) el(k).onchange=render;
+el('detail').onchange=detail;el('reset').onclick=reset;el('csv').onclick=saveCsv;
+el('demo').onclick=()=>{
+  included=new Set([...reference,23,el('detail').value==='223'?246:381]);updatePreset();read(23);render();
+};
+el('showmixed').onclick=()=>{
+  const on=el('mixed').hidden;
+  el('mixed').hidden=!on;el('mixednote').hidden=!on;
+  el('showmixed').setAttribute('aria-expanded',String(on));
+  el('showmixed').textContent=on?'Hide five mixed phases':'Show five mixed phases';
+};
+
+const cp = DATA.copan;
+function cpForecast(a, type, sel) {
+  const [start,end]=cp.windows[type];
+  return fixed.map(model=>{
+    const warnings=issuers(model,a,start,end,405,sel);
+    const hits=new Set(cp[type].filter(k=>warnings.has(k)));
+    return {model,hits,warnings,n:cp[type].length};
+  });
+}
+function showCopan(){
+  const a=+el('cpOrigin').value, type=el('cpKind').value, offset=+el('cpOffset').value;
+  const [k,date,linked,other]=cp.starts.find(s=>s[0]===a);
+  const scores=cpForecast(a+offset,type,included);
+  el('cpRows').innerHTML=scores.map(s=>scoreRow(s,'copan')).join('');
+  const perfect=scores.filter(s=>s.hits.size===s.n);
+  const special=(a===cp.first && !offset && type==='lunar');
+  const kind=type==='endpoints'?'printed group endpoints':type==='solar'?'solar opportunities':'lunar opportunities';
+  const span=type.includes('-')?type.replace(/^0/,'').replace('-','–'):'Jan 601 to May 802';
+  el('cpNote').textContent=cp[type].length+' '+kind+' at Copán · '+included.size+
+    ' active positions · '+fmt(date)+(offset===0?'':offset===1?' plus one month':' minus one month')+
+    ' · '+span+(type==='endpoints'?'. The printed sample is incomplete. Unmatched warnings cannot be classified as false alarms.':'');
+  // Count matches for all earlier lunar origins using residues, independently of the issuer lists.
+  const totals=[223,358].map(step=>{
+    const counts=Array(step).fill(0);
+    for(const goal of cp[type]) counts[(goal%step+step)%step]++;
+    const residues=[...new Set([...included].map(m=>m%step))];
+    return cp.starts.map(([start])=>residues.reduce((n,m)=>n+counts[((start+offset+m)%step+step)%step],0));
+  });
+  const greater=totals[0].filter((n,i)=>n>totals[1][i]).length;
+  const less=totals[0].filter((n,i)=>n<totals[1][i]).length;
+  const tie=cp.starts.length-greater-less;
+  el('cpCompare').textContent='Across all 250 lunar starts with these settings, 223 has more hits at '+
+    greater+' starts and 358 at '+less+'. They tie at '+tie+'.';
+  show503();
+  const matches=[linked,other].filter(Boolean).join(' ').split(' ').filter(Boolean).map(Number).sort((x,y)=>x-y);
+  el('cpEarly').textContent='From '+fmt(date)+', before any shift, '+
+    (matches.length?'local lunar eclipses fall at '+plural(matches.length,'connecting position')+' ('+list(matches)+').':'none of the fourteen positions has a local lunar match.');
+  el('cpCase').textContent=special?
+    'The total lunar eclipse at month 23 stays below the horizon at Copán in all five samples. '+(
+      included.has(65)?'Month 65 covers 29 May 793 under 223.':'Month 65 is the only available position for 29 May 793 under 223.'):
+    perfect.length?'Full coverage for this start is possible with '+list(perfect.map(s=>s.model))+'. A match by month leaves the calendar day untested.':
+    'The early comparison always uses lunar eclipses. Changing the target or shifting the start affects the later test only.';
+}
+function show503(){
+  const pick=['base55','band5','band6'].find(t=>included.size===DATA.sets[t].length && DATA.sets[t].every(m=>included.has(m)));
+  const tag=pick||'band5';
+  const label={base55:'Reference 55',band5:'Swap five',band6:'Swap six'}[tag];
+  const sel=new Set(DATA.sets[tag]), seen=new Set(cp.case503);
+  const heads=[...sel].filter(m=>!sel.has(m<=6?m+399:m-6));
+  const covered=cp.case503.filter(m=>sel.has(m)).length;
+  const matched=heads.filter(m=>seen.has(m)).length;
+  el('cp503note').textContent=(pick?'':'Separate example · ')+label+' · '+covered+' of 36 eclipses covered · '+matched+' of 9 group starts occupied';
+  el('cp503heads').innerHTML=heads.map(m=>'<span class="'+(seen.has(m)?'found':'absent')+'">'+m+
+    '<span class="sr">'+(seen.has(m)?' matched':' missed')+'</span></span>').join('');
+  el('cp503test').textContent=({base55:'The reference misses 23, 158, 246, 293 and 381. It passes the joint test twice later, in 1186 and 1240.',
+    band5:'This is the only one of the three readings to pass both tests in 503. It never passes both in the later comparison.',
+    band6:'The first month of the third group moves to 111. No local umbral eclipse qualifies there. This reading has no joint match in the later comparison.'})[tag];
+  for(const b of document.querySelectorAll('[data-503]')) b.setAttribute('aria-pressed',String(b.getAttribute('data-503')===tag));
+}
+for(const b of document.querySelectorAll('[data-503]')) b.onclick=()=>{
+  el('cpOrigin').value=cp.first+2500;el('cpKind').value='lunar';el('cpOffset').value='0';
+  included=new Set(DATA.sets[b.getAttribute('data-503')]);updatePreset();read(23);render();
+};
+for(const [k,d] of cp.starts) el('cpOrigin').add(new Option(fmt(d),k));
+for(const id of ['cpOrigin','cpKind','cpOffset']) el(id).onchange=showCopan;
+for(const btn of document.querySelectorAll('[data-epoch]')) btn.onclick=()=>{
+  el('cpOrigin').value=cp.first+(+btn.dataset.epoch);showCopan();
+};
+el('cpBase').onclick=()=>{included=new Set(reference);updatePreset();render();};
+el('cp65').onclick=()=>{included=new Set([...reference,65]);updatePreset();read(65);render();};
+const missingAllowed=new Set([35,41,106,111]);
+const phaseOrder=[17,23,111,152,158,246,287,293,381,65,71,200,206,335];
+function offsetForDay(m,mode,spacing){
+  const w=DATA.dayOffsets[mode][m];
+  if(!w) return null;
+  const cycle=26000000, val=w[1]*100000-w[0]*spacing;
+  return ((val%cycle+cycle+cycle/2)%cycle)-cycle/2;
+}
+function chosenAt(mode,spacing,width,mid,free){
+  const selected=new Set();
+  for(const m of all){
+    const x=offsetForDay(m,mode,spacing);
+    if(x===null?free.has(m):2*Math.abs(x-mid)<=width) selected.add(m);
+  }
+  return selected;
+}
+function phaseControls(){
+  const mode=el('bandReading').value, d=DATA.dayOffsets[mode];
+  const w=Math.round(+el('bandWidth').value*100000)/2;
+  el('center').min=-w;el('center').max=w;
+  const missing=all.filter(m=>!d[m]);
+  el('freeDays').hidden=missing.length===0;
+  el('freeButtons').replaceChildren();
+  for(const m of missing){
+    const label=document.createElement('label'), box=document.createElement('input');
+    box.type='checkbox';box.checked=missingAllowed.has(m);box.value=m;
+    box.onchange=()=>{if(box.checked)missingAllowed.add(m);else missingAllowed.delete(m);drawPhase();};
+    label.append(box,' '+m);el('freeButtons').append(label);
+  }
+  drawPhase();
+}
+function drawPhase(){
+  const mode=el('bandReading').value,mid=+el('center').value;
+  const h=Math.round(+el('bandH').value*100000), w=Math.round(+el('bandWidth').value*100000);
+  const chosen=chosenAt(mode,h,w,mid,missingAllowed);
+  const label=(mid>0?'+':'')+(mid/100000).toFixed(5);
+  el('centerValue').textContent=label;
+  el('center').setAttribute('aria-valuetext',label+' days');
+  const n=C.filter(m=>chosen.has(m)).length;
+  el('phaseTitle').textContent=chosen.size+' active positions including '+plural(n,'connector');
+  el('phaseMonths').innerHTML=phaseOrder.map(m=>'<span class="'+(chosen.has(m)?'included':'')+
+    '" aria-label="Month '+m+(chosen.has(m)?' active':' inactive')+'">'+m+'</span>').join('');
+  const span=Math.abs(offsetForDay(23,mode,h)-offsetForDay(65,mode,h))/100000;
+  el('phaseTest').textContent='For months 23 and 65, the closest shared span is '+span.toFixed(5)+
+    ' days using '+(mode==='edited'?'6 Cimi':'6 Cib')+' at 65. '+(span>w/100000?'They cannot fit together.':'The width permits this pair.');
+  const opts={base:DATA.bases[el('phaseYear').value],goal:new Set(DATA.targets.north),extra:405};
+  el('phaseRows').innerHTML=fixed.map(model=>{
+    const s=score(model,chosen,opts), hits=s.hits.size, alerts=s.warnings.size;
+    return '<tr><th scope="row">'+model+'</th><td>'+hits+'</td><td>'+alerts+'</td><td>'+(100*hits/alerts).toFixed(2)+'</td></tr>';
+  }).join('');
+  return chosen;
+}
+function loadShort(label){
+  el('bandReading').value='bridge';el('bandWidth').value='23.55';el('bandH').value='173.30906';
+  el('phaseYear').value=label==='45'?'1116':'1083';
+  missingAllowed.clear();
+  for(const m of [35,41,106,111]) if(label!=='45'||m!==35) missingAllowed.add(m);
+  el('center').value=({55:-267000,50:-635000,45:605000})[label];
+  showBands();
+}
+for(const b of document.querySelectorAll('[data-short]')) b.onclick=()=>loadShort(b.dataset.short);
+el('center').oninput=drawPhase;
+el('phaseYear').onchange=drawPhase;
+el('applyPhase').onclick=()=>{
+  included=drawPhase();el('year').value=el('phaseYear').value;
+  el('target').value='north';el('lifetime').value='retain';updatePreset();render();
+  el('preset').focus({preventScroll:true});el('compare').scrollIntoView();
+};
+
+reset();
+</script>
+</body>
+</html>

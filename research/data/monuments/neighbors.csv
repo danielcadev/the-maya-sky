@@ -1,0 +1,5 @@
+id,vm_record,monument,lc,age_trial,c_trial,A_days,variant,status
+A,47,Stela A,9.14.19.8.0,15,6,29,s,Independent older check. Manual part 1 pp. 85–86 and Teeple entry 73 and Linden Table 3.
+T1,51,Temple 11 panel 1,9.14.15.0.0,10,5,30,s,Date and age restored. Also test age 5. Earlier date on a later monument.
+S12,48,Stela 12,9.15.0.4.0,3,3,30,s,Restored date and C coefficient. Treat unknown C separately.
+T3,53,Temple 11 panel 3,9.17.2.12.16,0,6,29,,Possible C and A. Age absent. Test all integer ages 0–29 including 29 as a boundary convention. Lunar identification disputed.

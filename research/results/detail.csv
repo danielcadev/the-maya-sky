@@ -1,0 +1,1105 @@
+base,rule,month,column,class,days,nasa_date,sites,outcome
+1043-06-09,geometry,6,1,I,177,1043-12-04,,unmatched
+1043-06-09,geometry,12,2,I,354,1044-05-29,,unmatched
+1043-06-09,geometry,17,3,C,502,,,unmatched
+1043-06-09,geometry,23,4,C,679,1045-04-19,,unmatched
+1043-06-09,geometry,29,5,I,856,1045-10-13,,unmatched
+1043-06-09,geometry,35,6,I,1033,1046-04-09,,unmatched
+1043-06-09,geometry,41,7,I,1211,1046-10-02,,unmatched
+1043-06-09,geometry,47,8,I,1388,1047-03-29,,unmatched
+1043-06-09,geometry,53,9,I,1565,1047-09-22,,unmatched
+1043-06-09,geometry,59,10,I,1742,1048-03-17,,unmatched
+1043-06-09,geometry,65,11,C,1919,1048-09-10,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,71,12,C,2096,1049-03-06,,unmatched
+1043-06-09,geometry,76,13,I,2244,1049-08-01,,unmatched
+1043-06-09,geometry,82,14,I,2422,1050-01-25,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,88,15,I,2599,1050-07-21,,unmatched
+1043-06-09,geometry,94,16,I,2776,1051-01-15,,unmatched
+1043-06-09,geometry,100,17,I,2953,1051-07-10,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,106,18,I,3130,1052-01-04,,unmatched
+1043-06-09,geometry,111,19,C,3278,1052-05-30,,unmatched
+1043-06-09,geometry,117,20,I,3455,1052-11-24,,unmatched
+1043-06-09,geometry,123,21,I,3632,1053-05-20,,unmatched
+1043-06-09,geometry,129,22,I,3809,1053-11-13,,unmatched
+1043-06-09,geometry,135,23,I,3987,1054-05-10,,unmatched
+1043-06-09,geometry,141,24,I,4164,1054-11-02,,unmatched
+1043-06-09,geometry,147,25,I,4341,1055-04-29,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,152,26,C,4489,,,unmatched
+1043-06-09,geometry,158,27,C,4666,1056-03-19,,unmatched
+1043-06-09,geometry,164,28,I,4843,1056-09-12,,unmatched
+1043-06-09,geometry,170,29,I,5021,1057-03-08,,unmatched
+1043-06-09,geometry,176,30,I,5198,1057-09-01,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,182,31,I,5375,1058-02-25,,unmatched
+1043-06-09,geometry,188,32,I,5552,1058-08-22,,unmatched
+1043-06-09,geometry,194,33,I,5729,1059-02-15,,unmatched
+1043-06-09,geometry,200,34,C,5906,1059-08-11,,unmatched
+1043-06-09,geometry,206,35,C,6083,1060-02-04,,unmatched
+1043-06-09,geometry,211,36,I,6231,1060-06-30,,unmatched
+1043-06-09,geometry,217,37,I,6409,1060-12-25,,unmatched
+1043-06-09,geometry,223,38,I,6586,1061-06-20,,unmatched
+1043-06-09,geometry,229,39,I,6763,1061-12-14,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,235,40,I,6940,1062-06-09,,unmatched
+1043-06-09,geometry,241,41,I,7117,1062-12-03,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,246,42,C,7265,1063-05-01,,unmatched
+1043-06-09,geometry,252,43,I,7442,1063-10-24,,unmatched
+1043-06-09,geometry,258,44,I,7619,1064-04-19,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,264,45,I,7796,1064-10-13,,unmatched
+1043-06-09,geometry,270,46,I,7973,1065-04-08,,unmatched
+1043-06-09,geometry,276,47,I,8150,1065-10-02,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,282,48,I,8327,1066-03-28,,unmatched
+1043-06-09,geometry,287,49,C,8475,,,unmatched
+1043-06-09,geometry,293,50,C,8652,1067-02-16,,unmatched
+1043-06-09,geometry,299,51,I,8829,1067-08-12,,unmatched
+1043-06-09,geometry,305,52,I,9007,1068-02-06,,unmatched
+1043-06-09,geometry,311,53,I,9184,1068-07-31,,unmatched
+1043-06-09,geometry,317,54,I,9361,1069-01-25,,unmatched
+1043-06-09,geometry,323,55,I,9538,1069-07-21,,unmatched
+1043-06-09,geometry,329,56,I,9715,1070-01-15,,unmatched
+1043-06-09,geometry,335,57,C,9892,1070-07-10,,unmatched
+1043-06-09,geometry,340,58,I,10040,1070-12-05,,unmatched
+1043-06-09,geometry,346,59,I,10217,1071-05-31,,unmatched
+1043-06-09,geometry,352,60,I,10395,1071-11-24,,unmatched
+1043-06-09,geometry,358,61,I,10572,1072-05-20,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,geometry,364,62,I,10749,1072-11-12,,unmatched
+1043-06-09,geometry,370,63,I,10926,1073-05-09,,unmatched
+1043-06-09,geometry,376,64,I,11103,1073-11-02,,unmatched
+1043-06-09,geometry,381,65,C,11251,1074-03-30,,unmatched
+1043-06-09,geometry,387,66,I,11428,1074-09-23,,unmatched
+1043-06-09,geometry,393,67,I,11605,1075-03-19,,unmatched
+1043-06-09,geometry,399,68,I,11782,1075-09-13,,unmatched
+1043-06-09,geometry,405,69,I,11959,1076-03-07,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,6,1,I,177,1076-09-01,,unmatched
+1076-03-07,geometry,12,2,I,354,1077-02-25,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,17,3,C,502,,,unmatched
+1076-03-07,geometry,23,4,C,679,1078-01-16,,unmatched
+1076-03-07,geometry,29,5,I,856,1078-07-12,,unmatched
+1076-03-07,geometry,35,6,I,1033,1079-01-06,,unmatched
+1076-03-07,geometry,41,7,I,1211,1079-07-01,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,47,8,I,1388,1079-12-26,,unmatched
+1076-03-07,geometry,53,9,I,1565,1080-06-20,,unmatched
+1076-03-07,geometry,59,10,I,1742,1080-12-14,,unmatched
+1076-03-07,geometry,65,11,C,1919,1081-06-09,,unmatched
+1076-03-07,geometry,71,12,C,2096,1081-12-03,,unmatched
+1076-03-07,geometry,76,13,I,2244,1082-04-30,,unmatched
+1076-03-07,geometry,82,14,I,2422,1082-10-24,,unmatched
+1076-03-07,geometry,88,15,I,2599,1083-04-19,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,94,16,I,2776,1083-10-14,,unmatched
+1076-03-07,geometry,100,17,I,2953,1084-04-07,,unmatched
+1076-03-07,geometry,106,18,I,3130,1084-10-02,,unmatched
+1076-03-07,geometry,111,19,C,3278,1085-02-26,,unmatched
+1076-03-07,geometry,117,20,I,3455,1085-08-23,,unmatched
+1076-03-07,geometry,123,21,I,3632,1086-02-16,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,129,22,I,3809,1086-08-12,,unmatched
+1076-03-07,geometry,135,23,I,3987,1087-02-06,,unmatched
+1076-03-07,geometry,141,24,I,4164,1087-08-01,,unmatched
+1076-03-07,geometry,147,25,I,4341,1088-01-26,,unmatched
+1076-03-07,geometry,152,26,C,4489,,,unmatched
+1076-03-07,geometry,158,27,C,4666,1088-12-15,,unmatched
+1076-03-07,geometry,164,28,I,4843,1089-06-11,,unmatched
+1076-03-07,geometry,170,29,I,5021,1089-12-04,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,176,30,I,5198,1090-05-31,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,182,31,I,5375,1090-11-24,,unmatched
+1076-03-07,geometry,188,32,I,5552,1091-05-21,,unmatched
+1076-03-07,geometry,194,33,I,5729,1091-11-13,,unmatched
+1076-03-07,geometry,200,34,C,5906,1092-05-09,,unmatched
+1076-03-07,geometry,206,35,C,6083,1092-11-02,,unmatched
+1076-03-07,geometry,211,36,I,6231,1093-03-29,,unmatched
+1076-03-07,geometry,217,37,I,6409,1093-09-23,,unmatched
+1076-03-07,geometry,223,38,I,6586,1094-03-19,,unmatched
+1076-03-07,geometry,229,39,I,6763,1094-09-12,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,235,40,I,6940,1095-03-08,,unmatched
+1076-03-07,geometry,241,41,I,7117,1095-09-01,,unmatched
+1076-03-07,geometry,246,42,C,7265,1096-01-28,,unmatched
+1076-03-07,geometry,252,43,I,7442,1096-07-22,,unmatched
+1076-03-07,geometry,258,44,I,7619,1097-01-16,,unmatched
+1076-03-07,geometry,264,45,I,7796,1097-07-11,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,270,46,I,7973,1098-01-05,,unmatched
+1076-03-07,geometry,276,47,I,8150,1098-07-01,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,282,48,I,8327,1098-12-25,,unmatched
+1076-03-07,geometry,287,49,C,8475,1099-05-22,,unmatched
+1076-03-07,geometry,293,50,C,8652,1099-11-15,,unmatched
+1076-03-07,geometry,299,51,I,8829,1100-05-11,,unmatched
+1076-03-07,geometry,305,52,I,9007,1100-11-03,,unmatched
+1076-03-07,geometry,311,53,I,9184,1101-04-30,,unmatched
+1076-03-07,geometry,317,54,I,9361,1101-10-24,,unmatched
+1076-03-07,geometry,323,55,I,9538,1102-04-19,,unmatched
+1076-03-07,geometry,329,56,I,9715,1102-10-13,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,335,57,C,9892,1103-04-08,,unmatched
+1076-03-07,geometry,340,58,I,10040,1103-09-03,,unmatched
+1076-03-07,geometry,346,59,I,10217,1104-02-27,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,352,60,I,10395,1104-08-22,,unmatched
+1076-03-07,geometry,358,61,I,10572,1105-02-16,,unmatched
+1076-03-07,geometry,364,62,I,10749,1105-08-11,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,geometry,370,63,I,10926,1106-02-05,,unmatched
+1076-03-07,geometry,376,64,I,11103,1106-08-01,,unmatched
+1076-03-07,geometry,381,65,C,11251,1106-12-27,,unmatched
+1076-03-07,geometry,387,66,I,11428,1107-06-22,,unmatched
+1076-03-07,geometry,393,67,I,11605,1107-12-16,,unmatched
+1076-03-07,geometry,399,68,I,11782,1108-06-11,,unmatched
+1076-03-07,geometry,405,69,I,11959,1108-12-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,6,1,I,177,1083-10-14,,unmatched
+1083-04-19,geometry,12,2,I,354,1084-04-07,,unmatched
+1083-04-19,geometry,17,3,C,502,,,unmatched
+1083-04-19,geometry,23,4,C,679,1085-02-26,,unmatched
+1083-04-19,geometry,29,5,I,856,1085-08-23,,unmatched
+1083-04-19,geometry,35,6,I,1033,1086-02-16,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,41,7,I,1211,1086-08-12,,unmatched
+1083-04-19,geometry,47,8,I,1388,1087-02-06,,unmatched
+1083-04-19,geometry,53,9,I,1565,1087-08-01,,unmatched
+1083-04-19,geometry,59,10,I,1742,1088-01-26,,unmatched
+1083-04-19,geometry,65,11,C,1919,1088-07-20,,unmatched
+1083-04-19,geometry,71,12,C,2096,,,unmatched
+1083-04-19,geometry,76,13,I,2244,1089-06-11,,unmatched
+1083-04-19,geometry,82,14,I,2422,1089-12-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,88,15,I,2599,1090-05-31,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,94,16,I,2776,1090-11-24,,unmatched
+1083-04-19,geometry,100,17,I,2953,1091-05-21,,unmatched
+1083-04-19,geometry,106,18,I,3130,1091-11-13,,unmatched
+1083-04-19,geometry,111,19,C,3278,1092-04-09,,unmatched
+1083-04-19,geometry,117,20,I,3455,1092-10-04,,unmatched
+1083-04-19,geometry,123,21,I,3632,1093-03-29,,unmatched
+1083-04-19,geometry,129,22,I,3809,1093-09-23,,unmatched
+1083-04-19,geometry,135,23,I,3987,1094-03-19,,unmatched
+1083-04-19,geometry,141,24,I,4164,1094-09-12,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,147,25,I,4341,1095-03-08,,unmatched
+1083-04-19,geometry,152,26,C,4489,,,unmatched
+1083-04-19,geometry,158,27,C,4666,1096-01-28,,unmatched
+1083-04-19,geometry,164,28,I,4843,1096-07-22,,unmatched
+1083-04-19,geometry,170,29,I,5021,1097-01-16,,unmatched
+1083-04-19,geometry,176,30,I,5198,1097-07-11,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,182,31,I,5375,1098-01-05,,unmatched
+1083-04-19,geometry,188,32,I,5552,1098-07-01,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,194,33,I,5729,1098-12-25,,unmatched
+1083-04-19,geometry,200,34,C,5906,1099-06-21,,unmatched
+1083-04-19,geometry,206,35,C,6083,1099-12-14,,unmatched
+1083-04-19,geometry,211,36,I,6231,1100-05-11,,unmatched
+1083-04-19,geometry,217,37,I,6409,1100-11-03,,unmatched
+1083-04-19,geometry,223,38,I,6586,1101-04-30,,unmatched
+1083-04-19,geometry,229,39,I,6763,1101-10-24,,unmatched
+1083-04-19,geometry,235,40,I,6940,1102-04-19,,unmatched
+1083-04-19,geometry,241,41,I,7117,1102-10-13,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,246,42,C,7265,1103-03-10,,unmatched
+1083-04-19,geometry,252,43,I,7442,1103-09-03,,unmatched
+1083-04-19,geometry,258,44,I,7619,1104-02-27,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,264,45,I,7796,1104-08-22,,unmatched
+1083-04-19,geometry,270,46,I,7973,1105-02-16,,unmatched
+1083-04-19,geometry,276,47,I,8150,1105-08-11,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,282,48,I,8327,1106-02-05,,unmatched
+1083-04-19,geometry,287,49,C,8475,,,unmatched
+1083-04-19,geometry,293,50,C,8652,1106-12-27,,unmatched
+1083-04-19,geometry,299,51,I,8829,1107-06-22,,unmatched
+1083-04-19,geometry,305,52,I,9007,1107-12-16,,unmatched
+1083-04-19,geometry,311,53,I,9184,1108-06-11,,unmatched
+1083-04-19,geometry,317,54,I,9361,1108-12-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,323,55,I,9538,1109-05-31,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,329,56,I,9715,1109-11-24,,unmatched
+1083-04-19,geometry,335,57,C,9892,1110-05-20,,unmatched
+1083-04-19,geometry,340,58,I,10040,1110-10-15,,unmatched
+1083-04-19,geometry,346,59,I,10217,1111-04-10,,unmatched
+1083-04-19,geometry,352,60,I,10395,1111-10-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,geometry,358,61,I,10572,1112-03-29,,unmatched
+1083-04-19,geometry,364,62,I,10749,1112-09-22,,unmatched
+1083-04-19,geometry,370,63,I,10926,1113-03-19,,unmatched
+1083-04-19,geometry,376,64,I,11103,1113-09-11,,unmatched
+1083-04-19,geometry,381,65,C,11251,1114-02-07,,unmatched
+1083-04-19,geometry,387,66,I,11428,1114-08-02,,unmatched
+1083-04-19,geometry,393,67,I,11605,1115-01-27,,unmatched
+1083-04-19,geometry,399,68,I,11782,1115-07-23,,unmatched
+1083-04-19,geometry,405,69,I,11959,1116-01-16,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,6,1,I,177,1116-07-11,,unmatched
+1116-01-16,geometry,12,2,I,354,1117-01-04,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,17,3,C,502,,,unmatched
+1116-01-16,geometry,23,4,C,679,1117-11-25,,unmatched
+1116-01-16,geometry,29,5,I,856,1118-05-22,,unmatched
+1116-01-16,geometry,35,6,I,1033,1118-11-15,,unmatched
+1116-01-16,geometry,41,7,I,1211,1119-05-11,,unmatched
+1116-01-16,geometry,47,8,I,1388,1119-11-04,,unmatched
+1116-01-16,geometry,53,9,I,1565,1120-04-29,,unmatched
+1116-01-16,geometry,59,10,I,1742,1120-10-24,,unmatched
+1116-01-16,geometry,65,11,C,1919,1121-04-18,,unmatched
+1116-01-16,geometry,71,12,C,2096,1121-10-13,,unmatched
+1116-01-16,geometry,76,13,I,2244,1122-03-10,,unmatched
+1116-01-16,geometry,82,14,I,2422,1122-09-02,,unmatched
+1116-01-16,geometry,88,15,I,2599,1123-02-27,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,94,16,I,2776,1123-08-22,,unmatched
+1116-01-16,geometry,100,17,I,2953,1124-02-17,,unmatched
+1116-01-16,geometry,106,18,I,3130,1124-08-11,,unmatched
+1116-01-16,geometry,111,19,C,3278,1125-01-06,,unmatched
+1116-01-16,geometry,117,20,I,3455,1125-07-02,,unmatched
+1116-01-16,geometry,123,21,I,3632,1125-12-26,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,129,22,I,3809,1126-06-22,,unmatched
+1116-01-16,geometry,135,23,I,3987,1126-12-15,,unmatched
+1116-01-16,geometry,141,24,I,4164,1127-06-11,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,147,25,I,4341,1127-12-05,,unmatched
+1116-01-16,geometry,152,26,C,4489,,,unmatched
+1116-01-16,geometry,158,27,C,4666,1128-10-25,,unmatched
+1116-01-16,geometry,164,28,I,4843,1129-04-20,,unmatched
+1116-01-16,geometry,170,29,I,5021,1129-10-15,,unmatched
+1116-01-16,geometry,176,30,I,5198,1130-04-09,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,182,31,I,5375,1130-10-04,,unmatched
+1116-01-16,geometry,188,32,I,5552,1131-03-30,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,194,33,I,5729,1131-09-23,,unmatched
+1116-01-16,geometry,200,34,C,5906,1132-03-19,,unmatched
+1116-01-16,geometry,206,35,C,6083,1132-09-11,,unmatched
+1116-01-16,geometry,211,36,I,6231,1133-02-07,,unmatched
+1116-01-16,geometry,217,37,I,6409,1133-08-02,,unmatched
+1116-01-16,geometry,223,38,I,6586,1134-01-27,,unmatched
+1116-01-16,geometry,229,39,I,6763,1134-07-23,,unmatched
+1116-01-16,geometry,235,40,I,6940,1135-01-16,,unmatched
+1116-01-16,geometry,241,41,I,7117,1135-07-12,,unmatched
+1116-01-16,geometry,246,42,C,7265,1135-12-06,,unmatched
+1116-01-16,geometry,252,43,I,7442,1136-06-01,,unmatched
+1116-01-16,geometry,258,44,I,7619,1136-11-25,,unmatched
+1116-01-16,geometry,264,45,I,7796,1137-05-21,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,270,46,I,7973,1137-11-15,,unmatched
+1116-01-16,geometry,276,47,I,8150,1138-05-10,,unmatched
+1116-01-16,geometry,282,48,I,8327,1138-11-04,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,287,49,C,8475,1139-03-31,,unmatched
+1116-01-16,geometry,293,50,C,8652,1139-09-25,,unmatched
+1116-01-16,geometry,299,51,I,8829,1140-03-20,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,305,52,I,9007,1140-09-13,,unmatched
+1116-01-16,geometry,311,53,I,9184,1141-03-10,,unmatched
+1116-01-16,geometry,317,54,I,9361,1141-09-02,,unmatched
+1116-01-16,geometry,323,55,I,9538,1142-02-27,,unmatched
+1116-01-16,geometry,329,56,I,9715,1142-08-22,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,335,57,C,9892,,,unmatched
+1116-01-16,geometry,340,58,I,10040,1143-07-14,,unmatched
+1116-01-16,geometry,346,59,I,10217,1144-01-06,,unmatched
+1116-01-16,geometry,352,60,I,10395,1144-07-02,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,geometry,358,61,I,10572,1144-12-26,,unmatched
+1116-01-16,geometry,364,62,I,10749,1145-06-22,,unmatched
+1116-01-16,geometry,370,63,I,10926,1145-12-15,,unmatched
+1116-01-16,geometry,376,64,I,11103,1146-06-11,,unmatched
+1116-01-16,geometry,381,65,C,11251,1146-11-06,,unmatched
+1116-01-16,geometry,387,66,I,11428,1147-05-01,,unmatched
+1116-01-16,geometry,393,67,I,11605,1147-10-26,,unmatched
+1116-01-16,geometry,399,68,I,11782,1148-04-20,,unmatched
+1116-01-16,geometry,405,69,I,11959,1148-10-14,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,area50,6,1,I,177,1043-12-04,,unmatched
+1043-06-09,area50,12,2,I,354,1044-05-29,,unmatched
+1043-06-09,area50,17,3,C,502,,,unmatched
+1043-06-09,area50,23,4,C,679,1045-04-19,,unmatched
+1043-06-09,area50,29,5,I,856,1045-10-13,,unmatched
+1043-06-09,area50,35,6,I,1033,1046-04-09,,unmatched
+1043-06-09,area50,41,7,I,1211,1046-10-02,,unmatched
+1043-06-09,area50,47,8,I,1388,1047-03-29,,unmatched
+1043-06-09,area50,53,9,I,1565,1047-09-22,,unmatched
+1043-06-09,area50,59,10,I,1742,1048-03-17,,unmatched
+1043-06-09,area50,65,11,C,1919,1048-09-10,,unmatched
+1043-06-09,area50,71,12,C,2096,1049-03-06,,unmatched
+1043-06-09,area50,76,13,I,2244,1049-08-01,,unmatched
+1043-06-09,area50,82,14,I,2422,1050-01-25,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,area50,88,15,I,2599,1050-07-21,,unmatched
+1043-06-09,area50,94,16,I,2776,1051-01-15,,unmatched
+1043-06-09,area50,100,17,I,2953,1051-07-10,,unmatched
+1043-06-09,area50,106,18,I,3130,1052-01-04,,unmatched
+1043-06-09,area50,111,19,C,3278,1052-05-30,,unmatched
+1043-06-09,area50,117,20,I,3455,1052-11-24,,unmatched
+1043-06-09,area50,123,21,I,3632,1053-05-20,,unmatched
+1043-06-09,area50,129,22,I,3809,1053-11-13,,unmatched
+1043-06-09,area50,135,23,I,3987,1054-05-10,,unmatched
+1043-06-09,area50,141,24,I,4164,1054-11-02,,unmatched
+1043-06-09,area50,147,25,I,4341,1055-04-29,,unmatched
+1043-06-09,area50,152,26,C,4489,,,unmatched
+1043-06-09,area50,158,27,C,4666,1056-03-19,,unmatched
+1043-06-09,area50,164,28,I,4843,1056-09-12,,unmatched
+1043-06-09,area50,170,29,I,5021,1057-03-08,,unmatched
+1043-06-09,area50,176,30,I,5198,1057-09-01,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,area50,182,31,I,5375,1058-02-25,,unmatched
+1043-06-09,area50,188,32,I,5552,1058-08-22,,unmatched
+1043-06-09,area50,194,33,I,5729,1059-02-15,,unmatched
+1043-06-09,area50,200,34,C,5906,1059-08-11,,unmatched
+1043-06-09,area50,206,35,C,6083,1060-02-04,,unmatched
+1043-06-09,area50,211,36,I,6231,1060-06-30,,unmatched
+1043-06-09,area50,217,37,I,6409,1060-12-25,,unmatched
+1043-06-09,area50,223,38,I,6586,1061-06-20,,unmatched
+1043-06-09,area50,229,39,I,6763,1061-12-14,,unmatched
+1043-06-09,area50,235,40,I,6940,1062-06-09,,unmatched
+1043-06-09,area50,241,41,I,7117,1062-12-03,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,area50,246,42,C,7265,1063-05-01,,unmatched
+1043-06-09,area50,252,43,I,7442,1063-10-24,,unmatched
+1043-06-09,area50,258,44,I,7619,1064-04-19,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,area50,264,45,I,7796,1064-10-13,,unmatched
+1043-06-09,area50,270,46,I,7973,1065-04-08,,unmatched
+1043-06-09,area50,276,47,I,8150,1065-10-02,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,area50,282,48,I,8327,1066-03-28,,unmatched
+1043-06-09,area50,287,49,C,8475,,,unmatched
+1043-06-09,area50,293,50,C,8652,1067-02-16,,unmatched
+1043-06-09,area50,299,51,I,8829,1067-08-12,,unmatched
+1043-06-09,area50,305,52,I,9007,1068-02-06,,unmatched
+1043-06-09,area50,311,53,I,9184,1068-07-31,,unmatched
+1043-06-09,area50,317,54,I,9361,1069-01-25,,unmatched
+1043-06-09,area50,323,55,I,9538,1069-07-21,,unmatched
+1043-06-09,area50,329,56,I,9715,1070-01-15,,unmatched
+1043-06-09,area50,335,57,C,9892,1070-07-10,,unmatched
+1043-06-09,area50,340,58,I,10040,1070-12-05,,unmatched
+1043-06-09,area50,346,59,I,10217,1071-05-31,,unmatched
+1043-06-09,area50,352,60,I,10395,1071-11-24,,unmatched
+1043-06-09,area50,358,61,I,10572,1072-05-20,,unmatched
+1043-06-09,area50,364,62,I,10749,1072-11-12,,unmatched
+1043-06-09,area50,370,63,I,10926,1073-05-09,,unmatched
+1043-06-09,area50,376,64,I,11103,1073-11-02,,unmatched
+1043-06-09,area50,381,65,C,11251,1074-03-30,,unmatched
+1043-06-09,area50,387,66,I,11428,1074-09-23,,unmatched
+1043-06-09,area50,393,67,I,11605,1075-03-19,,unmatched
+1043-06-09,area50,399,68,I,11782,1075-09-13,,unmatched
+1043-06-09,area50,405,69,I,11959,1076-03-07,,unmatched
+1076-03-07,area50,6,1,I,177,1076-09-01,,unmatched
+1076-03-07,area50,12,2,I,354,1077-02-25,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,area50,17,3,C,502,,,unmatched
+1076-03-07,area50,23,4,C,679,1078-01-16,,unmatched
+1076-03-07,area50,29,5,I,856,1078-07-12,,unmatched
+1076-03-07,area50,35,6,I,1033,1079-01-06,,unmatched
+1076-03-07,area50,41,7,I,1211,1079-07-01,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,area50,47,8,I,1388,1079-12-26,,unmatched
+1076-03-07,area50,53,9,I,1565,1080-06-20,,unmatched
+1076-03-07,area50,59,10,I,1742,1080-12-14,,unmatched
+1076-03-07,area50,65,11,C,1919,1081-06-09,,unmatched
+1076-03-07,area50,71,12,C,2096,1081-12-03,,unmatched
+1076-03-07,area50,76,13,I,2244,1082-04-30,,unmatched
+1076-03-07,area50,82,14,I,2422,1082-10-24,,unmatched
+1076-03-07,area50,88,15,I,2599,1083-04-19,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,area50,94,16,I,2776,1083-10-14,,unmatched
+1076-03-07,area50,100,17,I,2953,1084-04-07,,unmatched
+1076-03-07,area50,106,18,I,3130,1084-10-02,,unmatched
+1076-03-07,area50,111,19,C,3278,1085-02-26,,unmatched
+1076-03-07,area50,117,20,I,3455,1085-08-23,,unmatched
+1076-03-07,area50,123,21,I,3632,1086-02-16,,unmatched
+1076-03-07,area50,129,22,I,3809,1086-08-12,,unmatched
+1076-03-07,area50,135,23,I,3987,1087-02-06,,unmatched
+1076-03-07,area50,141,24,I,4164,1087-08-01,,unmatched
+1076-03-07,area50,147,25,I,4341,1088-01-26,,unmatched
+1076-03-07,area50,152,26,C,4489,,,unmatched
+1076-03-07,area50,158,27,C,4666,1088-12-15,,unmatched
+1076-03-07,area50,164,28,I,4843,1089-06-11,,unmatched
+1076-03-07,area50,170,29,I,5021,1089-12-04,,unmatched
+1076-03-07,area50,176,30,I,5198,1090-05-31,,unmatched
+1076-03-07,area50,182,31,I,5375,1090-11-24,,unmatched
+1076-03-07,area50,188,32,I,5552,1091-05-21,,unmatched
+1076-03-07,area50,194,33,I,5729,1091-11-13,,unmatched
+1076-03-07,area50,200,34,C,5906,1092-05-09,,unmatched
+1076-03-07,area50,206,35,C,6083,1092-11-02,,unmatched
+1076-03-07,area50,211,36,I,6231,1093-03-29,,unmatched
+1076-03-07,area50,217,37,I,6409,1093-09-23,,unmatched
+1076-03-07,area50,223,38,I,6586,1094-03-19,,unmatched
+1076-03-07,area50,229,39,I,6763,1094-09-12,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,area50,235,40,I,6940,1095-03-08,,unmatched
+1076-03-07,area50,241,41,I,7117,1095-09-01,,unmatched
+1076-03-07,area50,246,42,C,7265,1096-01-28,,unmatched
+1076-03-07,area50,252,43,I,7442,1096-07-22,,unmatched
+1076-03-07,area50,258,44,I,7619,1097-01-16,,unmatched
+1076-03-07,area50,264,45,I,7796,1097-07-11,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,area50,270,46,I,7973,1098-01-05,,unmatched
+1076-03-07,area50,276,47,I,8150,1098-07-01,,unmatched
+1076-03-07,area50,282,48,I,8327,1098-12-25,,unmatched
+1076-03-07,area50,287,49,C,8475,1099-05-22,,unmatched
+1076-03-07,area50,293,50,C,8652,1099-11-15,,unmatched
+1076-03-07,area50,299,51,I,8829,1100-05-11,,unmatched
+1076-03-07,area50,305,52,I,9007,1100-11-03,,unmatched
+1076-03-07,area50,311,53,I,9184,1101-04-30,,unmatched
+1076-03-07,area50,317,54,I,9361,1101-10-24,,unmatched
+1076-03-07,area50,323,55,I,9538,1102-04-19,,unmatched
+1076-03-07,area50,329,56,I,9715,1102-10-13,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,area50,335,57,C,9892,1103-04-08,,unmatched
+1076-03-07,area50,340,58,I,10040,1103-09-03,,unmatched
+1076-03-07,area50,346,59,I,10217,1104-02-27,,unmatched
+1076-03-07,area50,352,60,I,10395,1104-08-22,,unmatched
+1076-03-07,area50,358,61,I,10572,1105-02-16,,unmatched
+1076-03-07,area50,364,62,I,10749,1105-08-11,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,area50,370,63,I,10926,1106-02-05,,unmatched
+1076-03-07,area50,376,64,I,11103,1106-08-01,,unmatched
+1076-03-07,area50,381,65,C,11251,1106-12-27,,unmatched
+1076-03-07,area50,387,66,I,11428,1107-06-22,,unmatched
+1076-03-07,area50,393,67,I,11605,1107-12-16,,unmatched
+1076-03-07,area50,399,68,I,11782,1108-06-11,,unmatched
+1076-03-07,area50,405,69,I,11959,1108-12-04,,unmatched
+1083-04-19,area50,6,1,I,177,1083-10-14,,unmatched
+1083-04-19,area50,12,2,I,354,1084-04-07,,unmatched
+1083-04-19,area50,17,3,C,502,,,unmatched
+1083-04-19,area50,23,4,C,679,1085-02-26,,unmatched
+1083-04-19,area50,29,5,I,856,1085-08-23,,unmatched
+1083-04-19,area50,35,6,I,1033,1086-02-16,,unmatched
+1083-04-19,area50,41,7,I,1211,1086-08-12,,unmatched
+1083-04-19,area50,47,8,I,1388,1087-02-06,,unmatched
+1083-04-19,area50,53,9,I,1565,1087-08-01,,unmatched
+1083-04-19,area50,59,10,I,1742,1088-01-26,,unmatched
+1083-04-19,area50,65,11,C,1919,1088-07-20,,unmatched
+1083-04-19,area50,71,12,C,2096,,,unmatched
+1083-04-19,area50,76,13,I,2244,1089-06-11,,unmatched
+1083-04-19,area50,82,14,I,2422,1089-12-04,,unmatched
+1083-04-19,area50,88,15,I,2599,1090-05-31,,unmatched
+1083-04-19,area50,94,16,I,2776,1090-11-24,,unmatched
+1083-04-19,area50,100,17,I,2953,1091-05-21,,unmatched
+1083-04-19,area50,106,18,I,3130,1091-11-13,,unmatched
+1083-04-19,area50,111,19,C,3278,1092-04-09,,unmatched
+1083-04-19,area50,117,20,I,3455,1092-10-04,,unmatched
+1083-04-19,area50,123,21,I,3632,1093-03-29,,unmatched
+1083-04-19,area50,129,22,I,3809,1093-09-23,,unmatched
+1083-04-19,area50,135,23,I,3987,1094-03-19,,unmatched
+1083-04-19,area50,141,24,I,4164,1094-09-12,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,area50,147,25,I,4341,1095-03-08,,unmatched
+1083-04-19,area50,152,26,C,4489,,,unmatched
+1083-04-19,area50,158,27,C,4666,1096-01-28,,unmatched
+1083-04-19,area50,164,28,I,4843,1096-07-22,,unmatched
+1083-04-19,area50,170,29,I,5021,1097-01-16,,unmatched
+1083-04-19,area50,176,30,I,5198,1097-07-11,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,area50,182,31,I,5375,1098-01-05,,unmatched
+1083-04-19,area50,188,32,I,5552,1098-07-01,,unmatched
+1083-04-19,area50,194,33,I,5729,1098-12-25,,unmatched
+1083-04-19,area50,200,34,C,5906,1099-06-21,,unmatched
+1083-04-19,area50,206,35,C,6083,1099-12-14,,unmatched
+1083-04-19,area50,211,36,I,6231,1100-05-11,,unmatched
+1083-04-19,area50,217,37,I,6409,1100-11-03,,unmatched
+1083-04-19,area50,223,38,I,6586,1101-04-30,,unmatched
+1083-04-19,area50,229,39,I,6763,1101-10-24,,unmatched
+1083-04-19,area50,235,40,I,6940,1102-04-19,,unmatched
+1083-04-19,area50,241,41,I,7117,1102-10-13,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,area50,246,42,C,7265,1103-03-10,,unmatched
+1083-04-19,area50,252,43,I,7442,1103-09-03,,unmatched
+1083-04-19,area50,258,44,I,7619,1104-02-27,,unmatched
+1083-04-19,area50,264,45,I,7796,1104-08-22,,unmatched
+1083-04-19,area50,270,46,I,7973,1105-02-16,,unmatched
+1083-04-19,area50,276,47,I,8150,1105-08-11,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,area50,282,48,I,8327,1106-02-05,,unmatched
+1083-04-19,area50,287,49,C,8475,,,unmatched
+1083-04-19,area50,293,50,C,8652,1106-12-27,,unmatched
+1083-04-19,area50,299,51,I,8829,1107-06-22,,unmatched
+1083-04-19,area50,305,52,I,9007,1107-12-16,,unmatched
+1083-04-19,area50,311,53,I,9184,1108-06-11,,unmatched
+1083-04-19,area50,317,54,I,9361,1108-12-04,,unmatched
+1083-04-19,area50,323,55,I,9538,1109-05-31,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,area50,329,56,I,9715,1109-11-24,,unmatched
+1083-04-19,area50,335,57,C,9892,1110-05-20,,unmatched
+1083-04-19,area50,340,58,I,10040,1110-10-15,,unmatched
+1083-04-19,area50,346,59,I,10217,1111-04-10,,unmatched
+1083-04-19,area50,352,60,I,10395,1111-10-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,area50,358,61,I,10572,1112-03-29,,unmatched
+1083-04-19,area50,364,62,I,10749,1112-09-22,,unmatched
+1083-04-19,area50,370,63,I,10926,1113-03-19,,unmatched
+1083-04-19,area50,376,64,I,11103,1113-09-11,,unmatched
+1083-04-19,area50,381,65,C,11251,1114-02-07,,unmatched
+1083-04-19,area50,387,66,I,11428,1114-08-02,,unmatched
+1083-04-19,area50,393,67,I,11605,1115-01-27,,unmatched
+1083-04-19,area50,399,68,I,11782,1115-07-23,,unmatched
+1083-04-19,area50,405,69,I,11959,1116-01-16,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,area50,6,1,I,177,1116-07-11,,unmatched
+1116-01-16,area50,12,2,I,354,1117-01-04,,unmatched
+1116-01-16,area50,17,3,C,502,,,unmatched
+1116-01-16,area50,23,4,C,679,1117-11-25,,unmatched
+1116-01-16,area50,29,5,I,856,1118-05-22,,unmatched
+1116-01-16,area50,35,6,I,1033,1118-11-15,,unmatched
+1116-01-16,area50,41,7,I,1211,1119-05-11,,unmatched
+1116-01-16,area50,47,8,I,1388,1119-11-04,,unmatched
+1116-01-16,area50,53,9,I,1565,1120-04-29,,unmatched
+1116-01-16,area50,59,10,I,1742,1120-10-24,,unmatched
+1116-01-16,area50,65,11,C,1919,1121-04-18,,unmatched
+1116-01-16,area50,71,12,C,2096,1121-10-13,,unmatched
+1116-01-16,area50,76,13,I,2244,1122-03-10,,unmatched
+1116-01-16,area50,82,14,I,2422,1122-09-02,,unmatched
+1116-01-16,area50,88,15,I,2599,1123-02-27,,unmatched
+1116-01-16,area50,94,16,I,2776,1123-08-22,,unmatched
+1116-01-16,area50,100,17,I,2953,1124-02-17,,unmatched
+1116-01-16,area50,106,18,I,3130,1124-08-11,,unmatched
+1116-01-16,area50,111,19,C,3278,1125-01-06,,unmatched
+1116-01-16,area50,117,20,I,3455,1125-07-02,,unmatched
+1116-01-16,area50,123,21,I,3632,1125-12-26,,unmatched
+1116-01-16,area50,129,22,I,3809,1126-06-22,,unmatched
+1116-01-16,area50,135,23,I,3987,1126-12-15,,unmatched
+1116-01-16,area50,141,24,I,4164,1127-06-11,,unmatched
+1116-01-16,area50,147,25,I,4341,1127-12-05,,unmatched
+1116-01-16,area50,152,26,C,4489,,,unmatched
+1116-01-16,area50,158,27,C,4666,1128-10-25,,unmatched
+1116-01-16,area50,164,28,I,4843,1129-04-20,,unmatched
+1116-01-16,area50,170,29,I,5021,1129-10-15,,unmatched
+1116-01-16,area50,176,30,I,5198,1130-04-09,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,area50,182,31,I,5375,1130-10-04,,unmatched
+1116-01-16,area50,188,32,I,5552,1131-03-30,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,area50,194,33,I,5729,1131-09-23,,unmatched
+1116-01-16,area50,200,34,C,5906,1132-03-19,,unmatched
+1116-01-16,area50,206,35,C,6083,1132-09-11,,unmatched
+1116-01-16,area50,211,36,I,6231,1133-02-07,,unmatched
+1116-01-16,area50,217,37,I,6409,1133-08-02,,unmatched
+1116-01-16,area50,223,38,I,6586,1134-01-27,,unmatched
+1116-01-16,area50,229,39,I,6763,1134-07-23,,unmatched
+1116-01-16,area50,235,40,I,6940,1135-01-16,,unmatched
+1116-01-16,area50,241,41,I,7117,1135-07-12,,unmatched
+1116-01-16,area50,246,42,C,7265,1135-12-06,,unmatched
+1116-01-16,area50,252,43,I,7442,1136-06-01,,unmatched
+1116-01-16,area50,258,44,I,7619,1136-11-25,,unmatched
+1116-01-16,area50,264,45,I,7796,1137-05-21,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,area50,270,46,I,7973,1137-11-15,,unmatched
+1116-01-16,area50,276,47,I,8150,1138-05-10,,unmatched
+1116-01-16,area50,282,48,I,8327,1138-11-04,,unmatched
+1116-01-16,area50,287,49,C,8475,1139-03-31,,unmatched
+1116-01-16,area50,293,50,C,8652,1139-09-25,,unmatched
+1116-01-16,area50,299,51,I,8829,1140-03-20,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,area50,305,52,I,9007,1140-09-13,,unmatched
+1116-01-16,area50,311,53,I,9184,1141-03-10,,unmatched
+1116-01-16,area50,317,54,I,9361,1141-09-02,,unmatched
+1116-01-16,area50,323,55,I,9538,1142-02-27,,unmatched
+1116-01-16,area50,329,56,I,9715,1142-08-22,,unmatched
+1116-01-16,area50,335,57,C,9892,,,unmatched
+1116-01-16,area50,340,58,I,10040,1143-07-14,,unmatched
+1116-01-16,area50,346,59,I,10217,1144-01-06,,unmatched
+1116-01-16,area50,352,60,I,10395,1144-07-02,,unmatched
+1116-01-16,area50,358,61,I,10572,1144-12-26,,unmatched
+1116-01-16,area50,364,62,I,10749,1145-06-22,,unmatched
+1116-01-16,area50,370,63,I,10926,1145-12-15,,unmatched
+1116-01-16,area50,376,64,I,11103,1146-06-11,,unmatched
+1116-01-16,area50,381,65,C,11251,1146-11-06,,unmatched
+1116-01-16,area50,387,66,I,11428,1147-05-01,,unmatched
+1116-01-16,area50,393,67,I,11605,1147-10-26,,unmatched
+1116-01-16,area50,399,68,I,11782,1148-04-20,,unmatched
+1116-01-16,area50,405,69,I,11959,1148-10-14,,unmatched
+1043-06-09,linear_area,6,1,I,177,1043-12-04,,unmatched
+1043-06-09,linear_area,12,2,I,354,1044-05-29,,unmatched
+1043-06-09,linear_area,17,3,C,502,,,unmatched
+1043-06-09,linear_area,23,4,C,679,1045-04-19,,unmatched
+1043-06-09,linear_area,29,5,I,856,1045-10-13,,unmatched
+1043-06-09,linear_area,35,6,I,1033,1046-04-09,,unmatched
+1043-06-09,linear_area,41,7,I,1211,1046-10-02,,unmatched
+1043-06-09,linear_area,47,8,I,1388,1047-03-29,,unmatched
+1043-06-09,linear_area,53,9,I,1565,1047-09-22,,unmatched
+1043-06-09,linear_area,59,10,I,1742,1048-03-17,,unmatched
+1043-06-09,linear_area,65,11,C,1919,1048-09-10,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_area,71,12,C,2096,1049-03-06,,unmatched
+1043-06-09,linear_area,76,13,I,2244,1049-08-01,,unmatched
+1043-06-09,linear_area,82,14,I,2422,1050-01-25,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_area,88,15,I,2599,1050-07-21,,unmatched
+1043-06-09,linear_area,94,16,I,2776,1051-01-15,,unmatched
+1043-06-09,linear_area,100,17,I,2953,1051-07-10,,unmatched
+1043-06-09,linear_area,106,18,I,3130,1052-01-04,,unmatched
+1043-06-09,linear_area,111,19,C,3278,1052-05-30,,unmatched
+1043-06-09,linear_area,117,20,I,3455,1052-11-24,,unmatched
+1043-06-09,linear_area,123,21,I,3632,1053-05-20,,unmatched
+1043-06-09,linear_area,129,22,I,3809,1053-11-13,,unmatched
+1043-06-09,linear_area,135,23,I,3987,1054-05-10,,unmatched
+1043-06-09,linear_area,141,24,I,4164,1054-11-02,,unmatched
+1043-06-09,linear_area,147,25,I,4341,1055-04-29,,unmatched
+1043-06-09,linear_area,152,26,C,4489,,,unmatched
+1043-06-09,linear_area,158,27,C,4666,1056-03-19,,unmatched
+1043-06-09,linear_area,164,28,I,4843,1056-09-12,,unmatched
+1043-06-09,linear_area,170,29,I,5021,1057-03-08,,unmatched
+1043-06-09,linear_area,176,30,I,5198,1057-09-01,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_area,182,31,I,5375,1058-02-25,,unmatched
+1043-06-09,linear_area,188,32,I,5552,1058-08-22,,unmatched
+1043-06-09,linear_area,194,33,I,5729,1059-02-15,,unmatched
+1043-06-09,linear_area,200,34,C,5906,1059-08-11,,unmatched
+1043-06-09,linear_area,206,35,C,6083,1060-02-04,,unmatched
+1043-06-09,linear_area,211,36,I,6231,1060-06-30,,unmatched
+1043-06-09,linear_area,217,37,I,6409,1060-12-25,,unmatched
+1043-06-09,linear_area,223,38,I,6586,1061-06-20,,unmatched
+1043-06-09,linear_area,229,39,I,6763,1061-12-14,,unmatched
+1043-06-09,linear_area,235,40,I,6940,1062-06-09,,unmatched
+1043-06-09,linear_area,241,41,I,7117,1062-12-03,,unmatched
+1043-06-09,linear_area,246,42,C,7265,1063-05-01,,unmatched
+1043-06-09,linear_area,252,43,I,7442,1063-10-24,,unmatched
+1043-06-09,linear_area,258,44,I,7619,1064-04-19,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_area,264,45,I,7796,1064-10-13,,unmatched
+1043-06-09,linear_area,270,46,I,7973,1065-04-08,,unmatched
+1043-06-09,linear_area,276,47,I,8150,1065-10-02,Uxmal,network_only
+1043-06-09,linear_area,282,48,I,8327,1066-03-28,,unmatched
+1043-06-09,linear_area,287,49,C,8475,,,unmatched
+1043-06-09,linear_area,293,50,C,8652,1067-02-16,,unmatched
+1043-06-09,linear_area,299,51,I,8829,1067-08-12,,unmatched
+1043-06-09,linear_area,305,52,I,9007,1068-02-06,,unmatched
+1043-06-09,linear_area,311,53,I,9184,1068-07-31,,unmatched
+1043-06-09,linear_area,317,54,I,9361,1069-01-25,,unmatched
+1043-06-09,linear_area,323,55,I,9538,1069-07-21,,unmatched
+1043-06-09,linear_area,329,56,I,9715,1070-01-15,,unmatched
+1043-06-09,linear_area,335,57,C,9892,1070-07-10,,unmatched
+1043-06-09,linear_area,340,58,I,10040,1070-12-05,,unmatched
+1043-06-09,linear_area,346,59,I,10217,1071-05-31,,unmatched
+1043-06-09,linear_area,352,60,I,10395,1071-11-24,,unmatched
+1043-06-09,linear_area,358,61,I,10572,1072-05-20,,unmatched
+1043-06-09,linear_area,364,62,I,10749,1072-11-12,,unmatched
+1043-06-09,linear_area,370,63,I,10926,1073-05-09,,unmatched
+1043-06-09,linear_area,376,64,I,11103,1073-11-02,,unmatched
+1043-06-09,linear_area,381,65,C,11251,1074-03-30,,unmatched
+1043-06-09,linear_area,387,66,I,11428,1074-09-23,,unmatched
+1043-06-09,linear_area,393,67,I,11605,1075-03-19,,unmatched
+1043-06-09,linear_area,399,68,I,11782,1075-09-13,,unmatched
+1043-06-09,linear_area,405,69,I,11959,1076-03-07,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,6,1,I,177,1076-09-01,,unmatched
+1076-03-07,linear_area,12,2,I,354,1077-02-25,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,17,3,C,502,,,unmatched
+1076-03-07,linear_area,23,4,C,679,1078-01-16,,unmatched
+1076-03-07,linear_area,29,5,I,856,1078-07-12,,unmatched
+1076-03-07,linear_area,35,6,I,1033,1079-01-06,,unmatched
+1076-03-07,linear_area,41,7,I,1211,1079-07-01,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,47,8,I,1388,1079-12-26,,unmatched
+1076-03-07,linear_area,53,9,I,1565,1080-06-20,,unmatched
+1076-03-07,linear_area,59,10,I,1742,1080-12-14,,unmatched
+1076-03-07,linear_area,65,11,C,1919,1081-06-09,,unmatched
+1076-03-07,linear_area,71,12,C,2096,1081-12-03,,unmatched
+1076-03-07,linear_area,76,13,I,2244,1082-04-30,,unmatched
+1076-03-07,linear_area,82,14,I,2422,1082-10-24,,unmatched
+1076-03-07,linear_area,88,15,I,2599,1083-04-19,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,94,16,I,2776,1083-10-14,,unmatched
+1076-03-07,linear_area,100,17,I,2953,1084-04-07,,unmatched
+1076-03-07,linear_area,106,18,I,3130,1084-10-02,,unmatched
+1076-03-07,linear_area,111,19,C,3278,1085-02-26,,unmatched
+1076-03-07,linear_area,117,20,I,3455,1085-08-23,,unmatched
+1076-03-07,linear_area,123,21,I,3632,1086-02-16,,unmatched
+1076-03-07,linear_area,129,22,I,3809,1086-08-12,,unmatched
+1076-03-07,linear_area,135,23,I,3987,1087-02-06,,unmatched
+1076-03-07,linear_area,141,24,I,4164,1087-08-01,,unmatched
+1076-03-07,linear_area,147,25,I,4341,1088-01-26,,unmatched
+1076-03-07,linear_area,152,26,C,4489,,,unmatched
+1076-03-07,linear_area,158,27,C,4666,1088-12-15,,unmatched
+1076-03-07,linear_area,164,28,I,4843,1089-06-11,,unmatched
+1076-03-07,linear_area,170,29,I,5021,1089-12-04,,unmatched
+1076-03-07,linear_area,176,30,I,5198,1090-05-31,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,182,31,I,5375,1090-11-24,,unmatched
+1076-03-07,linear_area,188,32,I,5552,1091-05-21,,unmatched
+1076-03-07,linear_area,194,33,I,5729,1091-11-13,,unmatched
+1076-03-07,linear_area,200,34,C,5906,1092-05-09,,unmatched
+1076-03-07,linear_area,206,35,C,6083,1092-11-02,,unmatched
+1076-03-07,linear_area,211,36,I,6231,1093-03-29,,unmatched
+1076-03-07,linear_area,217,37,I,6409,1093-09-23,,unmatched
+1076-03-07,linear_area,223,38,I,6586,1094-03-19,,unmatched
+1076-03-07,linear_area,229,39,I,6763,1094-09-12,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,235,40,I,6940,1095-03-08,,unmatched
+1076-03-07,linear_area,241,41,I,7117,1095-09-01,,unmatched
+1076-03-07,linear_area,246,42,C,7265,1096-01-28,,unmatched
+1076-03-07,linear_area,252,43,I,7442,1096-07-22,,unmatched
+1076-03-07,linear_area,258,44,I,7619,1097-01-16,,unmatched
+1076-03-07,linear_area,264,45,I,7796,1097-07-11,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,270,46,I,7973,1098-01-05,,unmatched
+1076-03-07,linear_area,276,47,I,8150,1098-07-01,,unmatched
+1076-03-07,linear_area,282,48,I,8327,1098-12-25,,unmatched
+1076-03-07,linear_area,287,49,C,8475,1099-05-22,,unmatched
+1076-03-07,linear_area,293,50,C,8652,1099-11-15,,unmatched
+1076-03-07,linear_area,299,51,I,8829,1100-05-11,,unmatched
+1076-03-07,linear_area,305,52,I,9007,1100-11-03,,unmatched
+1076-03-07,linear_area,311,53,I,9184,1101-04-30,,unmatched
+1076-03-07,linear_area,317,54,I,9361,1101-10-24,,unmatched
+1076-03-07,linear_area,323,55,I,9538,1102-04-19,,unmatched
+1076-03-07,linear_area,329,56,I,9715,1102-10-13,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,335,57,C,9892,1103-04-08,,unmatched
+1076-03-07,linear_area,340,58,I,10040,1103-09-03,,unmatched
+1076-03-07,linear_area,346,59,I,10217,1104-02-27,,unmatched
+1076-03-07,linear_area,352,60,I,10395,1104-08-22,,unmatched
+1076-03-07,linear_area,358,61,I,10572,1105-02-16,,unmatched
+1076-03-07,linear_area,364,62,I,10749,1105-08-11,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_area,370,63,I,10926,1106-02-05,,unmatched
+1076-03-07,linear_area,376,64,I,11103,1106-08-01,,unmatched
+1076-03-07,linear_area,381,65,C,11251,1106-12-27,,unmatched
+1076-03-07,linear_area,387,66,I,11428,1107-06-22,,unmatched
+1076-03-07,linear_area,393,67,I,11605,1107-12-16,,unmatched
+1076-03-07,linear_area,399,68,I,11782,1108-06-11,,unmatched
+1076-03-07,linear_area,405,69,I,11959,1108-12-04,Chichen Tulum Cozumel,local
+1083-04-19,linear_area,6,1,I,177,1083-10-14,,unmatched
+1083-04-19,linear_area,12,2,I,354,1084-04-07,,unmatched
+1083-04-19,linear_area,17,3,C,502,,,unmatched
+1083-04-19,linear_area,23,4,C,679,1085-02-26,,unmatched
+1083-04-19,linear_area,29,5,I,856,1085-08-23,,unmatched
+1083-04-19,linear_area,35,6,I,1033,1086-02-16,,unmatched
+1083-04-19,linear_area,41,7,I,1211,1086-08-12,,unmatched
+1083-04-19,linear_area,47,8,I,1388,1087-02-06,,unmatched
+1083-04-19,linear_area,53,9,I,1565,1087-08-01,,unmatched
+1083-04-19,linear_area,59,10,I,1742,1088-01-26,,unmatched
+1083-04-19,linear_area,65,11,C,1919,1088-07-20,,unmatched
+1083-04-19,linear_area,71,12,C,2096,,,unmatched
+1083-04-19,linear_area,76,13,I,2244,1089-06-11,,unmatched
+1083-04-19,linear_area,82,14,I,2422,1089-12-04,,unmatched
+1083-04-19,linear_area,88,15,I,2599,1090-05-31,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_area,94,16,I,2776,1090-11-24,,unmatched
+1083-04-19,linear_area,100,17,I,2953,1091-05-21,,unmatched
+1083-04-19,linear_area,106,18,I,3130,1091-11-13,,unmatched
+1083-04-19,linear_area,111,19,C,3278,1092-04-09,,unmatched
+1083-04-19,linear_area,117,20,I,3455,1092-10-04,,unmatched
+1083-04-19,linear_area,123,21,I,3632,1093-03-29,,unmatched
+1083-04-19,linear_area,129,22,I,3809,1093-09-23,,unmatched
+1083-04-19,linear_area,135,23,I,3987,1094-03-19,,unmatched
+1083-04-19,linear_area,141,24,I,4164,1094-09-12,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_area,147,25,I,4341,1095-03-08,,unmatched
+1083-04-19,linear_area,152,26,C,4489,,,unmatched
+1083-04-19,linear_area,158,27,C,4666,1096-01-28,,unmatched
+1083-04-19,linear_area,164,28,I,4843,1096-07-22,,unmatched
+1083-04-19,linear_area,170,29,I,5021,1097-01-16,,unmatched
+1083-04-19,linear_area,176,30,I,5198,1097-07-11,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_area,182,31,I,5375,1098-01-05,,unmatched
+1083-04-19,linear_area,188,32,I,5552,1098-07-01,,unmatched
+1083-04-19,linear_area,194,33,I,5729,1098-12-25,,unmatched
+1083-04-19,linear_area,200,34,C,5906,1099-06-21,,unmatched
+1083-04-19,linear_area,206,35,C,6083,1099-12-14,,unmatched
+1083-04-19,linear_area,211,36,I,6231,1100-05-11,,unmatched
+1083-04-19,linear_area,217,37,I,6409,1100-11-03,,unmatched
+1083-04-19,linear_area,223,38,I,6586,1101-04-30,,unmatched
+1083-04-19,linear_area,229,39,I,6763,1101-10-24,,unmatched
+1083-04-19,linear_area,235,40,I,6940,1102-04-19,,unmatched
+1083-04-19,linear_area,241,41,I,7117,1102-10-13,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_area,246,42,C,7265,1103-03-10,,unmatched
+1083-04-19,linear_area,252,43,I,7442,1103-09-03,,unmatched
+1083-04-19,linear_area,258,44,I,7619,1104-02-27,,unmatched
+1083-04-19,linear_area,264,45,I,7796,1104-08-22,,unmatched
+1083-04-19,linear_area,270,46,I,7973,1105-02-16,,unmatched
+1083-04-19,linear_area,276,47,I,8150,1105-08-11,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_area,282,48,I,8327,1106-02-05,,unmatched
+1083-04-19,linear_area,287,49,C,8475,,,unmatched
+1083-04-19,linear_area,293,50,C,8652,1106-12-27,,unmatched
+1083-04-19,linear_area,299,51,I,8829,1107-06-22,,unmatched
+1083-04-19,linear_area,305,52,I,9007,1107-12-16,,unmatched
+1083-04-19,linear_area,311,53,I,9184,1108-06-11,,unmatched
+1083-04-19,linear_area,317,54,I,9361,1108-12-04,Chichen Tulum Cozumel,local
+1083-04-19,linear_area,323,55,I,9538,1109-05-31,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_area,329,56,I,9715,1109-11-24,,unmatched
+1083-04-19,linear_area,335,57,C,9892,1110-05-20,,unmatched
+1083-04-19,linear_area,340,58,I,10040,1110-10-15,,unmatched
+1083-04-19,linear_area,346,59,I,10217,1111-04-10,,unmatched
+1083-04-19,linear_area,352,60,I,10395,1111-10-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_area,358,61,I,10572,1112-03-29,,unmatched
+1083-04-19,linear_area,364,62,I,10749,1112-09-22,,unmatched
+1083-04-19,linear_area,370,63,I,10926,1113-03-19,,unmatched
+1083-04-19,linear_area,376,64,I,11103,1113-09-11,,unmatched
+1083-04-19,linear_area,381,65,C,11251,1114-02-07,,unmatched
+1083-04-19,linear_area,387,66,I,11428,1114-08-02,,unmatched
+1083-04-19,linear_area,393,67,I,11605,1115-01-27,,unmatched
+1083-04-19,linear_area,399,68,I,11782,1115-07-23,,unmatched
+1083-04-19,linear_area,405,69,I,11959,1116-01-16,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_area,6,1,I,177,1116-07-11,,unmatched
+1116-01-16,linear_area,12,2,I,354,1117-01-04,,unmatched
+1116-01-16,linear_area,17,3,C,502,,,unmatched
+1116-01-16,linear_area,23,4,C,679,1117-11-25,,unmatched
+1116-01-16,linear_area,29,5,I,856,1118-05-22,,unmatched
+1116-01-16,linear_area,35,6,I,1033,1118-11-15,,unmatched
+1116-01-16,linear_area,41,7,I,1211,1119-05-11,,unmatched
+1116-01-16,linear_area,47,8,I,1388,1119-11-04,,unmatched
+1116-01-16,linear_area,53,9,I,1565,1120-04-29,,unmatched
+1116-01-16,linear_area,59,10,I,1742,1120-10-24,,unmatched
+1116-01-16,linear_area,65,11,C,1919,1121-04-18,,unmatched
+1116-01-16,linear_area,71,12,C,2096,1121-10-13,,unmatched
+1116-01-16,linear_area,76,13,I,2244,1122-03-10,,unmatched
+1116-01-16,linear_area,82,14,I,2422,1122-09-02,,unmatched
+1116-01-16,linear_area,88,15,I,2599,1123-02-27,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_area,94,16,I,2776,1123-08-22,,unmatched
+1116-01-16,linear_area,100,17,I,2953,1124-02-17,,unmatched
+1116-01-16,linear_area,106,18,I,3130,1124-08-11,,unmatched
+1116-01-16,linear_area,111,19,C,3278,1125-01-06,,unmatched
+1116-01-16,linear_area,117,20,I,3455,1125-07-02,,unmatched
+1116-01-16,linear_area,123,21,I,3632,1125-12-26,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_area,129,22,I,3809,1126-06-22,,unmatched
+1116-01-16,linear_area,135,23,I,3987,1126-12-15,,unmatched
+1116-01-16,linear_area,141,24,I,4164,1127-06-11,,unmatched
+1116-01-16,linear_area,147,25,I,4341,1127-12-05,,unmatched
+1116-01-16,linear_area,152,26,C,4489,,,unmatched
+1116-01-16,linear_area,158,27,C,4666,1128-10-25,,unmatched
+1116-01-16,linear_area,164,28,I,4843,1129-04-20,,unmatched
+1116-01-16,linear_area,170,29,I,5021,1129-10-15,,unmatched
+1116-01-16,linear_area,176,30,I,5198,1130-04-09,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_area,182,31,I,5375,1130-10-04,,unmatched
+1116-01-16,linear_area,188,32,I,5552,1131-03-30,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_area,194,33,I,5729,1131-09-23,,unmatched
+1116-01-16,linear_area,200,34,C,5906,1132-03-19,,unmatched
+1116-01-16,linear_area,206,35,C,6083,1132-09-11,,unmatched
+1116-01-16,linear_area,211,36,I,6231,1133-02-07,,unmatched
+1116-01-16,linear_area,217,37,I,6409,1133-08-02,,unmatched
+1116-01-16,linear_area,223,38,I,6586,1134-01-27,,unmatched
+1116-01-16,linear_area,229,39,I,6763,1134-07-23,,unmatched
+1116-01-16,linear_area,235,40,I,6940,1135-01-16,,unmatched
+1116-01-16,linear_area,241,41,I,7117,1135-07-12,,unmatched
+1116-01-16,linear_area,246,42,C,7265,1135-12-06,,unmatched
+1116-01-16,linear_area,252,43,I,7442,1136-06-01,,unmatched
+1116-01-16,linear_area,258,44,I,7619,1136-11-25,,unmatched
+1116-01-16,linear_area,264,45,I,7796,1137-05-21,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_area,270,46,I,7973,1137-11-15,,unmatched
+1116-01-16,linear_area,276,47,I,8150,1138-05-10,,unmatched
+1116-01-16,linear_area,282,48,I,8327,1138-11-04,,unmatched
+1116-01-16,linear_area,287,49,C,8475,1139-03-31,,unmatched
+1116-01-16,linear_area,293,50,C,8652,1139-09-25,,unmatched
+1116-01-16,linear_area,299,51,I,8829,1140-03-20,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_area,305,52,I,9007,1140-09-13,,unmatched
+1116-01-16,linear_area,311,53,I,9184,1141-03-10,,unmatched
+1116-01-16,linear_area,317,54,I,9361,1141-09-02,,unmatched
+1116-01-16,linear_area,323,55,I,9538,1142-02-27,,unmatched
+1116-01-16,linear_area,329,56,I,9715,1142-08-22,,unmatched
+1116-01-16,linear_area,335,57,C,9892,,,unmatched
+1116-01-16,linear_area,340,58,I,10040,1143-07-14,,unmatched
+1116-01-16,linear_area,346,59,I,10217,1144-01-06,,unmatched
+1116-01-16,linear_area,352,60,I,10395,1144-07-02,,unmatched
+1116-01-16,linear_area,358,61,I,10572,1144-12-26,,unmatched
+1116-01-16,linear_area,364,62,I,10749,1145-06-22,,unmatched
+1116-01-16,linear_area,370,63,I,10926,1145-12-15,,unmatched
+1116-01-16,linear_area,376,64,I,11103,1146-06-11,,unmatched
+1116-01-16,linear_area,381,65,C,11251,1146-11-06,,unmatched
+1116-01-16,linear_area,387,66,I,11428,1147-05-01,,unmatched
+1116-01-16,linear_area,393,67,I,11605,1147-10-26,,unmatched
+1116-01-16,linear_area,399,68,I,11782,1148-04-20,,unmatched
+1116-01-16,linear_area,405,69,I,11959,1148-10-14,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_magnitude,6,1,I,177,1043-12-04,,unmatched
+1043-06-09,linear_magnitude,12,2,I,354,1044-05-29,,unmatched
+1043-06-09,linear_magnitude,17,3,C,502,,,unmatched
+1043-06-09,linear_magnitude,23,4,C,679,1045-04-19,,unmatched
+1043-06-09,linear_magnitude,29,5,I,856,1045-10-13,,unmatched
+1043-06-09,linear_magnitude,35,6,I,1033,1046-04-09,,unmatched
+1043-06-09,linear_magnitude,41,7,I,1211,1046-10-02,,unmatched
+1043-06-09,linear_magnitude,47,8,I,1388,1047-03-29,,unmatched
+1043-06-09,linear_magnitude,53,9,I,1565,1047-09-22,,unmatched
+1043-06-09,linear_magnitude,59,10,I,1742,1048-03-17,,unmatched
+1043-06-09,linear_magnitude,65,11,C,1919,1048-09-10,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_magnitude,71,12,C,2096,1049-03-06,,unmatched
+1043-06-09,linear_magnitude,76,13,I,2244,1049-08-01,,unmatched
+1043-06-09,linear_magnitude,82,14,I,2422,1050-01-25,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_magnitude,88,15,I,2599,1050-07-21,,unmatched
+1043-06-09,linear_magnitude,94,16,I,2776,1051-01-15,,unmatched
+1043-06-09,linear_magnitude,100,17,I,2953,1051-07-10,,unmatched
+1043-06-09,linear_magnitude,106,18,I,3130,1052-01-04,,unmatched
+1043-06-09,linear_magnitude,111,19,C,3278,1052-05-30,,unmatched
+1043-06-09,linear_magnitude,117,20,I,3455,1052-11-24,,unmatched
+1043-06-09,linear_magnitude,123,21,I,3632,1053-05-20,,unmatched
+1043-06-09,linear_magnitude,129,22,I,3809,1053-11-13,,unmatched
+1043-06-09,linear_magnitude,135,23,I,3987,1054-05-10,,unmatched
+1043-06-09,linear_magnitude,141,24,I,4164,1054-11-02,,unmatched
+1043-06-09,linear_magnitude,147,25,I,4341,1055-04-29,,unmatched
+1043-06-09,linear_magnitude,152,26,C,4489,,,unmatched
+1043-06-09,linear_magnitude,158,27,C,4666,1056-03-19,,unmatched
+1043-06-09,linear_magnitude,164,28,I,4843,1056-09-12,,unmatched
+1043-06-09,linear_magnitude,170,29,I,5021,1057-03-08,,unmatched
+1043-06-09,linear_magnitude,176,30,I,5198,1057-09-01,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_magnitude,182,31,I,5375,1058-02-25,,unmatched
+1043-06-09,linear_magnitude,188,32,I,5552,1058-08-22,,unmatched
+1043-06-09,linear_magnitude,194,33,I,5729,1059-02-15,,unmatched
+1043-06-09,linear_magnitude,200,34,C,5906,1059-08-11,,unmatched
+1043-06-09,linear_magnitude,206,35,C,6083,1060-02-04,,unmatched
+1043-06-09,linear_magnitude,211,36,I,6231,1060-06-30,,unmatched
+1043-06-09,linear_magnitude,217,37,I,6409,1060-12-25,,unmatched
+1043-06-09,linear_magnitude,223,38,I,6586,1061-06-20,,unmatched
+1043-06-09,linear_magnitude,229,39,I,6763,1061-12-14,Chichen Tulum Cozumel,local
+1043-06-09,linear_magnitude,235,40,I,6940,1062-06-09,,unmatched
+1043-06-09,linear_magnitude,241,41,I,7117,1062-12-03,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_magnitude,246,42,C,7265,1063-05-01,,unmatched
+1043-06-09,linear_magnitude,252,43,I,7442,1063-10-24,,unmatched
+1043-06-09,linear_magnitude,258,44,I,7619,1064-04-19,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_magnitude,264,45,I,7796,1064-10-13,,unmatched
+1043-06-09,linear_magnitude,270,46,I,7973,1065-04-08,,unmatched
+1043-06-09,linear_magnitude,276,47,I,8150,1065-10-02,Chichen Uxmal Tulum Cozumel,local
+1043-06-09,linear_magnitude,282,48,I,8327,1066-03-28,,unmatched
+1043-06-09,linear_magnitude,287,49,C,8475,,,unmatched
+1043-06-09,linear_magnitude,293,50,C,8652,1067-02-16,,unmatched
+1043-06-09,linear_magnitude,299,51,I,8829,1067-08-12,,unmatched
+1043-06-09,linear_magnitude,305,52,I,9007,1068-02-06,,unmatched
+1043-06-09,linear_magnitude,311,53,I,9184,1068-07-31,,unmatched
+1043-06-09,linear_magnitude,317,54,I,9361,1069-01-25,,unmatched
+1043-06-09,linear_magnitude,323,55,I,9538,1069-07-21,,unmatched
+1043-06-09,linear_magnitude,329,56,I,9715,1070-01-15,,unmatched
+1043-06-09,linear_magnitude,335,57,C,9892,1070-07-10,,unmatched
+1043-06-09,linear_magnitude,340,58,I,10040,1070-12-05,,unmatched
+1043-06-09,linear_magnitude,346,59,I,10217,1071-05-31,,unmatched
+1043-06-09,linear_magnitude,352,60,I,10395,1071-11-24,,unmatched
+1043-06-09,linear_magnitude,358,61,I,10572,1072-05-20,,unmatched
+1043-06-09,linear_magnitude,364,62,I,10749,1072-11-12,,unmatched
+1043-06-09,linear_magnitude,370,63,I,10926,1073-05-09,,unmatched
+1043-06-09,linear_magnitude,376,64,I,11103,1073-11-02,,unmatched
+1043-06-09,linear_magnitude,381,65,C,11251,1074-03-30,,unmatched
+1043-06-09,linear_magnitude,387,66,I,11428,1074-09-23,,unmatched
+1043-06-09,linear_magnitude,393,67,I,11605,1075-03-19,,unmatched
+1043-06-09,linear_magnitude,399,68,I,11782,1075-09-13,,unmatched
+1043-06-09,linear_magnitude,405,69,I,11959,1076-03-07,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,6,1,I,177,1076-09-01,,unmatched
+1076-03-07,linear_magnitude,12,2,I,354,1077-02-25,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,17,3,C,502,,,unmatched
+1076-03-07,linear_magnitude,23,4,C,679,1078-01-16,,unmatched
+1076-03-07,linear_magnitude,29,5,I,856,1078-07-12,,unmatched
+1076-03-07,linear_magnitude,35,6,I,1033,1079-01-06,,unmatched
+1076-03-07,linear_magnitude,41,7,I,1211,1079-07-01,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,47,8,I,1388,1079-12-26,,unmatched
+1076-03-07,linear_magnitude,53,9,I,1565,1080-06-20,,unmatched
+1076-03-07,linear_magnitude,59,10,I,1742,1080-12-14,,unmatched
+1076-03-07,linear_magnitude,65,11,C,1919,1081-06-09,,unmatched
+1076-03-07,linear_magnitude,71,12,C,2096,1081-12-03,,unmatched
+1076-03-07,linear_magnitude,76,13,I,2244,1082-04-30,,unmatched
+1076-03-07,linear_magnitude,82,14,I,2422,1082-10-24,,unmatched
+1076-03-07,linear_magnitude,88,15,I,2599,1083-04-19,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,94,16,I,2776,1083-10-14,,unmatched
+1076-03-07,linear_magnitude,100,17,I,2953,1084-04-07,,unmatched
+1076-03-07,linear_magnitude,106,18,I,3130,1084-10-02,,unmatched
+1076-03-07,linear_magnitude,111,19,C,3278,1085-02-26,,unmatched
+1076-03-07,linear_magnitude,117,20,I,3455,1085-08-23,,unmatched
+1076-03-07,linear_magnitude,123,21,I,3632,1086-02-16,Tulum Cozumel,network_only
+1076-03-07,linear_magnitude,129,22,I,3809,1086-08-12,,unmatched
+1076-03-07,linear_magnitude,135,23,I,3987,1087-02-06,,unmatched
+1076-03-07,linear_magnitude,141,24,I,4164,1087-08-01,,unmatched
+1076-03-07,linear_magnitude,147,25,I,4341,1088-01-26,,unmatched
+1076-03-07,linear_magnitude,152,26,C,4489,,,unmatched
+1076-03-07,linear_magnitude,158,27,C,4666,1088-12-15,,unmatched
+1076-03-07,linear_magnitude,164,28,I,4843,1089-06-11,,unmatched
+1076-03-07,linear_magnitude,170,29,I,5021,1089-12-04,Chichen Uxmal,local
+1076-03-07,linear_magnitude,176,30,I,5198,1090-05-31,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,182,31,I,5375,1090-11-24,,unmatched
+1076-03-07,linear_magnitude,188,32,I,5552,1091-05-21,,unmatched
+1076-03-07,linear_magnitude,194,33,I,5729,1091-11-13,,unmatched
+1076-03-07,linear_magnitude,200,34,C,5906,1092-05-09,,unmatched
+1076-03-07,linear_magnitude,206,35,C,6083,1092-11-02,,unmatched
+1076-03-07,linear_magnitude,211,36,I,6231,1093-03-29,,unmatched
+1076-03-07,linear_magnitude,217,37,I,6409,1093-09-23,,unmatched
+1076-03-07,linear_magnitude,223,38,I,6586,1094-03-19,,unmatched
+1076-03-07,linear_magnitude,229,39,I,6763,1094-09-12,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,235,40,I,6940,1095-03-08,,unmatched
+1076-03-07,linear_magnitude,241,41,I,7117,1095-09-01,,unmatched
+1076-03-07,linear_magnitude,246,42,C,7265,1096-01-28,,unmatched
+1076-03-07,linear_magnitude,252,43,I,7442,1096-07-22,,unmatched
+1076-03-07,linear_magnitude,258,44,I,7619,1097-01-16,,unmatched
+1076-03-07,linear_magnitude,264,45,I,7796,1097-07-11,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,270,46,I,7973,1098-01-05,,unmatched
+1076-03-07,linear_magnitude,276,47,I,8150,1098-07-01,,unmatched
+1076-03-07,linear_magnitude,282,48,I,8327,1098-12-25,,unmatched
+1076-03-07,linear_magnitude,287,49,C,8475,1099-05-22,,unmatched
+1076-03-07,linear_magnitude,293,50,C,8652,1099-11-15,,unmatched
+1076-03-07,linear_magnitude,299,51,I,8829,1100-05-11,,unmatched
+1076-03-07,linear_magnitude,305,52,I,9007,1100-11-03,,unmatched
+1076-03-07,linear_magnitude,311,53,I,9184,1101-04-30,,unmatched
+1076-03-07,linear_magnitude,317,54,I,9361,1101-10-24,,unmatched
+1076-03-07,linear_magnitude,323,55,I,9538,1102-04-19,,unmatched
+1076-03-07,linear_magnitude,329,56,I,9715,1102-10-13,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,335,57,C,9892,1103-04-08,,unmatched
+1076-03-07,linear_magnitude,340,58,I,10040,1103-09-03,,unmatched
+1076-03-07,linear_magnitude,346,59,I,10217,1104-02-27,,unmatched
+1076-03-07,linear_magnitude,352,60,I,10395,1104-08-22,,unmatched
+1076-03-07,linear_magnitude,358,61,I,10572,1105-02-16,,unmatched
+1076-03-07,linear_magnitude,364,62,I,10749,1105-08-11,Chichen Uxmal Tulum Cozumel,local
+1076-03-07,linear_magnitude,370,63,I,10926,1106-02-05,,unmatched
+1076-03-07,linear_magnitude,376,64,I,11103,1106-08-01,,unmatched
+1076-03-07,linear_magnitude,381,65,C,11251,1106-12-27,,unmatched
+1076-03-07,linear_magnitude,387,66,I,11428,1107-06-22,,unmatched
+1076-03-07,linear_magnitude,393,67,I,11605,1107-12-16,,unmatched
+1076-03-07,linear_magnitude,399,68,I,11782,1108-06-11,,unmatched
+1076-03-07,linear_magnitude,405,69,I,11959,1108-12-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,6,1,I,177,1083-10-14,,unmatched
+1083-04-19,linear_magnitude,12,2,I,354,1084-04-07,,unmatched
+1083-04-19,linear_magnitude,17,3,C,502,,,unmatched
+1083-04-19,linear_magnitude,23,4,C,679,1085-02-26,,unmatched
+1083-04-19,linear_magnitude,29,5,I,856,1085-08-23,,unmatched
+1083-04-19,linear_magnitude,35,6,I,1033,1086-02-16,Tulum Cozumel,network_only
+1083-04-19,linear_magnitude,41,7,I,1211,1086-08-12,,unmatched
+1083-04-19,linear_magnitude,47,8,I,1388,1087-02-06,,unmatched
+1083-04-19,linear_magnitude,53,9,I,1565,1087-08-01,,unmatched
+1083-04-19,linear_magnitude,59,10,I,1742,1088-01-26,,unmatched
+1083-04-19,linear_magnitude,65,11,C,1919,1088-07-20,,unmatched
+1083-04-19,linear_magnitude,71,12,C,2096,,,unmatched
+1083-04-19,linear_magnitude,76,13,I,2244,1089-06-11,,unmatched
+1083-04-19,linear_magnitude,82,14,I,2422,1089-12-04,Chichen Uxmal,local
+1083-04-19,linear_magnitude,88,15,I,2599,1090-05-31,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,94,16,I,2776,1090-11-24,,unmatched
+1083-04-19,linear_magnitude,100,17,I,2953,1091-05-21,,unmatched
+1083-04-19,linear_magnitude,106,18,I,3130,1091-11-13,,unmatched
+1083-04-19,linear_magnitude,111,19,C,3278,1092-04-09,,unmatched
+1083-04-19,linear_magnitude,117,20,I,3455,1092-10-04,,unmatched
+1083-04-19,linear_magnitude,123,21,I,3632,1093-03-29,,unmatched
+1083-04-19,linear_magnitude,129,22,I,3809,1093-09-23,,unmatched
+1083-04-19,linear_magnitude,135,23,I,3987,1094-03-19,,unmatched
+1083-04-19,linear_magnitude,141,24,I,4164,1094-09-12,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,147,25,I,4341,1095-03-08,,unmatched
+1083-04-19,linear_magnitude,152,26,C,4489,,,unmatched
+1083-04-19,linear_magnitude,158,27,C,4666,1096-01-28,,unmatched
+1083-04-19,linear_magnitude,164,28,I,4843,1096-07-22,,unmatched
+1083-04-19,linear_magnitude,170,29,I,5021,1097-01-16,,unmatched
+1083-04-19,linear_magnitude,176,30,I,5198,1097-07-11,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,182,31,I,5375,1098-01-05,,unmatched
+1083-04-19,linear_magnitude,188,32,I,5552,1098-07-01,,unmatched
+1083-04-19,linear_magnitude,194,33,I,5729,1098-12-25,,unmatched
+1083-04-19,linear_magnitude,200,34,C,5906,1099-06-21,,unmatched
+1083-04-19,linear_magnitude,206,35,C,6083,1099-12-14,,unmatched
+1083-04-19,linear_magnitude,211,36,I,6231,1100-05-11,,unmatched
+1083-04-19,linear_magnitude,217,37,I,6409,1100-11-03,,unmatched
+1083-04-19,linear_magnitude,223,38,I,6586,1101-04-30,,unmatched
+1083-04-19,linear_magnitude,229,39,I,6763,1101-10-24,,unmatched
+1083-04-19,linear_magnitude,235,40,I,6940,1102-04-19,,unmatched
+1083-04-19,linear_magnitude,241,41,I,7117,1102-10-13,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,246,42,C,7265,1103-03-10,,unmatched
+1083-04-19,linear_magnitude,252,43,I,7442,1103-09-03,,unmatched
+1083-04-19,linear_magnitude,258,44,I,7619,1104-02-27,,unmatched
+1083-04-19,linear_magnitude,264,45,I,7796,1104-08-22,,unmatched
+1083-04-19,linear_magnitude,270,46,I,7973,1105-02-16,,unmatched
+1083-04-19,linear_magnitude,276,47,I,8150,1105-08-11,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,282,48,I,8327,1106-02-05,,unmatched
+1083-04-19,linear_magnitude,287,49,C,8475,,,unmatched
+1083-04-19,linear_magnitude,293,50,C,8652,1106-12-27,,unmatched
+1083-04-19,linear_magnitude,299,51,I,8829,1107-06-22,,unmatched
+1083-04-19,linear_magnitude,305,52,I,9007,1107-12-16,,unmatched
+1083-04-19,linear_magnitude,311,53,I,9184,1108-06-11,,unmatched
+1083-04-19,linear_magnitude,317,54,I,9361,1108-12-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,323,55,I,9538,1109-05-31,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,329,56,I,9715,1109-11-24,,unmatched
+1083-04-19,linear_magnitude,335,57,C,9892,1110-05-20,,unmatched
+1083-04-19,linear_magnitude,340,58,I,10040,1110-10-15,,unmatched
+1083-04-19,linear_magnitude,346,59,I,10217,1111-04-10,,unmatched
+1083-04-19,linear_magnitude,352,60,I,10395,1111-10-04,Chichen Uxmal Tulum Cozumel,local
+1083-04-19,linear_magnitude,358,61,I,10572,1112-03-29,,unmatched
+1083-04-19,linear_magnitude,364,62,I,10749,1112-09-22,,unmatched
+1083-04-19,linear_magnitude,370,63,I,10926,1113-03-19,,unmatched
+1083-04-19,linear_magnitude,376,64,I,11103,1113-09-11,,unmatched
+1083-04-19,linear_magnitude,381,65,C,11251,1114-02-07,,unmatched
+1083-04-19,linear_magnitude,387,66,I,11428,1114-08-02,,unmatched
+1083-04-19,linear_magnitude,393,67,I,11605,1115-01-27,,unmatched
+1083-04-19,linear_magnitude,399,68,I,11782,1115-07-23,,unmatched
+1083-04-19,linear_magnitude,405,69,I,11959,1116-01-16,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_magnitude,6,1,I,177,1116-07-11,,unmatched
+1116-01-16,linear_magnitude,12,2,I,354,1117-01-04,,unmatched
+1116-01-16,linear_magnitude,17,3,C,502,,,unmatched
+1116-01-16,linear_magnitude,23,4,C,679,1117-11-25,,unmatched
+1116-01-16,linear_magnitude,29,5,I,856,1118-05-22,,unmatched
+1116-01-16,linear_magnitude,35,6,I,1033,1118-11-15,,unmatched
+1116-01-16,linear_magnitude,41,7,I,1211,1119-05-11,,unmatched
+1116-01-16,linear_magnitude,47,8,I,1388,1119-11-04,,unmatched
+1116-01-16,linear_magnitude,53,9,I,1565,1120-04-29,,unmatched
+1116-01-16,linear_magnitude,59,10,I,1742,1120-10-24,,unmatched
+1116-01-16,linear_magnitude,65,11,C,1919,1121-04-18,,unmatched
+1116-01-16,linear_magnitude,71,12,C,2096,1121-10-13,,unmatched
+1116-01-16,linear_magnitude,76,13,I,2244,1122-03-10,,unmatched
+1116-01-16,linear_magnitude,82,14,I,2422,1122-09-02,,unmatched
+1116-01-16,linear_magnitude,88,15,I,2599,1123-02-27,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_magnitude,94,16,I,2776,1123-08-22,,unmatched
+1116-01-16,linear_magnitude,100,17,I,2953,1124-02-17,,unmatched
+1116-01-16,linear_magnitude,106,18,I,3130,1124-08-11,,unmatched
+1116-01-16,linear_magnitude,111,19,C,3278,1125-01-06,,unmatched
+1116-01-16,linear_magnitude,117,20,I,3455,1125-07-02,,unmatched
+1116-01-16,linear_magnitude,123,21,I,3632,1125-12-26,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_magnitude,129,22,I,3809,1126-06-22,,unmatched
+1116-01-16,linear_magnitude,135,23,I,3987,1126-12-15,,unmatched
+1116-01-16,linear_magnitude,141,24,I,4164,1127-06-11,,unmatched
+1116-01-16,linear_magnitude,147,25,I,4341,1127-12-05,,unmatched
+1116-01-16,linear_magnitude,152,26,C,4489,,,unmatched
+1116-01-16,linear_magnitude,158,27,C,4666,1128-10-25,,unmatched
+1116-01-16,linear_magnitude,164,28,I,4843,1129-04-20,,unmatched
+1116-01-16,linear_magnitude,170,29,I,5021,1129-10-15,,unmatched
+1116-01-16,linear_magnitude,176,30,I,5198,1130-04-09,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_magnitude,182,31,I,5375,1130-10-04,,unmatched
+1116-01-16,linear_magnitude,188,32,I,5552,1131-03-30,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_magnitude,194,33,I,5729,1131-09-23,,unmatched
+1116-01-16,linear_magnitude,200,34,C,5906,1132-03-19,,unmatched
+1116-01-16,linear_magnitude,206,35,C,6083,1132-09-11,,unmatched
+1116-01-16,linear_magnitude,211,36,I,6231,1133-02-07,,unmatched
+1116-01-16,linear_magnitude,217,37,I,6409,1133-08-02,,unmatched
+1116-01-16,linear_magnitude,223,38,I,6586,1134-01-27,,unmatched
+1116-01-16,linear_magnitude,229,39,I,6763,1134-07-23,,unmatched
+1116-01-16,linear_magnitude,235,40,I,6940,1135-01-16,,unmatched
+1116-01-16,linear_magnitude,241,41,I,7117,1135-07-12,,unmatched
+1116-01-16,linear_magnitude,246,42,C,7265,1135-12-06,,unmatched
+1116-01-16,linear_magnitude,252,43,I,7442,1136-06-01,,unmatched
+1116-01-16,linear_magnitude,258,44,I,7619,1136-11-25,,unmatched
+1116-01-16,linear_magnitude,264,45,I,7796,1137-05-21,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_magnitude,270,46,I,7973,1137-11-15,,unmatched
+1116-01-16,linear_magnitude,276,47,I,8150,1138-05-10,,unmatched
+1116-01-16,linear_magnitude,282,48,I,8327,1138-11-04,,unmatched
+1116-01-16,linear_magnitude,287,49,C,8475,1139-03-31,,unmatched
+1116-01-16,linear_magnitude,293,50,C,8652,1139-09-25,,unmatched
+1116-01-16,linear_magnitude,299,51,I,8829,1140-03-20,Chichen Uxmal Tulum Cozumel,local
+1116-01-16,linear_magnitude,305,52,I,9007,1140-09-13,,unmatched
+1116-01-16,linear_magnitude,311,53,I,9184,1141-03-10,,unmatched
+1116-01-16,linear_magnitude,317,54,I,9361,1141-09-02,,unmatched
+1116-01-16,linear_magnitude,323,55,I,9538,1142-02-27,,unmatched
+1116-01-16,linear_magnitude,329,56,I,9715,1142-08-22,,unmatched
+1116-01-16,linear_magnitude,335,57,C,9892,,,unmatched
+1116-01-16,linear_magnitude,340,58,I,10040,1143-07-14,,unmatched
+1116-01-16,linear_magnitude,346,59,I,10217,1144-01-06,,unmatched
+1116-01-16,linear_magnitude,352,60,I,10395,1144-07-02,,unmatched
+1116-01-16,linear_magnitude,358,61,I,10572,1144-12-26,,unmatched
+1116-01-16,linear_magnitude,364,62,I,10749,1145-06-22,,unmatched
+1116-01-16,linear_magnitude,370,63,I,10926,1145-12-15,,unmatched
+1116-01-16,linear_magnitude,376,64,I,11103,1146-06-11,,unmatched
+1116-01-16,linear_magnitude,381,65,C,11251,1146-11-06,,unmatched
+1116-01-16,linear_magnitude,387,66,I,11428,1147-05-01,,unmatched
+1116-01-16,linear_magnitude,393,67,I,11605,1147-10-26,,unmatched
+1116-01-16,linear_magnitude,399,68,I,11782,1148-04-20,,unmatched
+1116-01-16,linear_magnitude,405,69,I,11959,1148-10-14,Chichen Uxmal Tulum Cozumel,local

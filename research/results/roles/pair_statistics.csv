@@ -1,0 +1,8 @@
+quantity,value
+reported_chi_square,12.9486
+reported_probability,0.00017
+reported_chi_square_upper_tail_df1,0.0003201608
+pearson_chi_square,5.6980519481
+pearson_upper_tail_df1,0.016983753
+fisher_one_sided,0.0247987118
+fisher_two_sided,0.0407407407

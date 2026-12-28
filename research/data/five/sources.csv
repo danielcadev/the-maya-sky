@@ -1,0 +1,27 @@
+id,source,locator,url,consulted_file_sha256
+D53,SLUB facsimile,"Images 54–61, especially D53a and D57a",https://digital.slub-dresden.de/id280742827/56,
+D-F,Foerstemann facsimile,PDF pages 6–13,https://www.famsi.org/mayawriting/codices/pdf/5_dresden_fors_schele_pp46-59.pdf,
+G,Guthe 1921,Tables I–II and pages 7–9,https://www.gutenberg.org/files/42346/42346-h/42346-h.htm,f9e3930138ddb15d9c395df081e90a35d64f9b9e32470dc380b81e99f4922ae8
+JL,Justeson and Lowry 2025,"Methods and figures 1, 2, 5–9",https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13141895/fullTextXML,30c6e52e7904d2a0e945ef0564307e3667cb11105dfc64c550978ce903a8bdd8
+JL-E,Erratum 2026,Figure 7,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674494/fullTextXML,61fcb917e9d47df2610375d91e6526fb7acdec967794e4f5ee2fbd16d83457be
+JL-S,Justeson and Lowry 2025 supplement,"S1, S2, methods",https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13141895/supplementaryFiles,2d11a128102f57461397c5cca274600f497ac8dd20204b2ecb1f0a13b8f284e1
+I23,Iwaniszewski 2023,Tables 2–3 and 5–8,https://camjol.info/index.php/CE/article/download/17083/20356,
+I24,Iwaniszewski 2024,Pages 246–248,https://revistas.unlp.edu.ar/cosmovisiones/article/download/14977/16746/77734,ba9d8e8991f5bea150bf9e4bcb2a1a44f248464f4260bd04bac31b7994c5ec44
+I25,Iwaniszewski 2025,Table 1,https://revistas.unlp.edu.ar/cosmovisiones/article/download/16911/19149/90812,40056c8c39dd435d106531b16c280e6415b40b96440dddb580d9cce58e26ea80
+T96,Thurston 1996,Pages 34–35,https://www.dioi.org/j602.pdf,1a4dc06cb7f8fe0ffb5e194e349c82770ed8b5a625aa0c4dea70098c1785bce0
+X,Saturno et al. 2012,"Page 715, figure 2",https://www.latinamericanstudies.org/maya/maya-astronomical-tables.pdf,b912a1f4c28863b1c66e0cc4fe9a6cf2a4e608d5c27a498e1c4ebce11b410862
+X-S,Saturno et al. Spanish account,East wall discussion,https://www.asociaciontikal.com/simposio-26-ano-2012-2/003-orden-del-cosmos-pintando-entre-el-pasado-mitico-y-el-futuro-matematico-en-los-murales-de-san-bartolo-y-de-xultun-william-a-saturno-david-stuart-y-anthony-aveni-simposio-26-2012/,67b62f5ea3e32593861e6013e634334fb258ba988e66bb3eb0f7091439e4d58b
+X-D,Zender and Skidmore 2012,"Figures 7 and 11, drawing by D. Stuart",https://www.mesoweb.com/es/informes/Xultun.pdf,491c3e995b77fba5dab3099fc5e666259f349f576a02a230cfd850e6b27ec298
+X-P,"Iwaniszewski, Palenque",Figures 3–4 and pages 77–81. Complete volume,https://wuw.pl/data/include/cms/Estudios_Latinoamericanos_2020_40.pdf,ec3e3e32c0959c19d6ab01f8852678cfbaa3eb09e7bf432f245bf6a21f325eb1
+X-N,"Iwaniszewski, Piedras Negras","Pages 44–45, table 2",https://sedici.unlp.edu.ar/bitstream/handle/10915/132369/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1,a6740b68378fa6b78bcae49a68da150c05ec193dfdcffc05f1a5695ac068d3ba
+X-Y,"Iwaniszewski, Yaxchilan",Table 2 and discussion of Stela 11,https://juniperpublishers.com/gjaa/pdf/GJAA.MS.ID.555848.pdf,cb6bab3f649ff7469db4acb044709e8f714036b261a5f20b472ab93061e4e523
+T31,Teeple,Lunar calculations and eclipse discussion,https://www.mesoweb.com/publications/CAA/CAA02.pdf,d37af8b17df28a68200311019b1150c92e3acf7c22a06713e02e0bdb783787e3
+M-R,"Madrid, Rosny facsimile",Plates 12–18,https://www.famsi.org/mayawriting/codices/pdf/1_madrid_rosny_bb_pp.01-21.pdf,19e622c3e24657d6e6b1ca9f7bdf07868d31782144a55589237df86e29e9a7a4
+M16,Milbrath 2016,Pages 20–21 including note 7 and tables 1–2,https://revistas-filologicas.unam.mx/estudios-cultura-maya/index.php/ecm/article/download/738/764/990,3df652a21769d2712b2308e75329e5be4863f8d9cf715a4f2c228337f81af2cd
+M17,Milbrath 2017,"Pages 491–493, 498–499, tables 1–2. Article text in web view",https://www.academia.edu/36311988/MAYA_ASTRONOMICAL_OBSERVATIONS_AND_THE_AGRICULTURAL_CYCLE_IN_THE_POSTCLASSIC_MADRID_CODEX,
+BB,Bricker and Bricker 2011,Book record only. Table 11-17 accessed via M17,https://www.amphilsoc.org/publications/astronomy-maya-codices,
+L,Love 2018,Abstract,https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/eclipse-glyph-in-maya-text-and-iconography-a-century-of-misinterpretation/113930546F82546FC152BD8C61A4C621,
+S,Santa Elena Poco Uinic,Epigraphic analysis of the 790 eclipse,https://mayadecipherment.com/2024/04/05/the-solar-eclipse-record-from-santa-elena-poco-uinic/,6e2b8e03ea8ba2b5a34b44d422e06153e66043567ce95276bc5343b311bc2efd
+K,Scandar 2024,Colonial diagrams in the Kaua manuscript,https://boletinmuseoprecolombino.cl/html/art-07-scandar-29-2/,60d968848031374b3d0c81f1fd59f4043b6bd585e6524f58811bff42b2fea934
+NASA,NASA GSFC,Solar catalog. See data/restarts/sources.csv for individual hashes,https://eclipse.gsfc.nasa.gov/SEcat5/SE0901-1000.html,
+MOON,NASA GSFC,Phases. See data/restarts/sources.csv,https://eclipse.gsfc.nasa.gov/phase/phases0901.html,

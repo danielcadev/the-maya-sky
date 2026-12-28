@@ -1,0 +1,13 @@
+column,register,slub_image,facsimile_pdf_page,position,upper,lower,note
+3,53a,56,8,third before first picture,1.7.2,7.8,Two dots over the red bar and three above the black bar
+26,57a,60,12,fourth before picture,12.8.8,8.17,Three dots above the red bar and two above three black bars
+49,54b,57,9,fourth before picture,1.3.9.14,7.8,Two dots above the red bar and three above the black bar
+50,54b,57,9,right of picture,1.4.0.11,7.17,Lower group affected by wear at right edge
+58,55b,58,10,rightmost,1.7.15.19,7.8,Five-month step at the end of the row
+64,57b,60,12,second before picture,1.10.15.2,8.17,This station precedes the five-month step in column 65
+30,58a,61,13,rightmost before the margin,14.7.17,8.17,Facsimile check of the 176-month station for the high-area control
+37,52b,55,7,first after picture,17.14.8,8.17,Station six months before 223
+38,52b,55,7,second after picture,18.5.5,8.17,Proposed short restart
+59,56b,59,11,first after picture,1.8.6.16,8.17,Station at month 346
+60,56b,59,11,second after picture,1.8.15.14,8.17,Station six months before 358
+61,56b,59,11,third after picture,1.9.6.11,8.17,Proposed long restart

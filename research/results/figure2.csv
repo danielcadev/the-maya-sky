@@ -1,0 +1,124 @@
+rule,nasa_date,fig2_date,sites
+geometry,1043-06-09,1043-06-09,Chichen Uxmal Tulum Cozumel
+geometry,1048-09-10,1048-09-10,Chichen Uxmal Tulum Cozumel
+geometry,1050-01-25,1050-01-25,Chichen Uxmal Tulum Cozumel
+geometry,1051-07-10,,Chichen Uxmal Tulum Cozumel
+geometry,1055-04-29,,Chichen Uxmal Tulum Cozumel
+geometry,1057-09-01,,Chichen Uxmal Tulum Cozumel
+geometry,1061-12-14,1061-12-14,Chichen Uxmal Tulum Cozumel
+geometry,1062-12-03,1062-12-02,Chichen Uxmal Tulum Cozumel
+geometry,1064-04-19,,Chichen Uxmal Tulum Cozumel
+geometry,1065-10-02,1065-10-02,Chichen Uxmal Tulum Cozumel
+geometry,1072-05-20,,Chichen Uxmal Tulum Cozumel
+geometry,1076-03-07,1076-03-07,Chichen Uxmal Tulum Cozumel
+geometry,1077-02-25,1077-02-25,Chichen Uxmal Tulum Cozumel
+geometry,1079-07-01,1079-07-01,Chichen Uxmal Tulum Cozumel
+geometry,1083-04-19,1083-04-19,Chichen Uxmal Tulum Cozumel
+geometry,1086-02-16,,Chichen Uxmal Tulum Cozumel
+geometry,1089-12-04,,Chichen Uxmal Tulum Cozumel
+geometry,1090-05-31,1090-05-31,Chichen Uxmal Tulum Cozumel
+geometry,1094-09-12,1094-09-12,Chichen Uxmal Tulum Cozumel
+geometry,1097-07-11,1097-07-11,Chichen Uxmal Tulum Cozumel
+geometry,1098-07-01,,Chichen Uxmal Tulum Cozumel
+geometry,1102-10-13,1102-10-13,Chichen Uxmal Tulum Cozumel
+geometry,1104-02-27,,Chichen Uxmal Tulum Cozumel
+geometry,1105-08-11,1105-08-11,Chichen Uxmal Tulum Cozumel
+geometry,1108-12-04,,Chichen Uxmal Tulum Cozumel
+geometry,1109-05-31,,Chichen Uxmal Tulum Cozumel
+geometry,1111-10-04,,Chichen Uxmal Tulum Cozumel
+geometry,1116-01-16,1116-01-16,Chichen Uxmal Tulum Cozumel
+geometry,1117-01-04,,Chichen Uxmal Tulum Cozumel
+geometry,1123-02-27,1123-02-27,Chichen Uxmal Tulum Cozumel
+geometry,1125-12-26,,Chichen Uxmal Tulum Cozumel
+geometry,1127-06-11,,Chichen Uxmal Tulum Cozumel
+geometry,1130-04-09,1130-04-09,Chichen Uxmal Tulum Cozumel
+geometry,1131-03-30,1131-03-30,Chichen Uxmal Tulum Cozumel
+geometry,1137-05-21,1137-05-21,Chichen Uxmal Tulum Cozumel
+geometry,1138-11-04,,Chichen Uxmal Tulum Cozumel
+geometry,1140-03-20,1140-03-20,Chichen Uxmal Tulum Cozumel
+geometry,1142-08-22,,Chichen Uxmal Tulum Cozumel
+geometry,1144-07-02,,Chichen Uxmal Tulum Cozumel
+geometry,1148-10-14,,Chichen Uxmal Tulum Cozumel
+area50,1043-06-09,1043-06-09,Chichen Uxmal Tulum
+area50,1048-09-10,1048-09-10,
+area50,1050-01-25,1050-01-25,Chichen Uxmal Tulum Cozumel
+area50,1057-09-01,,Chichen Uxmal Tulum Cozumel
+area50,1061-12-14,1061-12-14,
+area50,1062-12-03,1062-12-02,Chichen Uxmal Tulum Cozumel
+area50,1064-04-19,,Chichen Uxmal Tulum Cozumel
+area50,1065-10-02,1065-10-02,Chichen Uxmal Tulum Cozumel
+area50,1076-03-07,1076-03-07,
+area50,1077-02-25,1077-02-25,Chichen Uxmal Tulum Cozumel
+area50,1079-07-01,1079-07-01,Chichen Uxmal Tulum Cozumel
+area50,1083-04-19,1083-04-19,Chichen Uxmal Tulum Cozumel
+area50,1090-05-31,1090-05-31,
+area50,1094-09-12,1094-09-12,Chichen Uxmal Tulum Cozumel
+area50,1097-07-11,1097-07-11,Chichen Uxmal Tulum Cozumel
+area50,1102-10-13,1102-10-13,Chichen Uxmal Tulum Cozumel
+area50,1105-08-11,1105-08-11,Chichen Uxmal Tulum Cozumel
+area50,1109-05-31,,Chichen Uxmal Tulum Cozumel
+area50,1111-10-04,,Chichen Uxmal Tulum Cozumel
+area50,1116-01-16,1116-01-16,Chichen Uxmal Tulum Cozumel
+area50,1123-02-27,1123-02-27,
+area50,1130-04-09,1130-04-09,Chichen Uxmal Tulum Cozumel
+area50,1131-03-30,1131-03-30,Chichen Uxmal Tulum Cozumel
+area50,1137-05-21,1137-05-21,Chichen Uxmal Tulum Cozumel
+area50,1140-03-20,1140-03-20,Chichen Uxmal Tulum Cozumel
+linear_area,1043-06-09,1043-06-09,Chichen Uxmal Tulum Cozumel
+linear_area,1048-09-10,1048-09-10,Chichen Uxmal Tulum Cozumel
+linear_area,1050-01-25,1050-01-25,Chichen Uxmal Tulum Cozumel
+linear_area,1057-09-01,,Chichen Uxmal Tulum Cozumel
+linear_area,1061-12-14,1061-12-14,
+linear_area,1062-12-03,1062-12-02,
+linear_area,1064-04-19,,Chichen Uxmal Tulum Cozumel
+linear_area,1065-10-02,1065-10-02,Uxmal
+linear_area,1076-03-07,1076-03-07,Chichen Uxmal Tulum Cozumel
+linear_area,1077-02-25,1077-02-25,Chichen Uxmal Tulum Cozumel
+linear_area,1079-07-01,1079-07-01,Chichen Uxmal Tulum Cozumel
+linear_area,1083-04-19,1083-04-19,Chichen Uxmal Tulum Cozumel
+linear_area,1090-05-31,1090-05-31,Chichen Uxmal Tulum Cozumel
+linear_area,1094-09-12,1094-09-12,Chichen Uxmal Tulum Cozumel
+linear_area,1097-07-11,1097-07-11,Chichen Uxmal Tulum Cozumel
+linear_area,1102-10-13,1102-10-13,Chichen Uxmal Tulum Cozumel
+linear_area,1105-08-11,1105-08-11,Chichen Uxmal Tulum Cozumel
+linear_area,1108-12-04,,Chichen Tulum Cozumel
+linear_area,1109-05-31,,Chichen Uxmal Tulum Cozumel
+linear_area,1111-10-04,,Chichen Uxmal Tulum Cozumel
+linear_area,1116-01-16,1116-01-16,Chichen Uxmal Tulum Cozumel
+linear_area,1123-02-27,1123-02-27,Chichen Uxmal Tulum Cozumel
+linear_area,1125-12-26,,Chichen Uxmal Tulum Cozumel
+linear_area,1130-04-09,1130-04-09,Chichen Uxmal Tulum Cozumel
+linear_area,1131-03-30,1131-03-30,Chichen Uxmal Tulum Cozumel
+linear_area,1137-05-21,1137-05-21,Chichen Uxmal Tulum Cozumel
+linear_area,1140-03-20,1140-03-20,Chichen Uxmal Tulum Cozumel
+linear_area,1148-10-14,,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1043-06-09,1043-06-09,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1048-09-10,1048-09-10,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1050-01-25,1050-01-25,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1057-09-01,,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1061-12-14,1061-12-14,Chichen Tulum Cozumel
+linear_magnitude,1062-12-03,1062-12-02,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1064-04-19,,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1065-10-02,1065-10-02,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1076-03-07,1076-03-07,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1077-02-25,1077-02-25,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1079-07-01,1079-07-01,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1083-04-19,1083-04-19,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1086-02-16,,Tulum Cozumel
+linear_magnitude,1089-12-04,,Chichen Uxmal
+linear_magnitude,1090-05-31,1090-05-31,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1094-09-12,1094-09-12,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1097-07-11,1097-07-11,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1102-10-13,1102-10-13,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1105-08-11,1105-08-11,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1108-12-04,,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1109-05-31,,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1111-10-04,,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1116-01-16,1116-01-16,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1123-02-27,1123-02-27,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1125-12-26,,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1130-04-09,1130-04-09,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1131-03-30,1131-03-30,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1137-05-21,1137-05-21,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1140-03-20,1140-03-20,Chichen Uxmal Tulum Cozumel
+linear_magnitude,1148-10-14,,Chichen Uxmal Tulum Cozumel

@@ -1,0 +1,21 @@
+series,side,extension,offset,within_row,distance,actual_gap,in_three_passes,name
+hypothetical,before,147,-127,3,0,147,0,3 Ahau
+hypothetical,before,148,-128,2,0,148,0,2 Cauac
+hypothetical,before,177,-157,38,13,177,0,12 Oc
+hypothetical,before,178,-158,37,14,178,0,11 Muluc
+hypothetical,before,catalog,-155,40,11,175,0,1 Eb
+hypothetical,after,147,846,1,0,147,0,1 Ben
+hypothetical,after,148,847,2,0,148,0,2 Ix
+hypothetical,after,177,876,31,11,177,0,5 Akbal
+hypothetical,after,178,877,32,12,178,0,6 Kan
+hypothetical,after,catalog,879,34,14,180,0,8 Cimi
+actual,before,147,-125,5,0,147,0,5 Ik
+actual,before,148,-126,4,0,148,0,4 Imix
+actual,before,177,-155,40,11,177,0,1 Eb
+actual,before,178,-156,39,12,178,0,13 Chuen
+actual,before,catalog,-155,40,11,177,0,1 Eb
+actual,after,147,848,3,0,147,0,3 Men
+actual,after,148,849,4,0,148,0,4 Cib
+actual,after,177,878,33,13,177,0,7 Chicchan
+actual,after,178,879,34,14,178,0,8 Cimi
+actual,after,catalog,879,34,14,178,0,8 Cimi

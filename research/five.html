@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five warnings? · The Maya Sky</title>
+<style>:root{--paper:#fbf8ee;--ink:#172f2b;--green:#006457;--rust:#923b25;--muted:#4e6056;--line:#c7c9b7;--cream:#f2efdf;--wash:#e3efe8;--serif:Georgia,"Liberation Serif",serif;--mono:"Liberation Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html{color:var(--ink);background:var(--paper);font:17px/1.58 system-ui,sans-serif;font-variant-numeric:tabular-nums;scroll-padding-top:16px}
+body,p,h1,h2,h3,figure{margin:0}
+a{color:var(--green);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover,summary:hover{color:var(--rust)}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+button,select,input,label,summary{cursor:pointer}
+button,select{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;color:var(--green);font-size:.87rem;min-height:44px;text-decoration:underline;text-underline-offset:.27em}
+.wrap{width:min(1056px,91%);margin:auto}
+.skip{position:absolute;top:-120px;left:4%;background:white;padding:9px;z-index:5}
+.skip:focus{top:6px}
+header{border-bottom:1px solid var(--line);border-top:5px solid var(--ink)}
+.mast,nav,.brand,.line,.settings,.toggle,.key,.key span,.plate-head,#chain{display:flex;align-items:center}
+.mast,.line,.plate-head{justify-content:space-between;gap:12px}
+.mast{min-height:66px}
+nav{gap:clamp(16px,3vw,40px);font-size:.88rem}
+.mast a{text-decoration:none;color:var(--ink)}
+.mast a:hover{color:var(--rust);text-decoration:underline}
+.brand{font:600 1.2rem var(--serif);gap:10px}
+.brand span{background:var(--green);border-radius:50%;width:26px;height:26px;box-shadow:inset -7px 1px var(--paper);border:1px solid var(--green)}
+.intro{display:grid;grid-template-columns:1fr auto;gap:6%;align-items:center;padding:44px 0 34px}
+.kicker,.stamp,.plate-head,.select,.row-head{font:600 .74rem/1.45 var(--mono);text-transform:uppercase;letter-spacing:.067em}
+.kicker,.stamp,h2 span{color:var(--rust)}
+h1,h2,h3,.lead,aside strong{font-family:var(--serif);font-weight:400;text-wrap:balance;line-height:1.08}
+h1{margin:12px 0 14px;font-size:clamp(2.6rem,5.35vw,3.98rem);letter-spacing:-.04em}
+.lead{line-height:1.35;font-size:clamp(1.15rem,2vw,1.36rem);max-width:68ch;text-wrap:pretty}
+aside{border-left:1px solid var(--line);padding-left:40px;text-align:center;font:.85rem var(--mono);color:var(--muted)}
+aside strong{display:block;font-size:4.6rem;color:var(--green);margin:0 0 5px}
+section,footer{padding:32px 0 38px;border-top:1.6px solid var(--ink)}
+section:first-of-type{padding-top:18px}
+h2{font-size:clamp(1.6rem,3.2vw,2.15rem);letter-spacing:-.024em}
+h2 span{font:500 .94rem var(--mono);vertical-align:.25em;margin-right:10px}
+h3{font-size:1.54rem;margin-bottom:10px}
+section>p,details p,footer p{max-width:78ch;margin:14px 0}
+.settings{flex-wrap:wrap;gap:8px clamp(12px,3.15vw,40px);margin:13px 0 19px;align-items:flex-end}
+.select,.toggle,.key,.plate-head,.row-head,.hint,.external{color:var(--muted)}
+.select{display:grid;gap:4px}
+select{background:transparent;border:1px solid #89968a;border-radius:4px;min-height:45px;font:500 .95rem system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink);padding:6px 22px 6px 10px;max-width:100%}
+.toggle{gap:10px;min-height:45px;font-size:.93rem;color:var(--ink)}
+input{accent-color:var(--green);width:20px;height:20px;margin:0;flex-shrink:0}
+#size{line-height:45px;margin-left:auto;letter-spacing:.025em}
+figure{background:var(--cream);padding:16px 28px 12px;border-radius:5px}
+.plate-head{border-bottom:1px solid var(--line);padding:0 0 8px}
+.track{display:grid;grid-template-columns:34px repeat(7,1fr) 42px;align-items:center;text-align:center;min-height:70px}
+.track+.track{border-top:1px solid #d9d9c8}
+.track>b:first-child{font:1.05rem var(--serif);text-align:left;color:var(--muted)}
+.track>b:last-child{font:2.1rem var(--serif);text-align:right}
+.track>b.five{color:var(--rust)}
+.cell{position:relative;display:flex;justify-content:center}
+.cell:after{content:"";width:100%;position:absolute;left:50%;top:50%;height:1px;background:#97ab9e}
+.cell:nth-last-child(2):after{display:none}
+.cell.link:after{background:var(--green);height:2px}
+.cell span,.key i{display:grid;border-radius:50%;background:var(--cream);place-items:center;color:#4f5f54;border:1.6px solid #798879;width:48px;aspect-ratio:1;font:600 1rem var(--mono);position:relative;z-index:1}
+span.on,.key i.on{color:white;background:var(--green);border-color:var(--green)}
+span.ghost,.key i.ghost{color:var(--rust);border:2px dashed var(--rust)}
+span.ghost.on,.key i.ghost.on{background:var(--rust);color:white;border-color:var(--cream);outline:1px solid var(--rust)}
+.key{border-top:1px solid var(--line);gap:8px 24px;flex-wrap:wrap;padding:10px 0 0;font-size:.82rem}
+.key span{gap:8px}
+.key i{width:15px}
+.outcome{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:18px 0 22px}
+.outcome p{font-size:.95rem}
+.outcome strong,.inspection strong,#rank strong{color:var(--green)}
+details{border-top:1px solid var(--line);padding:4px 0;font-size:.95rem}
+details[open]{padding-bottom:20px}
+summary{color:var(--green);font-weight:600;min-height:44px;padding:10px 0}
+.settings2{display:grid;grid-template-columns:1fr 1.75fr 2.25fr;gap:20px;margin:23px 0 10px}
+.hint{font-size:.86rem;line-height:1.5}
+#measure{min-height:2.9em;max-width:95ch}
+.row{display:grid;align-items:center;text-align:right;grid-template-columns:1fr 3.6fr 1fr 1fr .8fr;gap:2.5%;border-bottom:1px solid var(--line);padding:10px 16px;font:1.08rem var(--mono)}
+.row.row-head{font-size:.76rem;line-height:1.26;letter-spacing:.03em;background:var(--cream)}
+.row>*:nth-child(-n+2){text-align:left}
+.row button{font-size:1.18rem;font-weight:700;min-width:44px}
+.row.chosen{background:var(--wash);box-shadow:inset 4px 0 var(--green)}
+.row.chosen button{text-decoration:none;color:var(--ink)}
+.cover{display:grid;align-items:center;grid-template-columns:1fr 9ch;gap:10px}
+.cover span{height:12px;background:#d2dccc}
+.cover i{display:block;height:100%;background:var(--green)}
+#rank{font-size:.97rem}
+.inspection{padding:20px 26px 23px;border-left:3px solid var(--green);margin:20px 0 24px;background:var(--wash)}
+#chain{flex-wrap:wrap;gap:10px;padding:4px 2px 10px}
+#chain span{font:500 1rem var(--mono);width:36px;text-align:center;line-height:33px;border-radius:3px;border:1px solid #86a597}
+#chain .five{color:var(--rust);outline:1px solid var(--rust);outline-offset:2px;border-color:var(--rust);font-weight:bold}
+#cost{margin-top:12px;max-width:77ch}
+.sequence{margin:24px 0 20px;max-width:820px}
+.sequence div{display:grid;align-items:center;grid-template-columns:2.8fr repeat(5,1fr);border-bottom:1px solid var(--line);font-size:.93rem}
+.sequence strong{text-align:center;font:600 1.15rem var(--mono);padding:10px 0}
+.sequence strong:nth-last-child(-n+2){color:var(--rust);background:var(--cream)}
+.sequence div:last-child strong:nth-last-child(-n+2){color:var(--green);background:var(--wash)}
+table{border-collapse:collapse;text-align:left;max-width:100%;width:650px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px}
+tr.match{background:var(--wash)}
+footer p{max-width:90ch}
+@media(max-width:850px){
+ .intro{padding:32px 0 30px;gap:3%}aside{padding-left:15px;font-size:.73rem}.stamp{font-size:.68rem}
+ .settings{gap:5px 22px}.settings2{gap:10px}#size{display:none}
+ .row{grid-template-columns:1fr 3fr 1fr 1fr .8fr;gap:2%}.toggle{font-size:.86rem}
+ .settings2{grid-template-columns:1fr 1.7fr}.settings2 label:last-child{grid-column:1/3}
+}
+@media(max-width:680px){
+ html{font-size:16px}.wrap{width:92%}.mast{min-height:58px}.brand{font-size:1.05rem;gap:6px}.brand span{width:20px;height:20px}
+ nav{gap:14px;font-size:.82rem}nav a:nth-child(2){display:none}
+ .intro{display:block;padding:26px 0 22px}aside{display:none}.kicker{font-size:.68rem;letter-spacing:.035em}
+ h1{font-size:clamp(2.05rem,9.7vw,3rem);margin:10px 0}.lead{font-size:1.14rem}
+ .line{align-items:start}h2 span{margin-right:3px;font-size:.8rem}h2{font-size:1.48rem}#reset{min-width:74px;font-size:.78rem}
+ .settings,.settings2{display:grid;grid-template-columns:1fr 1.48fr;gap:1px 10px;margin:12px 0}
+ .select{min-width:0}select{font-size:1rem;width:100%;min-width:0;padding:6px 3px}
+ .settings:not(.settings2) .select{grid-column:1/-1}.settings2{gap:9px}.settings2 label:nth-child(2) select{font-size:.88rem}
+ .toggle{gap:7px;line-height:1.25;padding:6px 0}.toggle input{width:18px;height:18px}
+ figure{padding:11px 8px 12px;margin:0 -4px}.plate-head{font-size:.67rem}
+ .track{min-height:54px;grid-template-columns:20px repeat(7,1fr) 24px}
+ .track>b:first-child{font-size:.83rem}.track>b:last-child{font-size:1.65rem}.cell span{width:clamp(31px,9vw,43px);font-size:clamp(.75rem,3.42vw,.92rem);letter-spacing:-.04em}
+ .key{display:grid;grid-template-columns:1fr 1.25fr;gap:6px;font-size:.73rem}.key i{width:13px}
+ .outcome{display:block;padding:15px 0}.outcome p+p{margin-top:10px}
+ .row{padding:7px;gap:1.8%;font-size:.92rem;grid-template-columns:1fr 1.55fr 1fr 1.15fr .87fr}
+ .row button{font-size:1rem}.row.row-head{font-size:.65rem;letter-spacing:0}
+ .cover{display:flex;flex-direction:column-reverse;align-items:start;gap:3px;font-size:.85rem}
+ .cover span{height:7px;width:100%}
+ .inspection{padding:16px 14px}#chain{gap:8px}#chain span{width:27px;line-height:27px}
+ .sequence div{grid-template-columns:2.85fr repeat(5,1fr);font-size:.8rem;line-height:1.2}
+ .sequence strong{padding:15px 0;font-size:1rem}th,td{padding:7px 3px;font-size:.79rem}section,footer{padding:26px 0}
+}
+@media(max-width:380px){
+ .row.row-head{font-size:.6rem}.row{gap:4px}.settings2{grid-template-columns:1fr 2fr}
+ .toggle{font-size:.79rem}.settings{gap:0 5px}.track{grid-template-columns:15px repeat(7,1fr) 18px}.cell span{width:29px;font-size:.7rem}
+ th,td{font-size:.72rem}.cover{font-size:.75rem}
+}
+@media print{body{background:white}header,button#reset{display:none}figure,.row,.outcome,.inspection,details{break-inside:avoid}*{print-color-adjust:exact}html{font-size:12px}.wrap{width:96%}}
+
+#years{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0;font:500 .94rem var(--mono)}
+#years span{padding:3px 8px;border:1px solid #86a597}
+#lunar .lrow{display:grid;grid-template-columns:30px repeat(7,1fr) 62px;align-items:center;min-height:73px}
+.lrow+.lrow{border-top:1px solid var(--line)}
+.lrow>b:first-child{font:1rem var(--serif);color:var(--muted)}
+.lrow>b:last-child{text-align:right;font:500 1.2rem var(--mono)}
+.lrow .cell.edge span{outline:1px solid var(--rust);outline-offset:3px}
+#cosmos .select{width:min(100%,335px);margin-bottom:14px}
+@media(max-width:680px){
+  #lunar .lrow{grid-template-columns:16px repeat(7,1fr) 34px;min-height:55px}
+  .lrow>b:last-child,.lrow>b:first-child{font-size:.77rem}
+  .lrow .cell.edge span{outline-offset:1px}
+  #lunar .cell span{width:clamp(27px,8vw,42px)}
+  #handoff .plate-head{font-size:.58rem;letter-spacing:.02em}
+  #handoff .key span:last-child{grid-column:1/-1}
+}
+.orderTable{display:grid;grid-template-columns:minmax(280px,1fr) 1.15fr;gap:4%;align-items:center;max-width:980px}
+.orderTable table{width:100%;margin:0}
+.orderTable td:nth-child(2){color:var(--green)}
+.orderTable td:nth-child(3){color:var(--rust)}
+#orderNote{font:1.32rem/1.24 var(--serif)}
+@media(max-width:720px){.orderTable{display:block}.orderTable td,.orderTable th{font-size:.85rem}}</style>
+</head>
+<body>
+<a class="skip" href="#plate">Skip to the experiment</a>
+<header><div class="wrap mast">
+ <a class="brand" href="README.md"><span aria-hidden="true"></span>The Maya Sky</a>
+ <nav aria-label="Research"><a href="#restarts">Restarts</a><a href="#witnesses">Other texts</a><a href="Five-Brief.pdf">Brief ↗</a></nav>
+</div></header>
+<noscript>This local experiment needs JavaScript. Read the <a href="Five-Brief.pdf">illustrated brief</a> for the findings.</noscript>
+<main class="wrap">
+<div class="intro">
+ <div><p class="kicker">Dresden Codex &nbsp; / &nbsp; Eclipse table &nbsp; / &nbsp; Study 04</p>
+ <h1>Where does a run of five end?</h1>
+ <p class="lead">Five warnings six lunations apart span 24 lunar months. To count exactly five, both neighbors must be out. The two apparent fives depend on which months we allow.</p></div>
+ <aside><span class="stamp">D53a &nbsp;·&nbsp; Column 4</span><strong>23</strong><span>lunations &nbsp; / &nbsp; 679 days</span></aside>
+</div>
+<section id="plate" aria-labelledby="fold-title">
+<div class="line"><h2 id="fold-title"><span>01</span> Three sections, 135 months apart</h2><button type="button" id="reset">Reset study</button></div>
+<div class="settings">
+ <label class="select">Station list<select id="reading">
+ <option value="base55">Reference · 55</option><option value="band5">Five swaps · 55</option>
+ <option value="band6" selected>Six swaps · 55</option><option value="upper3">Upper totals · 55</option></select></label>
+ <label class="toggle"><input type="checkbox" id="m23" checked>Use month 23</label>
+ <label class="toggle"><input type="checkbox" id="add">Add unlisted 70 and 205</label>
+ <div id="size" class="stamp"></div>
+</div>
+<figure>
+ <div class="plate-head"><span>Month in the 405-month table</span><span>Run</span></div>
+ <div id="map"></div>
+ <figcaption class="key">
+ <span><i class="on"></i>Selected</span><span><i></i>Written, left out</span><span><i class="ghost"></i>Unlisted</span>
+ <span><i class="ghost on"></i>Added by hand</span>
+ </figcaption>
+</figure>
+<div class="outcome"><p id="before" aria-live="polite"></p><p id="role"></p></div>
+<details><summary>Why does 23 matter elsewhere in the table?</summary>
+ <p>Month 23 belongs to the series starting at 17 on D53a. A 23.55-day window on the repaired first-day names can hold 23 with neither 106 nor 241. The two pairs would need widths of 24.67316 and 25.56478 days. Take one block of five to seven from each written group, and the two blocks in rows I and II must lose their last position.</p>
+ <p>The first two rows have no written left neighbor. Row III does. The missing 70 and 205 would fall inside the same window in the tested full-month reconstructions with 23. Their use is hypothetical. The reference has a different completion. The upper-totals option uses a rival day count ending at 11,958. The two switches change membership independently and can break the original constraints.</p>
+ <p><a href="stations.html">Inspect D53a and its other connectors</a> · <a href="results/five/three_sections.csv">Read the three rows</a> · <a href="FIVES.md">See the argument</a></p>
+</details>
+<details id="monuments"><summary>Does Copán independently single out 23?</summary>
+ <p>Three Lunar Series dates at Copán allow a 23-month gap between two inferred group starts. A repeating calendar of 53 moons fits the relative dates and month lengths in two ways. It needs no eclipse warnings. Each line shows the first five boundaries, then the five between 65 and 88.</p>
+ <div class="sequence">
+ <div><span>Group VI · opening</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>18</strong><strong>23</strong></div>
+ <div><span>Group VII · opening</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>17</strong><strong>23</strong></div>
+ <div><span>Group VI · later</span><strong>65</strong><strong>71</strong><strong>76</strong><strong>82</strong><strong>88</strong></div>
+ <div><span>Group VII · later</span><strong>65</strong><strong>70</strong><strong>76</strong><strong>82</strong><strong>88</strong></div>
+ </div>
+ <p>Both reach 23 after 679 days. Both put month zero 32 days after the proposed D52a date with the ordinal reading. Which intervening months were used remains open. <a href="MONUMENTS.md">Read the assumptions</a> · <a href="results/five/stelae_absolute.csv">Check both fits</a></p>
+ <p><strong>Test an earlier date.</strong> At Stela A both calendars give the correct age of 15 days but predict a fifth tying in a 30-day month. The reading is a sixth tying in a 29-day month. Including A rules out every rotation of the 223-, 358- and 405-month Dresden prefixes as a single continuous calendar. Overlapping warning tables can still restart separately.</p>
+</details>
+<details id="orders"><summary>Can a different calendar make 23 look necessary?</summary>
+ <p>Allow any order of five- and six-month groups in 223 moons. Keep the four Copán readings and demand exact runs of five group starts at 76 and 211. The second run wraps to 0, 6 and 12. Each count below is a different group order. These counts test calendars. Warning status remains open.</p>
+ <div class="settings">
+  <label class="select">Days per cycle<select id="cycleDays"><option value="6586">6,586 · first names</option><option value="6585">6,585 · upper total</option></select></label>
+  <label class="select">Five-month groups<select id="shortDays"><option value="0">148 days</option><option value="1">147 or 148 days</option></select></label>
+  <label class="toggle"><input id="day65" type="checkbox">Require day 1,919 at 65</label>
+ </div>
+ <div class="orderTable"><table aria-label="Compatible group orders"><thead><tr><th>Groups</th><th>With 23</th><th>Without 23</th></tr></thead><tbody id="orderRows"></tbody></table>
+ <div aria-live="polite"><p id="orderNote"></p><p class="hint">The Dresden sequence has month 23 at day 679 and month 65 at day 1,919. The first 223 moons span 38 group intervals.</p></div></div>
+ <p>A 39-group cycle needs eleven short intervals. With 148 days each, the origin falls 33 days after the proposed date on D52a. Accept the restored date and fifth tying in Temple 11 panel 1 and every continuous 223-month calendar tested here fails. <a href="COPAN_PERIODS.md">See the proof and its limits</a> · <a href="results/five/period_short_days.csv">Compare counts</a></p>
+</details>
+</section>
+<section id="restarts" aria-labelledby="restart-title">
+ <h2 id="restart-title"><span>02</span> Replay the warning lists</h2>
+ <p>Restart the selected list after 223, 358 or 405 lunations. Count each warned month once, even if two tables issue it. The target interval stays fixed at 1151–1500 CE.</p>
+ <div class="settings settings2">
+ <label class="select">Start year<select id="year"><option value="755">755 *</option><option value="926">926 *</option><option>1083</option><option selected>1116</option></select></label>
+ <label class="select">Earlier table<select id="retention"><option value="retain">Keep to month 405</option><option value="through18">Allow 18 extra months</option><option value="replace">Retire at restart</option></select></label>
+ <label class="select">Test against<select id="target"><option value="solar_north">Solar · four northern sites</option><option value="solar_area25">Solar · 25% area at four sites</option><option value="region">Solar · wider rectangle</option><option value="solar_world">Solar · worldwide</option><option value="lunar_Copan">Lunar · Copán</option></select></label>
+ </div>
+ <p class="hint">* 755 and 926 are exploratory. One comes from a proposed Long Count and the other from a modern reading of Madrid. <a href="#handoff">Check their lunar sequences</a>.</p>
+ <p id="measure" class="hint"></p>
+ <div class="scores">
+ <div class="row row-head"><span>Restart</span><span>Matched months</span><span>Alerts</span><span>Hits / 100<br>alerts</span><span>Exact<br>fives</span></div>
+ <div id="comparison"></div>
+ </div>
+ <p id="rank" aria-live="polite"></p>
+ <div class="inspection">
+ <h3 id="caption"></h3>
+ <div id="chain"></div>
+ <p class="hint">Each number is the length of one maximal run per repeat, including any that cross the restart. A double outline marks exactly five.</p>
+ <p id="cost"></p>
+ </div>
+ <details><summary>What is counted as a hit?</summary>
+ <p>A warning and a modeled opportunity in the same lunation count as one hit. A warning with no match at these locations could match an event elsewhere. The counts say nothing about how much advance notice anyone had, cloud cover or a historical observation.</p>
+ <p>Each rule uses a fixed list. The year sets the phase. A table can keep issuing warnings after the next one starts. A 405-month restart never overlaps the preceding table. For another test, compare a mixed schedule or a list recalculated on each return in the <a href="FIVE_METHODS.md">methods</a>.</p>
+ <p><a href="results/five/forecasts.csv">1083 and 1116</a> · <a href="results/five/epoch_scores.csv">755</a> · <a href="results/five/handoff_scores.csv">926</a> · <a href="results/five/marginal23.csv">Month 23 alone</a> · <a href="results/five/streams.csv">Run boundaries</a></p>
+ </details>
+</section>
+<section id="witnesses" aria-labelledby="other-title">
+ <h2 id="other-title"><span>03</span> A second manuscript, a different five</h2>
+ <p>Bricker, Bricker and Wulfing proposed a sequence of five eclipses in the Madrid Codex in 1997. Compare elapsed lunations from the first proposed warning.</p>
+ <div class="sequence" id="other">
+ <div><span>Madrid · 924–926</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>17</strong><strong>23</strong></div>
+ <div><span>Dresden · with base</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>17</strong><strong>23</strong></div>
+ <div><span>Exact five · test</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>18</strong><strong>24</strong></div>
+ </div>
+ <p>The proposed Madrid dates match five consecutive worldwide solar eclipses. They span 679 days and include a five-month interval. The opening of Dresden has the same spacing if the inferred base counts. In the exact-five test both candidate runs span 709 days.</p>
+ <p>At Xultun, a modern subdivision uses five semesters. Five intervals have six endpoints. The surviving totals do not mark which positions warned of eclipses.</p>
+ <div class="settings">
+ <label class="select">Tolerance per target<select id="error"><option value="0">Exact</option><option value="1">±1 day</option><option value="2" selected>±2 days</option><option value="3">±3 days</option></select></label>
+ <label class="select">Seasonal condition<select id="season"><option value="off">No condition</option><option value="0">Exact columns</option><option value="1">Allow one column</option></select></label>
+ <label class="toggle"><input type="checkbox" id="consecutive">No intervening eclipses</label></div>
+ <div class="inspection"><h3 id="mc" aria-live="polite"></h3><div id="years"></div><p class="hint">First years of matching sequences between 900 and 1500. The scan uses the five proposed date ranges, solar catalog days and correlation 584283. The denominator counts candidate sequences before testing the ranges or the season.</p></div>
+ <details><summary>Check the five Madrid dates and their limits</summary>
+ <p id="dates"></p><p>The names agree at the Uxmal civil day of conjunction with correlation 584283. A year count fitted to the two seasonal dates also reproduces all five Haab dates. No member of the five meets our four-site solar criterion. The order needs repeated passes and a reconstructed section of the almanac. The last printed interval in Table 4 is 178 days. The two civil dates give 177. We inspected the 1997 tables directly. The later book table is known here through Milbrath.</p>
+ <a href="MADRID.md">Sources and interpretation</a> · <a href="results/five/bbw_targets.csv">Table audit</a> · <a href="results/five/bbw_scan.csv">Full grid</a>
+ </details>
+ <details id="family"><summary>Inspect the eight dates near 1 Cimi</summary>
+ <p>In an independently published, retrospective Uxmal selection, eight solar dates from 1372 to 1510 occupy the day names 1 Cimi, 2 Manik and 3 Lamat. This panel always uses a 405-month replay from 1083 or 1116, even when 755 or 926 is selected above. Under that replay, they fall at just three positions, separated cyclically by steps of 88 from 340 to 23 to 111. The highlighted rows use your selection above.</p>
+ <table><thead><tr><th>Julian date</th><th>Day name</th><th>Month</th><th>Selected</th></tr></thead><tbody id="examples"></tbody></table>
+ <p id="familyHits"></p>
+ <p>This comparison uses the table phase and correlation 584283. The dates were selected by calendar name after the events. The pair 1452 and 1485 therefore cannot identify 23 or prove a forecasting system. <a href="results/five/family_dates.csv">See all eight and the control date</a>.</p>
+ </details>
+</section>
+<section id="handoff" aria-labelledby="handoff-title">
+ <h2 id="handoff-title"><span>04</span> Two possible starting points</h2>
+ <p id="lunarIntro"></p>
+ <div class="settings">
+ <label class="select">Month zero<select id="experiment"><option value="755" selected>755 · Copán</option><option value="926">926 · Madrid</option></select></label>
+ <label class="select">Site<select id="site"><option value="Copan">Copán</option><option>Uxmal</option><option value="Chichen">Chichén Itzá</option><option value="Tulum">Tulum</option><option>Cozumel</option></select></label>
+ <label class="select">Min. umbral magnitude<select id="mag"><option value="0">Any umbral</option><option>0.01</option><option>0.05</option><option>0.10</option><option>0.25</option><option>0.50</option></select></label>
+ <label class="select">Horizon<select id="height"><option value="0">0°</option><option value="3">3°</option><option value="8">8°</option></select></label>
+ <label class="toggle"><input type="checkbox" id="peak">Require altitude at greatest eclipse</label></div>
+ <figure>
+ <div class="plate-head"><span>Lunar opportunities after conjunction</span><span>Core hits</span></div>
+ <div id="lunar"></div>
+ <figcaption class="key"><span><i class="on"></i>Meets test</span><span><i></i>Fails test</span><span>First and last circles are the flanks</span></figcaption>
+ </figure>
+ <p id="lunarNote" aria-live="polite"></p>
+ <p class="hint">The five central positions in each row are the proposed warnings. The test uses NASA rotation and requires the center of the Moon above the chosen horizon at one of five samples unless restricted. Magnitude measures the fraction of the lunar diameter immersed in the umbra. These are opportunities, with no evidence of a contemporary observer.</p>
+ <p><button type="button" id="jump">Try 755 with the reference solar list ↑</button> &nbsp; <a href="FIVE_LUNAR.md">Read the test and the 1048 constraint</a></p>
+ <details id="cosmos"><summary>Do the fives at 76 and 211 recur worldwide?</summary>
+ <p>Require all ten lunar eclipses and no umbral eclipse on the four flanks. Include only origins with a full 405-month span and enough follow-up. Shift each origin once and check the ten interiors, then the four flanks. This is a geometry test. It never replays an alert list.</p>
+ <label class="select">Catalog interval<select id="era"><option value="all">Full catalog · −1999 to 3000</option><option value="central">301–1900</option><option value="early">−1999 to 300</option><option value="late">1901–3000</option></select></label>
+ <table><thead><tr><th>Shift</th><th>Origins</th><th>Ten interiors</th><th>Exact pair</th></tr></thead><tbody id="returns"></tbody></table>
+ <p>In 301–1900, none of the 37 origins also has a lunar eclipse at 23. Extending to five millennia reveals two exceptions out of 120, one 223-month return apart. Related origins are dependent. <a href="results/five/catalog_exceptions.csv">Check both</a>.</p>
+ </details>
+</section>
+<footer>
+ <p class="kicker">The Maya Sky &nbsp; / &nbsp; 27 December 2026</p>
+ <p>Historical evidence, proposed readings and simulated forecasts have different roles. No independent text reviewed here requires a bounded run of five six-month warnings.</p>
+ <p><a href="FIVES.md">Findings</a> · <a href="FIVE_SOURCES.md">Evidence and sources</a> · <a href="FIVE_METHODS.md">Reproduction</a> · <a href="Five-Brief.pdf">PDF brief</a></p>
+ <p class="external">Online sources &nbsp; <a href="https://digital.slub-dresden.de/id280742827/56">D53a at SLUB</a> · <a href="https://doi.org/10.1126/sciadv.adt9039">Justeson &amp; Lowry</a> · <a href="https://articles.adsabs.harvard.edu/pdf/1997JHAS...28...17B#page=15">Madrid 1997</a> · <a href="https://doi.org/10.1017/S0956536117000189">Milbrath</a> · <a href="https://www.latinamericanstudies.org/maya/maya-astronomical-tables.pdf#page=2">Xultun</a></p>
+</footer>
+</main>
+<script id="data" type="application/json">{"anchors":{"755":-15388,"926":-13275,"1083":-11338,"1116":-10933},"bounds":[-10500,-6172],"candidates":[[924,2,true,true,1],[931,1,false,false,43],[939,2,false,false,276],[957,2,false,false,86],[964,1,true,false,41],[971,3,true,true,3],[990,2,false,false,171],[997,1,false,false,126],[1004,3,true,false,81],[1011,3,true,false,36],[1044,3,false,false,121],[1062,2,false,false,68],[1077,3,false,false,206],[1095,2,false,false,16],[1102,3,false,false,28]],"copan":[[6585,0,0,38,0,0],[6585,0,0,39,0,0],[6585,0,0,40,0,0],[6585,0,0,41,0,0],[6585,0,0,42,0,0],[6585,1,0,38,0,0],[6585,1,0,39,0,0],[6585,1,0,40,443520,443520],[6585,1,0,41,43680,43680],[6585,1,0,42,0,0],[6586,0,0,38,0,0],[6586,0,0,39,0,0],[6586,0,0,40,0,0],[6586,0,0,41,0,0],[6586,0,0,42,0,0],[6586,1,0,38,0,0],[6586,1,0,39,0,0],[6586,1,0,40,443520,443520],[6586,1,0,41,43680,43680],[6586,1,0,42,0,0],[6585,0,1,38,0,0],[6585,0,1,39,0,0],[6585,0,1,40,0,0],[6585,0,1,41,0,0],[6585,0,1,42,0,0],[6585,1,1,38,0,0],[6585,1,1,39,7920,7920],[6585,1,1,40,222540,222540],[6585,1,1,41,21840,21840],[6585,1,1,42,0,0],[6586,0,1,38,0,0],[6586,0,1,39,7920,0],[6586,0,1,40,0,0],[6586,0,1,41,0,0],[6586,0,1,42,0,0],[6586,1,1,38,0,0],[6586,1,1,39,7920,7920],[6586,1,1,40,222540,222540],[6586,1,1,41,21840,21840],[6586,1,1,42,0,0]],"dates":[{"first_name":"2 Manik","julian":"1372-09-27","month405":"340","name":"3 Lamat"},{"first_name":"2 Manik","julian":"1405-06-26","month405":"340","name":"3 Lamat"},{"first_name":"1 Cimi","julian":"1412-08-07","month405":"23","name":"2 Manik"},{"first_name":"2 Manik","julian":"1438-03-25","month405":"340","name":"3 Lamat"},{"first_name":"13 Chicchan","julian":"1452-06-17","month405":"111","name":"1 Cimi"},{"first_name":"2 Manik","julian":"1470-12-22","month405":"340","name":"3 Lamat"},{"first_name":"13 Chicchan","julian":"1485-03-16","month405":"111","name":"1 Cimi"},{"first_name":"1 Cimi","julian":"1510-11-01","month405":"23","name":"2 Manik"}],"grace":{"replace":0,"retain":405,"through18":18},"lists":{"band5":[6,12,23,29,35,41,47,53,59,76,82,88,94,100,117,123,129,135,141,147,158,164,170,176,182,188,211,217,223,229,235,246,252,258,264,270,276,282,293,299,305,311,317,323,340,346,352,358,364,370,381,387,393,399,405],"band6":[6,12,23,29,35,41,47,53,76,82,88,94,100,111,117,123,129,135,141,147,158,164,170,176,182,188,211,217,223,229,235,246,252,258,264,270,276,282,293,299,305,311,317,323,340,346,352,358,364,370,381,387,393,399,405],"base55":[6,12,29,35,41,47,53,59,76,82,88,94,100,106,117,123,129,135,141,147,164,170,176,182,188,194,211,217,223,229,235,241,252,258,264,270,276,282,299,305,311,317,323,329,340,346,352,358,364,370,376,387,393,399,405],"upper3":[6,12,23,29,35,41,47,53,59,76,82,88,94,100,117,123,129,135,141,147,158,164,170,176,182,188,194,211,217,223,229,235,252,258,264,270,276,282,293,299,305,311,317,323,329,340,346,352,358,364,370,387,393,399,405]},"lunar":{"755":[["Copan",0,1.401,-52.04519,-36.10282],["Copan",6,1.4279,-40.21185,-17.59873],["Copan",12,0.9699,-56.47393,-47.96638],["Copan",18,0.0387,-36.12272,-31.2376],["Copan",29,0.1453,-21.98734,-11.4437],["Copan",35,0.1866,-41.55954,-31.02438],["Copan",41,1.4544,-41.41403,-14.57165],["Copan",47,1.4677,-24.25475,-0.36147],["Copan",53,0.856,-46.29002,-24.14101],["Copan",59,0.9246,51.29325,66.56689],["Copan",76,0.3915,11.12377,25.39901],["Copan",82,0.3728,-29.50968,-13.79608],["Copan",88,1.5987,-44.08657,-26.17821],["Copan",94,1.8352,16.4721,37.67748],["Copan",100,0.803,56.71853,76.33569],["Copan",106,0.4856,-12.70566,2.88849],["Copan",129,1.286,-28.83475,-5.41814],["Copan",135,1.2599,-62.70028,-51.86206],["Copan",141,1.0002,-7.4073,15.59104],["Copan",147,1.1514,81.42385,81.42385],["Copan",164,0.0983,9.9237,18.64309],["Copan",170,0.244,27.78781,39.74322],["Copan",176,1.5188,-55.20304,-35.04853],["Copan",182,1.5655,42.17677,58.61956],["Copan",188,0.9332,34.48304,55.78673],["Copan",194,0.7043,31.19206,47.53744],["Copan",211,0.1824,11.63618,22.49135],["Copan",217,0.828,-9.06839,9.85669],["Copan",223,1.3879,45.89971,71.0808],["Copan",229,1.564,49.31614,51.87275],["Copan",235,0.9875,33.05595,56.67367],["Copan",241,0.163,-39.36022,-29.64125],["Copan",252,0.0286,-51.92591,-47.25203],["Copan",258,0.1361,77.57196,79.24905],["Copan",264,1.3485,-32.22307,-5.66204],["Copan",270,1.3983,-32.14283,-8.38448],["Copan",276,0.9498,-19.98175,3.69697],["Copan",282,0.9993,1.42785,24.02449],["Copan",299,0.37,43.52666,58.01611],["Copan",305,0.227,50.18316,53.94114],["Copan",311,1.5833,14.73454,38.50593],["Copan",317,1.6913,35.67543,50.36314],["Copan",323,0.8076,2.11467,22.51166],["Copan",329,0.6296,-65.26451,-47.69283],["Copan",352,1.1555,-46.24464,-23.64355],["Copan",358,1.2396,38.76986,63.23394],["Copan",364,1.1263,57.08996,59.57561],["Copan",370,1.1841,-37.95013,-16.99621],["Copan",387,0.0347,-67.3251,-63.61976],["Copan",393,0.1453,27.96394,37.62881],["Copan",399,1.4712,56.15033,79.1687],["Copan",405,1.4473,-54.50874,-28.16931],["Chichen",0,1.401,-46.45155,-31.84021],["Chichen",6,1.4279,-40.93614,-18.79651],["Chichen",12,0.9699,-50.69337,-42.96151],["Chichen",18,0.0387,-37.74544,-32.94505],["Chichen",29,0.1453,-22.2601,-12.04347],["Chichen",35,0.1866,-39.50627,-29.4271],["Chichen",41,1.4544,-40.39998,-14.63327],["Chichen",47,1.4677,-24.40363,-1.34806],["Chichen",53,0.856,-44.41596,-23.42294],["Chichen",59,0.9246,48.2513,61.15076],["Chichen",76,0.3915,13.49685,27.45909],["Chichen",82,0.3728,-30.63425,-15.23657],["Chichen",88,1.5987,-39.69966,-23.22348],["Chichen",94,1.8352,13.8722,33.64037],["Chichen",100,0.803,58.77497,79.47562],["Chichen",106,0.4856,-15.21764,-0.07413],["Chichen",129,1.286,-30.24362,-7.41991],["Chichen",135,1.2599,-56.91865,-47.28203],["Chichen",141,1.0002,-7.90044,14.25422],["Chichen",147,1.1514,76.08221,76.08221],["Chichen",164,0.0983,9.7583,18.2154],["Chichen",170,0.244,26.08636,37.30065],["Chichen",176,1.5188,-50.50824,-31.98206],["Chichen",182,1.5655,38.08213,52.8055],["Chichen",188,0.9332,34.64581,55.45963],["Chichen",194,0.7043,27.4097,42.47383],["Chichen",211,0.1824,14.13753,24.78141],["Chichen",217,0.828,-11.66202,6.67284],["Chichen",223,1.3879,47.90495,73.61735],["Chichen",229,1.564,43.94443,45.98719],["Chichen",235,0.9875,35.04957,58.53738],["Chichen",241,0.163,-40.1903,-30.64262],["Chichen",252,0.0286,-50.47802,-46.03393],["Chichen",258,0.1361,72.39242,73.37971],["Chichen",264,1.3485,-31.12563,-5.49235],["Chichen",270,1.3983,-30.43768,-7.48308],["Chichen",276,0.9498,-18.89415,3.96644],["Chichen",282,0.9993,0.51472,22.25777],["Chichen",299,0.37,43.90518,58.22403],["Chichen",305,0.227,44.99628,48.08649],["Chichen",311,1.5833,16.95329,40.25635],["Chichen",317,1.6913,31.18794,44.56075],["Chichen",323,0.8076,3.76731,23.68047],["Chichen",329,0.6296,-66.27512,-48.56519],["Chichen",352,1.1555,-46.62604,-24.48524],["Chichen",358,1.2396,40.01565,63.95566],["Chichen",364,1.1263,51.37599,53.65741],["Chichen",370,1.1841,-35.47854,-15.68039],["Chichen",387,0.0347,-62.50795,-59.35796],["Chichen",393,0.1453,25.72311,34.87151],["Chichen",399,1.4712,55.27441,74.59022],["Chichen",405,1.4473,-54.40498,-29.03157],["Uxmal",0,1.401,-47.11468,-32.86837],["Uxmal",6,1.4279,-41.97368,-19.7801],["Uxmal",12,0.9699,-51.02637,-43.84345],["Uxmal",18,0.0387,-36.59751,-31.7931],["Uxmal",29,0.1453,-21.16506,-10.92241],["Uxmal",35,0.1866,-40.66095,-30.58305],["Uxmal",41,1.4544,-39.43328,-13.54771],["Uxmal",47,1.4677,-23.31921,-0.20294],["Uxmal",53,0.856,-43.56102,-22.41006],["Uxmal",59,0.9246,47.56101,61.10528],["Uxmal",76,0.3915,12.32435,26.28187],["Uxmal",82,0.3728,-31.63006,-16.19259],["Uxmal",88,1.5987,-39.33166,-22.51666],["Uxmal",94,1.8352,13.08588,33.14658],["Uxmal",100,0.803,57.59475,78.28837],["Uxmal",106,0.4856,-14.05664,1.07921],["Uxmal",129,1.286,-29.09805,-6.25411],["Uxmal",135,1.2599,-57.28938,-48.2448],["Uxmal",141,1.0002,-8.95161,13.29237],["Uxmal",147,1.1514,76.84104,76.84104],["Uxmal",164,0.0983,10.86658,19.34469],["Uxmal",170,0.244,25.17292,36.4993],["Uxmal",176,1.5188,-51.44536,-33.11298],["Uxmal",182,1.5655,39.15555,53.42585],["Uxmal",188,0.9332,35.75,56.6115],["Uxmal",194,0.7043,28.51553,43.38714],["Uxmal",211,0.1824,12.96649,23.605],["Uxmal",217,0.828,-10.50142,7.81807],["Uxmal",223,1.3879,46.72615,72.43474],["Uxmal",229,1.564,43.87191,46.24803],["Uxmal",235,0.9875,33.87249,57.3625],["Uxmal",241,0.163,-41.21815,-31.65012],["Uxmal",252,0.0286,-51.63024,-47.18242],["Uxmal",258,0.1361,72.27976,73.60529],["Uxmal",264,1.3485,-32.27166,-6.59394],["Uxmal",270,1.3983,-31.59456,-8.62361],["Uxmal",276,0.9498,-20.04075,2.85855],["Uxmal",282,0.9993,1.65781,23.43297],["Uxmal",299,0.37,45.00168,59.34887],["Uxmal",305,0.227,44.85121,48.31891],["Uxmal",311,1.5833,15.77896,39.08167],["Uxmal",317,1.6913,32.21252,45.19127],["Uxmal",323,0.8076,4.69834,24.68512],["Uxmal",329,0.6296,-67.31454,-49.5941],["Uxmal",352,1.1555,-47.69536,-25.50691],["Uxmal",358,1.2396,38.85746,62.83922],["Uxmal",364,1.1263,52.06207,53.96471],["Uxmal",370,1.1841,-34.70279,-14.72544],["Uxmal",387,0.0347,-63.39973,-60.35291],["Uxmal",393,0.1453,26.89917,36.03817],["Uxmal",399,1.4712,54.28515,74.31797],["Uxmal",405,1.4473,-53.36641,-27.90655],["Tulum",0,1.401,-46.51409,-31.37333],["Tulum",6,1.4279,-39.81337,-17.64504],["Tulum",12,0.9699,-51.10921,-42.73418],["Tulum",18,0.0387,-38.71898,-33.90677],["Tulum",29,0.1453,-23.35165,-13.10992],["Tulum",35,0.1866,-38.6328,-28.48467],["Tulum",41,1.4544,-41.54939,-15.73821],["Tulum",47,1.4677,-25.50269,-2.37961],["Tulum",53,0.856,-45.56782,-24.56523],["Tulum",59,0.9246,49.38873,61.90446],["Tulum",76,0.3915,14.37684,28.3957],["Tulum",82,0.3728,-29.48933,-14.07787],["Tulum",88,1.5987,-40.66852,-24.3503],["Tulum",94,1.8352,15.03016,34.69393],["Tulum",100,0.803,59.7523,80.39616],["Tulum",106,0.4856,-16.06629,-0.84693],["Tulum",129,1.286,-31.23789,-8.3388],["Tulum",135,1.2599,-57.28946,-46.92155],["Tulum",141,1.0002,-6.76867,15.42294],["Tulum",147,1.1514,75.985,76.86175],["Tulum",164,0.0983,8.66066,17.13773],["Tulum",170,0.244,27.26223,38.46713],["Tulum",176,1.5188,-50.18706,-31.25836],["Tulum",182,1.5655,37.55049,52.93248],["Tulum",188,0.9332,33.52805,54.38881],["Tulum",194,0.7043,26.80269,42.22259],["Tulum",211,0.1824,14.99871,25.6834],["Tulum",217,0.828,-12.49732,5.94054],["Tulum",223,1.3879,48.86999,74.58001],["Tulum",229,1.564,44.73107,46.49301],["Tulum",235,0.9875,36.00108,59.53665],["Tulum",241,0.163,-39.06209,-29.50259],["Tulum",252,0.0286,-49.54105,-45.06509],["Tulum",258,0.1361,73.17717,73.87749],["Tulum",264,1.3485,-30.12854,-4.39732],["Tulum",270,1.3983,-29.50927,-6.44836],["Tulum",276,0.9498,-17.88595,5.06068],["Tulum",282,0.9993,-0.52353,21.31517],["Tulum",299,0.37,42.77647,57.11509],["Tulum",305,0.227,45.83472,48.61606],["Tulum",311,1.5833,17.85827,41.24448],["Tulum",317,1.6913,30.75352,44.68233],["Tulum",323,0.8076,2.59992,22.51715],["Tulum",329,0.6296,-65.16102,-47.44041],["Tulum",352,1.1555,-45.52486,-23.34772],["Tulum",358,1.2396,41.05692,65.07292],["Tulum",364,1.1263,51.42645,54.11284],["Tulum",370,1.1841,-36.61929,-16.83832],["Tulum",387,0.0347,-62.24384,-58.92949],["Tulum",393,0.1453,24.84436,34.07523],["Tulum",399,1.4712,56.45294,75.48507],["Tulum",405,1.4473,-55.52624,-30.07892],["Cozumel",0,1.401,-46.08322,-30.84887],["Cozumel",6,1.4279,-39.42942,-17.30008],["Cozumel",12,0.9699,-50.79381,-42.24033],["Cozumel",18,0.0387,-39.20216,-34.39481],["Cozumel",29,0.1453,-23.77609,-13.55568],["Cozumel",35,0.1866,-38.12443,-27.99068],["Cozumel",41,1.4544,-41.88093,-16.15387],["Cozumel",47,1.4677,-25.91895,-2.84743],["Cozumel",53,0.856,-45.82798,-24.92793],["Cozumel",59,0.9246,49.54609,61.73059],["Cozumel",76,0.3915,14.89532,28.90498],["Cozumel",82,0.3728,-29.13517,-13.75123],["Cozumel",88,1.5987,-40.6665,-24.5278],["Cozumel",94,1.8352,15.25112,34.75272],["Cozumel",100,0.803,60.25574,80.91943],["Cozumel",106,0.4856,-16.58397,-1.37651],["Cozumel",129,1.286,-31.71484,-8.84397],["Cozumel",135,1.2599,-56.95584,-46.409],["Cozumel",141,1.0002,-6.37907,15.7492],["Cozumel",147,1.1514,75.49394,76.74293],["Cozumel",164,0.0983,8.22969,16.68981],["Cozumel",170,0.244,27.55605,38.6914],["Cozumel",176,1.5188,-49.67967,-30.7304],["Cozumel",182,1.5655,37.01278,52.50714],["Cozumel",188,0.9332,33.10391,53.92665],["Cozumel",194,0.7043,26.26381,41.71501],["Cozumel",211,0.1824,15.52036,26.1996],["Cozumel",217,0.828,-13.01762,5.40685],["Cozumel",223,1.3879,49.37461,75.09],["Cozumel",229,1.564,44.58351,46.20316],["Cozumel",235,0.9875,36.50718,60.03206],["Cozumel",241,0.163,-38.68503,-29.14042],["Cozumel",252,0.0286,-49.04887,-44.58205],["Cozumel",258,0.1361,73.01105,73.56774],["Cozumel",264,1.3485,-29.65267,-3.96921],["Cozumel",270,1.3983,-29.01164,-5.98346],["Cozumel",276,0.9498,-17.41185,5.49284],["Cozumel",282,0.9993,-0.98864,20.81001],["Cozumel",299,0.37,42.35914,56.67693],["Cozumel",305,0.227,45.7197,48.33664],["Cozumel",311,1.5833,18.37247,41.74135],["Cozumel",317,1.6913,30.22384,44.25748],["Cozumel",323,0.8076,2.2913,22.16229],["Cozumel",329,0.6296,-64.77316,-47.06172],["Cozumel",352,1.1555,-45.11752,-22.97676],["Cozumel",358,1.2396,41.53204,65.50541],["Cozumel",364,1.1263,50.98055,53.79984],["Cozumel",370,1.1841,-36.83403,-17.16232],["Cozumel",387,0.0347,-61.74382,-58.41003],["Cozumel",393,0.1453,24.32451,33.54242],["Cozumel",399,1.4712,56.79004,75.38683],["Cozumel",405,1.4473,-55.90862,-30.53162]],"926":[["Copan",0,1.4711,30.33164,54.18828],["Copan",23,0.0212,57.17747,57.58912],["Copan",29,1.1844,-14.56481,7.69081],["Copan",70,0.6853,-80.25934,-63.87395],["Copan",76,0.9481,66.07068,84.01675],["Copan",82,1.7161,15.75603,36.71241],["Copan",88,1.416,55.41348,81.92981],["Copan",94,0.3196,30.01337,41.75259],["Copan",100,0.1915,64.26654,76.01323],["Copan",158,0.0269,32.43674,36.02071],["Copan",205,0.959,21.28699,41.07179],["Copan",211,0.8756,76.22613,85.13417],["Copan",217,1.3406,12.96629,37.63892],["Copan",223,1.5246,-68.34872,-53.86944],["Copan",235,0.2706,21.82527,34.57563],["Copan",293,0.5536,4.66431,20.01521],["Copan",405,0.9426,38.50236,49.13181],["Chichen",0,1.4711,28.98476,51.47351],["Chichen",23,0.0212,51.25103,51.64465],["Chichen",29,1.1844,-11.80896,9.70726],["Chichen",70,0.6853,-83.82832,-65.77601],["Chichen",76,0.9481,67.72568,88.55086],["Chichen",82,1.7161,12.65338,32.46515],["Chichen",88,1.416,56.40226,82.17193],["Chichen",94,0.3196,27.47273,38.28479],["Chichen",100,0.1915,63.01586,73.747],["Chichen",158,0.0269,28.20746,31.54422],["Chichen",205,0.959,19.51594,37.96404],["Chichen",211,0.8756,73.77691,79.4265],["Chichen",217,1.3406,10.86727,34.39607],["Chichen",223,1.5246,-62.60305,-49.92101],["Chichen",235,0.2706,20.88227,33.1126],["Chichen",293,0.5536,2.53459,17.17902],["Chichen",405,0.9426,33.59136,43.27817],["Uxmal",0,1.4711,30.15642,52.64188],["Uxmal",23,0.0212,51.74978,52.02171],["Uxmal",29,1.1844,-12.96299,8.53596],["Uxmal",70,0.6853,-82.68023,-64.63599],["Uxmal",76,0.9481,66.56394,89.56804],["Uxmal",82,1.7161,13.80374,33.52336],["Uxmal",88,1.416,55.26229,81.23931],["Uxmal",94,0.3196,26.68121,37.6671],["Uxmal",100,0.1915,64.20021,74.91042],["Uxmal",158,0.0269,29.2667,32.56981],["Uxmal",205,0.959,18.6092,37.27648],["Uxmal",211,0.8756,73.07117,79.56247],["Uxmal",217,1.3406,12.03954,35.54056],["Uxmal",223,1.5246,-63.09393,-50.96743],["Uxmal",235,0.2706,22.03772,34.2885],["Uxmal",293,0.5536,1.67304,16.43311],["Uxmal",405,0.9426,34.54271,43.86895],["Tulum",0,1.4711,27.9952,50.68437],["Tulum",23,0.0212,51.51527,52.03411],["Tulum",29,1.1844,-11.01171,10.63267],["Tulum",70,0.6853,-84.69186,-66.74868],["Tulum",76,0.9481,68.7705,87.42305],["Tulum",82,1.7161,11.9074,31.96671],["Tulum",88,1.416,57.48551,83.35704],["Tulum",94,0.3196,28.6354,39.39487],["Tulum",100,0.1915,62.05062,72.96691],["Tulum",158,0.0269,27.70487,31.10741],["Tulum",205,0.959,20.68983,39.09981],["Tulum",211,0.8756,74.91416,79.95785],["Tulum",217,1.3406,9.9648,33.68395],["Tulum",223,1.5246,-62.83973,-49.40098],["Tulum",235,0.2706,19.84921,32.13752],["Tulum",293,0.5536,3.70074,18.32866],["Tulum",405,0.9426,33.28399,43.44689],["Cozumel",0,1.4711,27.50271,50.14851],["Cozumel",23,0.0212,51.13248,51.69574],["Cozumel",29,1.1844,-10.48644,11.14048],["Cozumel",70,0.6853,-85.20579,-67.22903],["Cozumel",76,0.9481,69.24863,87.00506],["Cozumel",82,1.7161,11.37353,31.43125],["Cozumel",88,1.416,57.9405,83.62274],["Cozumel",94,0.3196,28.85634,39.51651],["Cozumel",100,0.1915,61.54639,72.43004],["Cozumel",158,0.0269,27.17027,30.57761],["Cozumel",205,0.959,20.98063,39.25952],["Cozumel",211,0.8756,75.05544,79.64992],["Cozumel",217,1.3406,9.45235,33.14531],["Cozumel",223,1.5246,-62.45812,-48.87528],["Cozumel",235,0.2706,19.37587,31.63937],["Cozumel",293,0.5536,3.96726,18.52612],["Cozumel",405,0.9426,32.76883,43.03584]]},"madrid":["0924-11-04","0925-04-30","0925-10-25","0926-03-21","0926-09-14"],"returns":{"all":[[223,120,113,62],[358,120,95,36],[405,120,108,0]],"central":[[223,37,36,19],[358,37,28,10],[405,37,36,0]],"early":[[223,56,54,29],[358,56,46,19],[405,56,48,0]],"late":[[223,25,23,14],[358,25,20,7],[405,25,22,0]]},"rules":[223,358,405],"targets":{"lunar_Copan":[-10499,-10493,-10476,-10458,-10435,-10429,-10423,-10417,-10411,-10388,-10376,-10358,-10347,-10341,-10329,-10323,-10300,-10288,-10282,-10270,-10241,-10235,-10229,-10223,-10212,-10194,-10182,-10159,-10153,-10147,-10141,-10135,-10112,-10094,-10071,-10059,-10053,-10030,-10024,-10018,-10006,-10000,-9983,-9977,-9965,-9959,-9942,-9936,-9924,-9918,-9895,-9889,-9883,-9877,-9871,-9848,-9842,-9830,-9807,-9801,-9789,-9760,-9754,-9748,-9742,-9719,-9707,-9672,-9660,-9654,-9619,-9613,-9601,-9572,-9566,-9560,-9554,-9525,-9513,-9490,-9484,-9478,-9472,-9466,-9443,-9437,-9425,-9419,-9402,-9390,-9384,-9378,-9361,-9355,-9349,-9337,-9331,-9314,-9290,-9273,-9267,-9255,-9249,-9243,-9226,-9220,-9214,-9208,-9196,-9179,-9161,-9138,-9132,-9120,-9091,-9085,-9079,-9073,-9061,-9050,-9038,-9003,-8985,-8979,-8950,-8944,-8932,-8903,-8897,-8891,-8885,-8862,-8856,-8850,-8844,-8815,-8809,-8803,-8797,-8774,-8768,-8756,-8733,-8727,-8721,-8715,-8709,-8692,-8686,-8680,-8668,-8662,-8645,-8621,-8598,-8586,-8580,-8557,-8551,-8545,-8527,-8510,-8492,-8480,-8469,-8463,-8451,-8410,-8404,-8392,-8369,-8334,-8316,-8310,-8304,-8281,-8275,-8263,-8257,-8228,-8222,-8216,-8199,-8193,-8181,-8175,-8169,-8146,-8140,-8134,-8128,-8105,-8093,-8087,-8064,-8058,-8052,-8046,-8040,-8017,-8011,-7999,-7993,-7976,-7970,-7964,-7958,-7917,-7911,-7882,-7876,-7858,-7841,-7823,-7811,-7788,-7782,-7776,-7741,-7729,-7723,-7700,-7682,-7653,-7647,-7641,-7635,-7612,-7606,-7594,-7588,-7559,-7547,-7530,-7512,-7506,-7500,-7477,-7471,-7459,-7453,-7436,-7424,-7418,-7395,-7389,-7383,-7371,-7348,-7342,-7330,-7324,-7318,-7307,-7295,-7289,-7248,-7242,-7230,-7213,-7207,-7189,-7183,-7154,-7142,-7119,-7113,-7107,-7095,-7072,-7060,-7054,-7019,-7013,-6984,-6978,-6972,-6966,-6937,-6925,-6919,-6902,-6878,-6843,-6837,-6831,-6808,-6802,-6790,-6784,-6755,-6749,-6743,-6737,-6726,-6714,-6702,-6679,-6667,-6649,-6626,-6620,-6596,-6579,-6573,-6561,-6555,-6538,-6514,-6485,-6473,-6450,-6444,-6438,-6432,-6426,-6403,-6385,-6350,-6344,-6338,-6315,-6309,-6297,-6285,-6268,-6256,-6250,-6233,-6215,-6209,-6174],"region":[-10493,-10481,-10446,-10428,-10393,-10352,-10317,-10264,-10258,-10252,-10217,-10176,-10141,-10123,-10088,-10076,-9988,-9982,-9965,-9935,-9912,-9900,-9888,-9859,-9853,-9841,-9824,-9777,-9771,-9724,-9683,-9648,-9636,-9595,-9589,-9583,-9548,-9507,-9489,-9472,-9419,-9407,-9354,-9319,-9313,-9266,-9231,-9219,-9184,-9155,-9143,-9096,-9055,-9049,-9014,-8979,-8967,-8920,-8914,-8885,-8861,-8838,-8820,-8803,-8750,-8703,-8685,-8644,-8615,-8562,-8550,-8515,-8486,-8474,-8433,-8427,-8380,-8345,-8327,-8298,-8251,-8245,-8216,-8192,-8169,-8157,-8151,-8110,-8057,-8040,-8022,-7975,-7946,-7916,-7893,-7881,-7869,-7846,-7805,-7758,-7717,-7676,-7658,-7629,-7617,-7611,-7541,-7523,-7488,-7482,-7476,-7453,-7441,-7388,-7371,-7353,-7306,-7294,-7265,-7212,-7200,-7177,-7136,-7118,-7089,-7083,-7048,-7036,-7007,-7001,-6989,-6960,-6948,-6895,-6878,-6872,-6813,-6801,-6784,-6772,-6719,-6707,-6684,-6596,-6584,-6549,-6543,-6467,-6449,-6420,-6414,-6379,-6367,-6332,-6320,-6291,-6279,-6256,-6226,-6209,-6191],"solar_area25":[-10493,-10446,-10393,-10317,-10264,-10176,-10141,-10123,-10088,-10076,-9988,-9982,-9965,-9935,-9900,-9824,-9724,-9648,-9507,-9472,-9319,-9313,-9266,-9231,-9184,-9155,-9014,-8967,-8914,-8885,-8820,-8803,-8703,-8644,-8562,-8515,-8474,-8427,-8345,-8298,-8245,-8157,-8151,-8057,-8040,-8022,-7975,-7946,-7881,-7846,-7805,-7758,-7676,-7658,-7629,-7488,-7482,-7441,-7388,-7371,-7353,-7306,-7212,-7089,-7048,-6960,-6895,-6784,-6772,-6719,-6684,-6596,-6543,-6467,-6420,-6414,-6379,-6291,-6279,-6226],"solar_north":[-10493,-10481,-10446,-10393,-10317,-10264,-10252,-10217,-10176,-10141,-10123,-10088,-10076,-9988,-9982,-9965,-9935,-9900,-9888,-9853,-9824,-9724,-9648,-9636,-9595,-9583,-9548,-9507,-9472,-9419,-9319,-9313,-9266,-9231,-9219,-9184,-9155,-9096,-9049,-9014,-8979,-8967,-8914,-8885,-8838,-8820,-8803,-8703,-8644,-8615,-8562,-8550,-8515,-8474,-8427,-8345,-8327,-8298,-8245,-8192,-8157,-8151,-8110,-8057,-8040,-8022,-7975,-7946,-7916,-7893,-7881,-7869,-7846,-7805,-7758,-7717,-7676,-7658,-7629,-7523,-7488,-7482,-7476,-7441,-7388,-7371,-7353,-7306,-7294,-7265,-7212,-7200,-7177,-7136,-7118,-7089,-7083,-7048,-7036,-6989,-6960,-6948,-6895,-6878,-6872,-6813,-6784,-6772,-6719,-6684,-6596,-6584,-6549,-6543,-6467,-6449,-6420,-6414,-6379,-6367,-6332,-6291,-6279,-6256,-6226,-6209,-6191],"solar_world":[-10499,-10493,-10487,-10481,-10475,-10469,-10464,-10463,-10458,-10452,-10446,-10440,-10434,-10428,-10423,-10422,-10417,-10416,-10411,-10405,-10399,-10393,-10387,-10381,-10376,-10370,-10369,-10364,-10358,-10352,-10346,-10340,-10334,-10329,-10328,-10323,-10317,-10311,-10305,-10299,-10293,-10288,-10287,-10282,-10281,-10276,-10270,-10264,-10258,-10252,-10246,-10241,-10240,-10235,-10229,-10223,-10217,-10211,-10205,-10200,-10199,-10194,-10193,-10188,-10182,-10176,-10170,-10164,-10158,-10153,-10152,-10147,-10146,-10141,-10135,-10129,-10123,-10117,-10111,-10106,-10105,-10100,-10094,-10088,-10082,-10076,-10070,-10065,-10064,-10059,-10058,-10053,-10047,-10041,-10035,-10029,-10023,-10018,-10017,-10012,-10006,-10000,-9994,-9988,-9982,-9977,-9976,-9970,-9965,-9959,-9953,-9947,-9941,-9935,-9930,-9929,-9924,-9923,-9918,-9912,-9906,-9900,-9894,-9888,-9883,-9882,-9877,-9871,-9865,-9859,-9853,-9847,-9842,-9841,-9836,-9835,-9830,-9824,-9818,-9812,-9806,-9800,-9795,-9794,-9789,-9788,-9783,-9777,-9771,-9765,-9759,-9753,-9747,-9742,-9736,-9730,-9724,-9718,-9712,-9707,-9706,-9701,-9700,-9695,-9689,-9683,-9677,-9671,-9665,-9660,-9659,-9654,-9653,-9648,-9642,-9636,-9630,-9624,-9619,-9618,-9613,-9612,-9607,-9601,-9595,-9589,-9583,-9577,-9572,-9571,-9566,-9565,-9560,-9554,-9548,-9542,-9536,-9530,-9524,-9519,-9513,-9507,-9501,-9495,-9489,-9484,-9483,-9478,-9477,-9472,-9466,-9460,-9454,-9448,-9442,-9437,-9436,-9431,-9430,-9425,-9419,-9413,-9407,-9401,-9395,-9390,-9389,-9384,-9378,-9372,-9366,-9360,-9354,-9349,-9348,-9343,-9342,-9337,-9331,-9325,-9319,-9313,-9307,-9301,-9296,-9295,-9290,-9284,-9278,-9272,-9266,-9260,-9255,-9254,-9249,-9243,-9237,-9231,-9225,-9219,-9214,-9213,-9208,-9207,-9202,-9196,-9190,-9184,-9178,-9172,-9166,-9161,-9155,-9149,-9143,-9137,-9131,-9126,-9125,-9120,-9119,-9114,-9108,-9102,-9096,-9090,-9084,-9078,-9073,-9072,-9067,-9061,-9055,-9049,-9043,-9037,-9032,-9031,-9026,-9020,-9014,-9008,-9002,-8996,-8991,-8990,-8985,-8984,-8979,-8973,-8967,-8961,-8955,-8949,-8943,-8938,-8932,-8926,-8920,-8914,-8908,-8903,-8902,-8896,-8891,-8885,-8879,-8873,-8867,-8861,-8855,-8850,-8849,-8844,-8838,-8832,-8826,-8820,-8814,-8809,-8808,-8803,-8797,-8791,-8785,-8779,-8773,-8768,-8767,-8762,-8761,-8756,-8750,-8744,-8738,-8732,-8726,-8720,-8715,-8709,-8703,-8697,-8691,-8685,-8680,-8679,-8673,-8668,-8662,-8656,-8650,-8644,-8638,-8632,-8627,-8626,-8621,-8615,-8609,-8603,-8597,-8591,-8585,-8580,-8574,-8568,-8562,-8556,-8550,-8545,-8544,-8539,-8538,-8533,-8527,-8521,-8515,-8509,-8503,-8497,-8492,-8486,-8480,-8474,-8468,-8462,-8457,-8456,-8450,-8445,-8439,-8433,-8427,-8421,-8415,-8409,-8404,-8403,-8398,-8392,-8386,-8380,-8374,-8368,-8362,-8357,-8351,-8345,-8339,-8333,-8327,-8322,-8321,-8315,-8310,-8304,-8298,-8292,-8286,-8280,-8274,-8269,-8268,-8263,-8257,-8251,-8245,-8239,-8233,-8227,-8222,-8216,-8210,-8204,-8198,-8192,-8186,-8181,-8180,-8175,-8169,-8163,-8157,-8151,-8145,-8139,-8134,-8128,-8122,-8116,-8110,-8104,-8099,-8098,-8092,-8087,-8081,-8075,-8069,-8063,-8057,-8051,-8046,-8045,-8040,-8034,-8028,-8022,-8016,-8010,-8004,-7999,-7993,-7987,-7981,-7975,-7969,-7963,-7958,-7957,-7952,-7946,-7940,-7934,-7928,-7922,-7916,-7911,-7910,-7905,-7899,-7893,-7887,-7881,-7875,-7869,-7864,-7858,-7852,-7846,-7840,-7834,-7828,-7823,-7822,-7817,-7811,-7805,-7799,-7793,-7787,-7781,-7776,-7770,-7764,-7758,-7752,-7746,-7740,-7735,-7734,-7729,-7723,-7717,-7711,-7705,-7699,-7693,-7688,-7687,-7682,-7676,-7670,-7664,-7658,-7652,-7646,-7641,-7635,-7629,-7623,-7617,-7611,-7605,-7600,-7599,-7594,-7588,-7582,-7576,-7570,-7564,-7558,-7553,-7552,-7547,-7541,-7535,-7529,-7523,-7517,-7511,-7506,-7500,-7494,-7488,-7482,-7476,-7470,-7465,-7464,-7459,-7453,-7447,-7441,-7435,-7429,-7423,-7418,-7412,-7406,-7400,-7394,-7388,-7382,-7376,-7371,-7365,-7359,-7353,-7347,-7341,-7335,-7330,-7329,-7324,-7318,-7312,-7306,-7300,-7294,-7288,-7283,-7277,-7271,-7265,-7259,-7253,-7247,-7242,-7241,-7236,-7230,-7224,-7218,-7212,-7206,-7200,-7195,-7189,-7183,-7177,-7171,-7165,-7159,-7153,-7148,-7142,-7136,-7130,-7124,-7118,-7112,-7107,-7106,-7101,-7095,-7089,-7083,-7077,-7071,-7065,-7060,-7054,-7048,-7042,-7036,-7030,-7024,-7019,-7018,-7013,-7007,-7001,-6995,-6989,-6983,-6977,-6972,-6966,-6960,-6954,-6948,-6942,-6936,-6930,-6925,-6919,-6913,-6907,-6901,-6895,-6889,-6884,-6883,-6878,-6872,-6866,-6860,-6854,-6848,-6842,-6837,-6831,-6825,-6819,-6813,-6807,-6801,-6796,-6795,-6790,-6784,-6778,-6772,-6766,-6760,-6754,-6749,-6743,-6737,-6731,-6725,-6719,-6713,-6707,-6702,-6696,-6690,-6684,-6678,-6672,-6666,-6661,-6660,-6655,-6649,-6643,-6637,-6631,-6625,-6619,-6614,-6608,-6602,-6596,-6590,-6584,-6578,-6572,-6567,-6561,-6555,-6549,-6543,-6537,-6531,-6526,-6525,-6520,-6514,-6508,-6502,-6496,-6490,-6484,-6479,-6473,-6467,-6461,-6455,-6449,-6443,-6438,-6437,-6432,-6426,-6420,-6414,-6408,-6402,-6396,-6391,-6385,-6379,-6373,-6367,-6361,-6355,-6349,-6344,-6338,-6332,-6326,-6320,-6314,-6308,-6303,-6302,-6297,-6291,-6285,-6279,-6273,-6267,-6261,-6256,-6250,-6244,-6238,-6232,-6226,-6220,-6215,-6214,-6209,-6203,-6197,-6191,-6185,-6179,-6173]}}</script>
+<script>'use strict';
+const el = id => document.getElementById(id);
+const data = JSON.parse(el('data').textContent);
+const [lo, hi] = data.bounds;
+const hints = {
+  solar_north: 'Solar overlap at Chichén Itzá, Uxmal, Tulum or Cozumel. The Sun must be at least 3° high. Earth rotation follows the S5 estimate.',
+  solar_area25: 'At least 25% of the Sun’s apparent area covered at one or more of the four sites, with a 3° horizon and S5 rotation.',
+  region: 'Any geometric overlap somewhere inside 14–21° N, 86–94° W, including water. Rotation can vary by ±300 seconds around S5 for each event.',
+  lunar_Copan: 'Umbral lunar eclipses with the Moon above the horizon at Copán in at least one of five samples. Assign the event to the preceding new moon.',
+  solar_world: 'All solar eclipses in the NASA catalog for these lunations, even if invisible throughout the Maya region.'
+};
+const mod = (m,n) => (m % n+n) % n;
+let selected = 358;
+
+function renderTable(list) {
+  const counts = [];
+  el('map').innerHTML = ['I','II','III'].map((id,i) => {
+    const months = Array.from({length:7},(_,j) => 70+135*i+6*j);
+    const count = months.filter(m=>list.has(m)).length;
+    counts.push(count);
+    const cells = months.map(m => {
+      const on = list.has(m), ghost = m===70 || m===205;
+      const status = (ghost?'unlisted, ':'written, ')+(on?'selected':'left out');
+      return `<div class="cell ${on && list.has(m+6)?'link':''}"><span class="${ghost?'ghost ':''}${on?'on':''}" title="Month ${m} · ${status}" aria-label="Month ${m}, ${status}" role="img">${m}</span></div>`;
+    }).join('');
+    return `<div class="track"><b>${id}</b>${cells}<b class="${count===5?'five':''}" aria-label="${count} in the run">${count}</b></div>`;
+  }).join('');
+  const base = el('reading').value==='base55', added=el('add').checked;
+  el('size').textContent=list.size + ' selected';
+  el('before').innerHTML = '<strong>'+counts.join(' / ')+'.</strong> ' + (added?
+    'Both gaps are filled by assumption. All three rows now have equal length.'+
+    (base?' In the reference list this is a sensitivity test only.':'') :
+    base?'Keeping 106 and 241 gives six in each of the first two rows. Month 340 makes the third row one longer.':
+    'The two fives start at 76 and 211. A written month at 340 extends the third run to six. Try adding the two unlisted months.');
+  let n=0;
+  for (let m=23;list.has(m);m+=6) n++;
+  const periodic=[...list].every(m=>list.has(mod(m+134,405)+1));
+  el('role').innerHTML = '<strong>' + (n?`Month 23 starts a run of ${n}.`:'Month 23 is off.')+'</strong> '+
+    (periodic?'The entire list now repeats every 135 months. A 405-month replay gives the same warnings as three short copies.':
+    'It sits in a different group from the rows above. '+
+    (list.has(23)!==!base?'This edit changes only membership. It does not refit the date window.':'The date constraint links the groups.'));
+}
+
+function score(list,rule,target,year,policy) {
+  const months = [...list].filter(m=>m<=rule+data.grace[policy]);
+  const warned = new Set();
+  for (let b=data.anchors[year];b<hi;b+=rule) {
+    for (const m of months) if(b+m>=lo && b+m<=hi) warned.add(b+m);
+  }
+  const hits = target.reduce((s,k)=>s+Number(warned.has(k)),0);
+  const phases = new Set(months.map(m=>mod(m-1,rule)+1));
+  const has = m=>phases.has(mod(m-1,rule)+1);
+  const lengths = [...phases].sort((a,b)=>a-b).filter(m=>!has(m-6)).map(m=>{
+    let n=1;
+    while(has(m+6*n)) n++;
+    return n;
+  });
+  return {rule,hits,alerts:warned.size,rate:100*hits/warned.size,lengths,
+          other:months.filter(m=>m!==23 && mod(m-23,rule)===0)};
+}
+
+function replay(list) {
+  const key = el('target').value, year = el('year').value, policy = el('retention').value;
+  const target = data.targets[key];
+  el('measure').textContent=target.length+' modeled opportunities. '+hints[key];
+  const scores = data.rules.map(r=>score(list,r,target,year,policy));
+  scores.forEach(({rule,hits,alerts,rate,lengths})=>{
+    const row = el('r'+rule);
+    row.classList.toggle('chosen',rule===selected);
+    row.querySelector('button').setAttribute('aria-pressed',rule===selected);
+    row.querySelector('.cover').innerHTML=`<span><i style="width:${100*hits/target.length}%"></i></span>${hits} / ${target.length}`;
+    row.querySelector('.alerts').textContent=alerts;
+    row.querySelector('.rate').textContent=rate.toFixed(2);
+    row.querySelector('.exact').textContent=lengths.filter(n=>n===5).length;
+    row.dataset.hits=hits;
+  });
+  const best = key => scores.filter(q=>q[key]===Math.max(...scores.map(s=>s[key]))).map(q=>q.rule).join(' and ');
+  const h=best('hits'),r=best('rate');
+  el('rank').innerHTML=(h===r?`<strong>${h}</strong> leads on both matches and hits per 100 alerts.`:
+    `Most matches at <strong>${h}</strong>. Most hits per 100 alerts at <strong>${r}</strong>.`)+
+    ' Choose a restart number to inspect its runs.';
+  const q=scores.find(s=>s.rule===selected);
+  const other = new Set(list);
+  if(list.has(23)) other.delete(23); else other.add(23);
+  const toggle=score(other,selected,target,year,policy);
+  el('caption').textContent='Run lengths for a '+selected+'-month restart';
+  el('chain').innerHTML=q.lengths.map(n=>`<span class="${n===5?'five':''}">${n}</span>`).join('');
+  const added=Math.abs(q.alerts-toggle.alerts),hits=Math.abs(q.hits-toggle.hits);
+  el('cost').innerHTML=`<strong>With 23 versus without it, ${added} additional ${added===1?'warning':'warnings'} and ${hits} additional ${hits===1?'hit':'hits'}.</strong> `+
+    (q.other.length ? `Month ${q.other[0]} of the previous table already covers the same phase. ${q.other[0]} − ${selected} = 23.` :
+     'No surviving entry in the previous table duplicates month 23.')+
+    ` In the selected schedule, ${target.length-q.hits} opportunities are missed and ${q.alerts-q.hits} warnings have no match.`;
+  el('cost').dataset.added=added;
+  el('cost').dataset.hits=hits;
+}
+
+function refresh() {
+  const list=new Set(data.lists[el('reading').value]);
+  if(el('m23').checked) list.add(23); else list.delete(23);
+  if(el('add').checked) {list.add(70);list.add(205);}
+  renderTable(list);
+  replay(list);
+  let yes=0;
+  el('examples').innerHTML=data.dates.map(d=>{
+    const on=list.has(Number(d.month405));
+    yes+=Number(on);
+    return `<tr class="${on?'match':''}"><td>${d.julian}</td><td>${d.name}</td><td>${d.month405}</td><td>${on?'Yes':'No'}</td></tr>`;
+  }).join('');
+  el('familyHits').textContent=yes+' of 8 lie on a selected position in the 405-month replay. Every date is the middle day of its corresponding three-day set, including dates at positions left out.';
+}
+
+el('comparison').innerHTML=data.rules.map(r=>`<div id="r${r}" class="row"><button type="button" aria-label="Inspect ${r} months">${r}</button><div class="cover"></div><span class="alerts"></span><span class="rate"></span><span class="exact"></span></div>`).join('');
+for(const r of data.rules) el('r'+r).querySelector('button').onclick=()=>{selected=r;refresh();};
+el('dates').textContent='Local Gregorian dates at Uxmal in the reconstruction are '+data.madrid.join(', ')+'.';
+el('reading').onchange=()=>{el('m23').checked=data.lists[el('reading').value].includes(23);el('add').checked=false;refresh();};
+for(const key of ['m23','add','year','retention','target']) el(key).onchange=refresh;
+el('reset').onclick=()=>{
+  for(const key of ['reading','year','retention','target']) el(key).value={reading:'band6',year:'1116',retention:'retain',target:'solar_north'}[key];
+  el('m23').checked=true;
+  el('add').checked=false;
+  selected=358;
+  refresh();
+};
+refresh();
+
+function madridCases(){
+  const tol=Number(el('error').value),season=el('season').value,strict=el('consecutive').checked;
+  const cases=data.candidates.filter(([,err,consecutive,pop,distance])=>
+    err<=tol && (!strict||consecutive) && (season==='off'||(pop&&distance<=Number(season))));
+  el('mc').textContent=cases.length+' of '+(strict?60:301)+' candidate sequences';
+  el('years').innerHTML=cases.length?cases.map(([year])=>'<span>'+year+'</span>').join(''):'No matching years';
+}
+function lunarTest(){
+  const site=el('site').value,minimum=Number(el('mag').value),peak=el('peak').checked;
+  const year=el('experiment').value,early=year==='755',height=Number(el('height').value);
+  const keep=new Set(data.lunar[year].filter(([s,,m,p,a])=>s===site&&m>=minimum&&(peak?p:a)>height).map(v=>v[1]));
+  el('lunarIntro').textContent=early?
+    'Start near 9.16.4.10.8 in November 755. Look for the five starting at 76, then at 211. A third test at 299 comes from a different grouping of Copán eclipses. The last two starts are 88 lunations apart.':
+    'Take the last proposed Madrid eclipse as a new start. This assumption was chosen after a search. The conjunction 23 months later falls on 2 Manik under correlation 584283. A slight lunar eclipse follows 16 civil days later.';
+  const passed=[];
+  el('lunar').innerHTML=(early?[70,205,293]:[70,205]).map((start,i)=>{
+    const ms=Array.from({length:7},(_,j)=>start+6*j);
+    const n=ms.slice(1,6).filter(m=>keep.has(m)).length;
+    if(n===5&&!keep.has(start)&&!keep.has(start+36)) passed.push(start+6);
+    const cells=ms.map((m,j)=>'<div class="cell'+(j===0||j===6?' edge':'')+'"><span class="'+(keep.has(m)?'on':'')+
+      '" aria-label="Month '+m+(keep.has(m)?', passes':', fails')+'" role="img">'+m+'</span></div>').join('');
+    return '<div class="lrow"><b>'+['I','II','III'][i]+'</b>'+cells+'<b>'+n+'/5</b></div>';
+  }).join('');
+  el('lunarNote').textContent=(passed.length?'Exact runs start at '+passed.join(' and ')+'. ':'No row is an exact five. ')+
+    (early?'No solar or umbral eclipse at month 23. Month 106 '+(keep.has(106)?'passes':'fails')+
+    ' and month 194 '+(keep.has(194)?'passes':'fails')+' the lunar test.':
+    'Month 23 '+(keep.has(23)?'passes':'fails')+' at magnitude 0.0212. The second row misses at least 223 and 229.');
+  el('jump').textContent='Try '+year+' with the reference solar list ↑';
+}
+function returns(){
+  el('returns').innerHTML=data.returns[el('era').value].map(tr=>'<tr>'+tr.map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('');
+}
+for(const key of ['error','season','consecutive']) el(key).onchange=madridCases;
+for(const key of ['experiment','mag','site','peak','height']) el(key).onchange=lunarTest;
+el('era').onchange=returns;
+el('jump').onclick=()=>{
+  el('year').value=el('experiment').value;
+  el('reading').value='base55';
+  el('retention').value='retain';
+  el('target').value='solar_north';
+  selected=405;
+  el('reading').onchange();
+  el('year').focus({preventScroll:true});
+  el('restarts').scrollIntoView();
+};
+function copanOrders(){
+  const D=+el('cycleDays').value, flex=+el('shortDays').value, column=el('day65').checked?5:4;
+  const values=[0,0], fmt=n=>n.toLocaleString('en-US');
+  el('orderRows').innerHTML=[38,39,40,41,42].map(n=>{
+    const cells=[1,0].map(i=>{
+      const k=data.copan.find(row=>row[0]===D && row[1]===flex && row[2]===i && row[3]===n)[column];
+      values[i]+=k;
+      return '<td>'+fmt(k)+'</td>';
+    });
+    return '<tr><td>'+n+'</td>'+cells.join('')+'</tr>';
+  }).join('');
+  const [without,with23]=values;
+  el('orderNote').textContent=without?
+    fmt(without)+' arrangements omit 23. Allowing 147 days removes the requirement for a boundary there.':
+    with23?'All '+fmt(with23)+' fits have a boundary at 23. Each reaches day 679 there but gets to 65 one day early.':
+    (D===6585?'No fit. The calendar falls at least one day short between the panel 2 and Stela A residues.':
+    'No fit. The 39-group layouts reach 65 on day 1,918. Try allowing 147 days.');
+}
+for(const key of ['cycleDays','shortDays','day65']) el(key).onchange=copanOrders;
+function resetWitnesses(){
+  el('cycleDays').value='6586';
+  el('shortDays').value='0';
+  el('day65').checked=false;
+  copanOrders();
+  for(const key of ['error','season','site','mag','era','experiment','height'])
+    el(key).value={error:'2',season:'off',site:'Copan',mag:'0',era:'all',experiment:'755',height:'0'}[key];
+  el('consecutive').checked=false;
+  el('peak').checked=false;
+  madridCases();
+  lunarTest();
+  returns();
+}
+el('reset').addEventListener('click',resetWitnesses);
+resetWitnesses();
+function revealSection(){
+  const node=document.getElementById(location.hash.slice(1));
+  if(node && node.tagName==='DETAILS') node.open=true;
+}
+window.addEventListener('hashchange',revealSection);
+revealSection();</script>
+</body>
+</html>

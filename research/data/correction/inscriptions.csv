@@ -1,0 +1,131 @@
+vm_id,page,pdf_page,site,monument,long_count,age_code,status
+1,235,98,Uaxactun,Stela 18,8.16.0.0.0,5ED,numeric
+2,235,98,Uaxactun,Stela 5,,,age
+3,235,98,Uaxactun,Stela 1,,,date
+4,235,98,Uaxactun,Stela 23,,,age
+5,235,98,Uaxactun,Stela 22,9.3.10.0.0,14D,numeric
+6,235,98,Uaxactun,Stela 3,9.3.13.0.0,2D,numeric
+7,235,98,Uaxactun,Stela 7,,,age
+8,236,99,Tikal,Stela 4,,,date_and_age
+9,236,99,Tikal,Ballcourt marker B,8.17.1.4.12,8ED,gloss
+10,236,99,Tikal,Ballcourt marker A,,,date
+11,236,99,Tikal,Stela 31,,,age
+12,236,99,Tikal,Stela 40,9.1.13.0.0,13D,numeric
+13,236,99,Tikal,Stela 3,9.2.13.0.0,17D,flagged
+14,236,99,Tikal,Stela 23,,,date
+15,236,99,Tikal,Stela 6,,,date
+16,236,99,Tikal,Stela 12,,,date_and_age
+17,236,99,Tikal,Stela 17,,,date_and_age
+18,237,100,Calakmul,Stela 4,8.19.15.12.13,1ED,numeric
+19,237,100,Calakmul,Stela 43,,,age
+20,237,100,Calakmul,Stela 29,9.9.10.0.0,9D,numeric
+21,237,100,Calakmul,Stela 8,,,date
+22,237,100,Calakmul,Stela 89,9.15.0.0.14,15D,numeric
+23,237,100,Calakmul,Stela 16,,,date
+24,238,101,Copan,Stela 63,9.0.0.0.0,9D,numeric
+25,238,101,Copan,Stela 20,,,date_and_age
+26,238,101,Copan,Stela E earlier,,,date_and_age
+27,238,101,Copan,Stela E later,,,age
+28,238,101,Copan,Stela 9,,,age
+29,238,101,Copan,Stela 7,,,age
+30,238,101,Copan,Stela P,9.9.10.0.0,9D,numeric
+31,238,101,Copan,Stela 10,9.10.19.13.0,3ED,numeric
+32,238,101,Copan,Stela 19,9.10.19.15.0,4D,numeric
+33,238,101,Copan,Stela 2,,,date
+34,239,102,Copan,Stela 3 east,9.10.19.5.0,10D,numeric
+35,239,102,Copan,Stela 3 west,,,age
+36,239,102,Copan,Stela 13,9.11.0.0.0,5D,numeric
+37,239,102,Copan,East altar,9.11.15.0.0,8ED,numeric
+38,239,102,Copan,Stela 5,,,date_and_age
+39,239,102,Copan,Stela 1,9.11.15.14.0,12D,numeric
+40,239,102,Copan,Stela I,,,age
+41,239,102,Copan,Altar H prime,,,date
+42,239,102,Copan,Stela 6,9.12.10.0.0,2ED,numeric
+43,239,102,Copan,Altar K,,,date_and_age
+44,240,103,Copan,Stela J,9.13.10.0.0,18D,numeric
+45,240,103,Copan,Stairway 9,9.5.19.3.0,5ED,numeric
+46,240,103,Copan,Stairway 7,,,date_and_age
+47,240,103,Copan,Stela A,9.14.19.8.0,15D,reused
+48,240,103,Copan,Stela 12,,,date
+49,240,103,Copan,Stela M,,,age
+50,240,103,Copan,Stela N,,,age
+51,240,103,Copan,Temple 11 1,,,date_and_age
+52,240,103,Copan,Temple 11 2,9.16.12.5.17,11D,reused
+53,240,103,Copan,Temple 11 3,,,age
+54,241,104,Caracol,Stela 13,,,date_and_age
+55,241,104,Caracol,Stela 16,9.5.0.0.0,7D,numeric
+56,241,104,Caracol,Stela 3,9.6.12.4.16,11D,numeric
+57,241,104,Caracol,Stela 1 La,,,date_and_age
+58,241,104,Caracol,Stela 21,,,date
+59,242,105,Yaxchilan,Stela 14,,,date_and_age
+60,242,105,Yaxchilan,Lintels 47 48,9.4.11.8.16,12D,numeric
+61,242,105,Yaxchilan,Stairway 3,9.12.8.14.1,7ED,numeric
+62,242,105,Yaxchilan,Lintel 26,,,date
+63,242,105,Yaxchilan,Lintel 46,,,date
+64,242,105,Yaxchilan,Lintel 56,,,date
+65,242,105,Yaxchilan,Altar 22,,,date
+66,242,105,Yaxchilan,Altar 9,9.16.0.0.0,6D,numeric
+67,242,105,Yaxchilan,Stela 11 side,9.16.1.0.0,12D,numeric
+68,242,105,Yaxchilan,Stela 11 base,9.16.1.0.0,12D,duplicate
+69,243,106,Yaxchilan,Lintel 21,9.0.19.2.4,7D,special
+70,243,106,Yaxchilan,Altar 3,9.16.1.9.3,17D,numeric
+71,243,106,Yaxchilan,Stela 6,9.11.16.10.13,6D,alt11
+72,243,106,Yaxchilan,Stela 1,,,age
+73,243,106,Yaxchilan,Lintel 29,9.13.17.12.10,15D,special
+74,244,107,Piedras Negras,Stela 26,9.8.10.6.16,3D,numeric
+75,244,107,Piedras Negras,Stela 35,,,date
+76,244,107,Piedras Negras,Stela 36,9.10.6.5.9,4D,numeric
+77,244,107,Piedras Negras,Panel 2,,,age
+78,244,107,Piedras Negras,Stela 37,9.12.0.0.0,8ED,numeric
+79,244,107,Piedras Negras,Stela 39,9.12.5.0.0,7ED,numeric
+80,244,107,Piedras Negras,Stela 6,,,date_and_age
+81,244,107,Piedras Negras,Stela 2,,,date
+82,244,107,Piedras Negras,Stela 4,,,date
+83,244,107,Piedras Negras,Panel 15,9.9.13.4.1,3ED,numeric
+84,245,108,Piedras Negras,Stela 1 a,9.12.2.0.16,8D,conflict
+85,245,108,Piedras Negras,Stela 1 b,,,age
+86,245,108,Piedras Negras,Stela 3 a,9.12.2.0.16,7ED,conflict
+87,245,108,Piedras Negras,Stela 3 b,9.14.0.0.0,17D,numeric
+88,245,108,Piedras Negras,Stela 5,,,date
+89,245,108,Piedras Negras,Stela 7,,,date
+90,245,108,Piedras Negras,Stela 8,9.11.12.7.2,6D,numeric
+91,245,108,Piedras Negras,Stela 11,9.15.0.0.0,10D,numeric
+92,245,108,Piedras Negras,Stela 9,,,date_and_age
+93,245,108,Piedras Negras,Stela 10,9.15.10.0.0,9D,numeric
+94,246,109,Piedras Negras,Stela 40,,,age
+95,246,109,Piedras Negras,Stela 14,,,date
+96,246,109,Piedras Negras,Stela 16,,,date_and_age
+97,246,109,Piedras Negras,Stela 13,,,date_and_age
+98,246,109,Piedras Negras,Panel 3,9.15.18.3.13,9D,numeric
+99,246,109,Piedras Negras,Stela 12,,,date
+100,247,110,Tonina,Monument 9,,,date
+101,247,110,Tonina,Monument 28,,,date_and_age
+102,247,110,Tonina,Monument 8,,,age
+103,247,110,Tonina,Monument 85,,,age
+104,247,110,Tonina,Monument 3,,,age
+105,247,110,Tonina,Altar,,,age
+106,247,110,Tonina,Monument 136,,,age
+107,247,110,Tonina,Monument 117,,,date_and_age
+108,247,110,Tonina,Monument 138,,,date
+109,247,110,Tonina,Monument 167,,,date_and_age
+110,248,111,Palenque,Cross early,,,mythic
+111,248,111,Palenque,Sun early,,,mythic
+112,248,111,Palenque,Cross early 2,,,mythic
+113,248,111,Palenque,Temple XVIII,9.12.6.5.8,19D,numeric
+114,248,111,Palenque,Palace a,,,age
+115,248,111,Palenque,Palace b,,,age
+116,248,111,Palenque,Temple XIX south,,,mythic
+117,248,111,Palenque,Inscriptions,,,age
+118,248,111,Palenque,Cross later,,,date
+119,249,112,Palenque,Temple XXI,9.13.17.9.0,0D,numeric
+120,249,112,Palenque,Palace c,9.14.8.14.15,0D,gloss
+121,250,113,Naranjo,Stela 24,,,date
+122,250,113,Naranjo,Stela 22,,,date_and_age
+123,250,113,Naranjo,Stela 23,,,date
+124,250,113,Naranjo,Stela 29,,,date
+125,250,113,Naranjo,Stela 30,9.14.3.0.0,4D,numeric
+126,250,113,Naranjo,Stela 28,,,date_and_age
+127,250,113,Naranjo,Stela 18,,,date_and_age
+128,250,113,Naranjo,Stela 13,9.17.10.0.0,7ED,reused
+129,250,113,Naranjo,Stela 14,9.17.13.4.3,7D,reused
+130,250,113,Naranjo,Stela 8,9.18.10.0.0,1ED,reused

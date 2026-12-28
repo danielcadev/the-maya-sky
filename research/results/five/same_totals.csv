@@ -1,0 +1,10 @@
+period,sample,pairs,same_label,distinct_labels,one_cimi,thirteen_chicchan,all_global_pairs
+0301-1500,union,111,111,70,2,0,2565
+0301-1500,same_site,111,111,70,2,0,2565
+0301-1500,same_site25,43,43,35,0,0,2565
+1151-1500,union,33,33,21,2,0,694
+1151-1500,same_site,33,33,21,2,0,694
+1151-1500,same_site25,13,13,10,0,0,694
+0301-1900,union,158,158,96,2,0,3464
+0301-1900,same_site,158,158,96,2,0,3464
+0301-1900,same_site25,59,59,48,0,0,3464

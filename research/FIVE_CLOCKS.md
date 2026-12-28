@@ -1,0 +1,9 @@
+# Follow-up on competing calendars
+
+*27 December 2026 · After inspecting the clock comparison*
+
+The first-name result has an important exception. Guthe's amended cumulative totals end at 11,958 days. Lifting his amended first names to elapsed days from 11 Manik yields 11,959. They differ by one day from **column 23 (month 135)** onward. This is distinct from **month 23 (column 4)**. In the 11,958-day series a third swap emerged in the enumeration. Replace 106, 241 and 376 by 23, 158 and 293. Keep 194. This candidate allows 11/17 gaps with two fives. The 11,959-day first-name result excludes that combination at the main width. The two calendars are readings of the same source.
+
+Retain the initial results and add this fourth template as `upper3`. Check it against the interval register, early facsimiles and the first names. Report the three 135-month sections, including whether changing the last five of the first two sections to six is consistent with the third section. Examine whether the gap, five-count and extra-month tests depend on the position or existence of a one-day adjustment. Compare the four templates on identical eclipse samples. Revisit the first-name result without asking it to support claims about every other reconstruction. The published paper already discusses unlisted 70 and 205. Do not present their absence as a discovery.
+
+For the two targeted stretches, test both simultaneously in constant-month, alternating-month and actual conjunction calendars. Give each joint test just one common free center. Allow a separate center at each stretch only as an explicit relaxation. Compare two fives at this spacing with other 135-month shifts. These calculations examine the possibility of a selection rule. They cannot establish which months a historical reader actually tested.

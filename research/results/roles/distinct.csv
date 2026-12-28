@@ -1,0 +1,13 @@
+model,lifetime,distinct_schedules,largest_class,singleton_classes,redundant_add23_of8192
+223,retain,4096,9,1024,4096
+223,replace,512,32,0,0
+223,through18,512,32,0,0
+358,retain,8192,3,4096,4096
+358,replace,8192,2,0,0
+358,through18,8192,2,0,0
+405,retain,16384,1,16384,0
+405,replace,16384,1,16384,0
+405,through18,16384,1,16384,0
+M1,retain,12288,3,9216,2048
+M1,replace,8192,2,0,0
+M1,through18,8192,2,0,0

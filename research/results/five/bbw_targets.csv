@@ -1,0 +1,6 @@
+order,k,target_min,target_max,hypothetical,distance3,hypothetical_name,gap3,actual,distance4,actual_name,gregorian,gap4_printed,gap4_computed,shift_days
+1,-13298,20,20,20,0,7 Manik,,22,2,9 Muluc,0924-11-04,,,2
+2,-13292,196,208,197,0,2 Kan,177,199,0,4 Cimi,0925-04-30,177,177,2
+3,-13286,376,377,374,-2,10 Imix,177,377,0,13 Kan,0925-10-25,178,178,3
+4,-13281,521,533,522,0,2 Muluc,148,524,0,4 Chuen,0926-03-21,147,147,2
+5,-13275,701,702,699,-2,10 Cimi,177,701,0,12 Lamat,0926-09-14,178,177,2

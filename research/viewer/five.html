@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five warnings? · The Maya Sky</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<a class="skip" href="#plate">Skip to the experiment</a>
+<header><div class="wrap mast">
+ <a class="brand" href="README.md"><span aria-hidden="true"></span>The Maya Sky</a>
+ <nav aria-label="Research"><a href="#restarts">Restarts</a><a href="#witnesses">Other texts</a><a href="Five-Brief.pdf">Brief ↗</a></nav>
+</div></header>
+<noscript>This local experiment needs JavaScript. Read the <a href="Five-Brief.pdf">illustrated brief</a> for the findings.</noscript>
+<main class="wrap">
+<div class="intro">
+ <div><p class="kicker">Dresden Codex &nbsp; / &nbsp; Eclipse table &nbsp; / &nbsp; Study 04</p>
+ <h1>Where does a run of five end?</h1>
+ <p class="lead">Five warnings six lunations apart span 24 lunar months. To count exactly five, both neighbors must be out. The two apparent fives depend on which months we allow.</p></div>
+ <aside><span class="stamp">D53a &nbsp;·&nbsp; Column 4</span><strong>23</strong><span>lunations &nbsp; / &nbsp; 679 days</span></aside>
+</div>
+<section id="plate" aria-labelledby="fold-title">
+<div class="line"><h2 id="fold-title"><span>01</span> Three sections, 135 months apart</h2><button type="button" id="reset">Reset study</button></div>
+<div class="settings">
+ <label class="select">Station list<select id="reading">
+ <option value="base55">Reference · 55</option><option value="band5">Five swaps · 55</option>
+ <option value="band6" selected>Six swaps · 55</option><option value="upper3">Upper totals · 55</option></select></label>
+ <label class="toggle"><input type="checkbox" id="m23" checked>Use month 23</label>
+ <label class="toggle"><input type="checkbox" id="add">Add unlisted 70 and 205</label>
+ <div id="size" class="stamp"></div>
+</div>
+<figure>
+ <div class="plate-head"><span>Month in the 405-month table</span><span>Run</span></div>
+ <div id="map"></div>
+ <figcaption class="key">
+ <span><i class="on"></i>Selected</span><span><i></i>Written, left out</span><span><i class="ghost"></i>Unlisted</span>
+ <span><i class="ghost on"></i>Added by hand</span>
+ </figcaption>
+</figure>
+<div class="outcome"><p id="before" aria-live="polite"></p><p id="role"></p></div>
+<details><summary>Why does 23 matter elsewhere in the table?</summary>
+ <p>Month 23 belongs to the series starting at 17 on D53a. A 23.55-day window on the repaired first-day names can hold 23 with neither 106 nor 241. The two pairs would need widths of 24.67316 and 25.56478 days. Take one block of five to seven from each written group, and the two blocks in rows I and II must lose their last position.</p>
+ <p>The first two rows have no written left neighbor. Row III does. The missing 70 and 205 would fall inside the same window in the tested full-month reconstructions with 23. Their use is hypothetical. The reference has a different completion. The upper-totals option uses a rival day count ending at 11,958. The two switches change membership independently and can break the original constraints.</p>
+ <p><a href="stations.html">Inspect D53a and its other connectors</a> · <a href="results/five/three_sections.csv">Read the three rows</a> · <a href="FIVES.md">See the argument</a></p>
+</details>
+<details id="monuments"><summary>Does Copán independently single out 23?</summary>
+ <p>Three Lunar Series dates at Copán allow a 23-month gap between two inferred group starts. A repeating calendar of 53 moons fits the relative dates and month lengths in two ways. It needs no eclipse warnings. Each line shows the first five boundaries, then the five between 65 and 88.</p>
+ <div class="sequence">
+ <div><span>Group VI · opening</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>18</strong><strong>23</strong></div>
+ <div><span>Group VII · opening</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>17</strong><strong>23</strong></div>
+ <div><span>Group VI · later</span><strong>65</strong><strong>71</strong><strong>76</strong><strong>82</strong><strong>88</strong></div>
+ <div><span>Group VII · later</span><strong>65</strong><strong>70</strong><strong>76</strong><strong>82</strong><strong>88</strong></div>
+ </div>
+ <p>Both reach 23 after 679 days. Both put month zero 32 days after the proposed D52a date with the ordinal reading. Which intervening months were used remains open. <a href="MONUMENTS.md">Read the assumptions</a> · <a href="results/five/stelae_absolute.csv">Check both fits</a></p>
+ <p><strong>Test an earlier date.</strong> At Stela A both calendars give the correct age of 15 days but predict a fifth tying in a 30-day month. The reading is a sixth tying in a 29-day month. Including A rules out every rotation of the 223-, 358- and 405-month Dresden prefixes as a single continuous calendar. Overlapping warning tables can still restart separately.</p>
+</details>
+<details id="orders"><summary>Can a different calendar make 23 look necessary?</summary>
+ <p>Allow any order of five- and six-month groups in 223 moons. Keep the four Copán readings and demand exact runs of five group starts at 76 and 211. The second run wraps to 0, 6 and 12. Each count below is a different group order. These counts test calendars. Warning status remains open.</p>
+ <div class="settings">
+  <label class="select">Days per cycle<select id="cycleDays"><option value="6586">6,586 · first names</option><option value="6585">6,585 · upper total</option></select></label>
+  <label class="select">Five-month groups<select id="shortDays"><option value="0">148 days</option><option value="1">147 or 148 days</option></select></label>
+  <label class="toggle"><input id="day65" type="checkbox">Require day 1,919 at 65</label>
+ </div>
+ <div class="orderTable"><table aria-label="Compatible group orders"><thead><tr><th>Groups</th><th>With 23</th><th>Without 23</th></tr></thead><tbody id="orderRows"></tbody></table>
+ <div aria-live="polite"><p id="orderNote"></p><p class="hint">The Dresden sequence has month 23 at day 679 and month 65 at day 1,919. The first 223 moons span 38 group intervals.</p></div></div>
+ <p>A 39-group cycle needs eleven short intervals. With 148 days each, the origin falls 33 days after the proposed date on D52a. Accept the restored date and fifth tying in Temple 11 panel 1 and every continuous 223-month calendar tested here fails. <a href="COPAN_PERIODS.md">See the proof and its limits</a> · <a href="results/five/period_short_days.csv">Compare counts</a></p>
+</details>
+</section>
+<section id="restarts" aria-labelledby="restart-title">
+ <h2 id="restart-title"><span>02</span> Replay the warning lists</h2>
+ <p>Restart the selected list after 223, 358 or 405 lunations. Count each warned month once, even if two tables issue it. The target interval stays fixed at 1151–1500 CE.</p>
+ <div class="settings settings2">
+ <label class="select">Start year<select id="year"><option value="755">755 *</option><option value="926">926 *</option><option>1083</option><option selected>1116</option></select></label>
+ <label class="select">Earlier table<select id="retention"><option value="retain">Keep to month 405</option><option value="through18">Allow 18 extra months</option><option value="replace">Retire at restart</option></select></label>
+ <label class="select">Test against<select id="target"><option value="solar_north">Solar · four northern sites</option><option value="solar_area25">Solar · 25% area at four sites</option><option value="region">Solar · wider rectangle</option><option value="solar_world">Solar · worldwide</option><option value="lunar_Copan">Lunar · Copán</option></select></label>
+ </div>
+ <p class="hint">* 755 and 926 are exploratory. One comes from a proposed Long Count and the other from a modern reading of Madrid. <a href="#handoff">Check their lunar sequences</a>.</p>
+ <p id="measure" class="hint"></p>
+ <div class="scores">
+ <div class="row row-head"><span>Restart</span><span>Matched months</span><span>Alerts</span><span>Hits / 100<br>alerts</span><span>Exact<br>fives</span></div>
+ <div id="comparison"></div>
+ </div>
+ <p id="rank" aria-live="polite"></p>
+ <div class="inspection">
+ <h3 id="caption"></h3>
+ <div id="chain"></div>
+ <p class="hint">Each number is the length of one maximal run per repeat, including any that cross the restart. A double outline marks exactly five.</p>
+ <p id="cost"></p>
+ </div>
+ <details><summary>What is counted as a hit?</summary>
+ <p>A warning and a modeled opportunity in the same lunation count as one hit. A warning with no match at these locations could match an event elsewhere. The counts say nothing about how much advance notice anyone had, cloud cover or a historical observation.</p>
+ <p>Each rule uses a fixed list. The year sets the phase. A table can keep issuing warnings after the next one starts. A 405-month restart never overlaps the preceding table. For another test, compare a mixed schedule or a list recalculated on each return in the <a href="FIVE_METHODS.md">methods</a>.</p>
+ <p><a href="results/five/forecasts.csv">1083 and 1116</a> · <a href="results/five/epoch_scores.csv">755</a> · <a href="results/five/handoff_scores.csv">926</a> · <a href="results/five/marginal23.csv">Month 23 alone</a> · <a href="results/five/streams.csv">Run boundaries</a></p>
+ </details>
+</section>
+<section id="witnesses" aria-labelledby="other-title">
+ <h2 id="other-title"><span>03</span> A second manuscript, a different five</h2>
+ <p>Bricker, Bricker and Wulfing proposed a sequence of five eclipses in the Madrid Codex in 1997. Compare elapsed lunations from the first proposed warning.</p>
+ <div class="sequence" id="other">
+ <div><span>Madrid · 924–926</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>17</strong><strong>23</strong></div>
+ <div><span>Dresden · with base</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>17</strong><strong>23</strong></div>
+ <div><span>Exact five · test</span><strong>0</strong><strong>6</strong><strong>12</strong><strong>18</strong><strong>24</strong></div>
+ </div>
+ <p>The proposed Madrid dates match five consecutive worldwide solar eclipses. They span 679 days and include a five-month interval. The opening of Dresden has the same spacing if the inferred base counts. In the exact-five test both candidate runs span 709 days.</p>
+ <p>At Xultun, a modern subdivision uses five semesters. Five intervals have six endpoints. The surviving totals do not mark which positions warned of eclipses.</p>
+ <div class="settings">
+ <label class="select">Tolerance per target<select id="error"><option value="0">Exact</option><option value="1">±1 day</option><option value="2" selected>±2 days</option><option value="3">±3 days</option></select></label>
+ <label class="select">Seasonal condition<select id="season"><option value="off">No condition</option><option value="0">Exact columns</option><option value="1">Allow one column</option></select></label>
+ <label class="toggle"><input type="checkbox" id="consecutive">No intervening eclipses</label></div>
+ <div class="inspection"><h3 id="mc" aria-live="polite"></h3><div id="years"></div><p class="hint">First years of matching sequences between 900 and 1500. The scan uses the five proposed date ranges, solar catalog days and correlation 584283. The denominator counts candidate sequences before testing the ranges or the season.</p></div>
+ <details><summary>Check the five Madrid dates and their limits</summary>
+ <p id="dates"></p><p>The names agree at the Uxmal civil day of conjunction with correlation 584283. A year count fitted to the two seasonal dates also reproduces all five Haab dates. No member of the five meets our four-site solar criterion. The order needs repeated passes and a reconstructed section of the almanac. The last printed interval in Table 4 is 178 days. The two civil dates give 177. We inspected the 1997 tables directly. The later book table is known here through Milbrath.</p>
+ <a href="MADRID.md">Sources and interpretation</a> · <a href="results/five/bbw_targets.csv">Table audit</a> · <a href="results/five/bbw_scan.csv">Full grid</a>
+ </details>
+ <details id="family"><summary>Inspect the eight dates near 1 Cimi</summary>
+ <p>In an independently published, retrospective Uxmal selection, eight solar dates from 1372 to 1510 occupy the day names 1 Cimi, 2 Manik and 3 Lamat. This panel always uses a 405-month replay from 1083 or 1116, even when 755 or 926 is selected above. Under that replay, they fall at just three positions, separated cyclically by steps of 88 from 340 to 23 to 111. The highlighted rows use your selection above.</p>
+ <table><thead><tr><th>Julian date</th><th>Day name</th><th>Month</th><th>Selected</th></tr></thead><tbody id="examples"></tbody></table>
+ <p id="familyHits"></p>
+ <p>This comparison uses the table phase and correlation 584283. The dates were selected by calendar name after the events. The pair 1452 and 1485 therefore cannot identify 23 or prove a forecasting system. <a href="results/five/family_dates.csv">See all eight and the control date</a>.</p>
+ </details>
+</section>
+<section id="handoff" aria-labelledby="handoff-title">
+ <h2 id="handoff-title"><span>04</span> Two possible starting points</h2>
+ <p id="lunarIntro"></p>
+ <div class="settings">
+ <label class="select">Month zero<select id="experiment"><option value="755" selected>755 · Copán</option><option value="926">926 · Madrid</option></select></label>
+ <label class="select">Site<select id="site"><option value="Copan">Copán</option><option>Uxmal</option><option value="Chichen">Chichén Itzá</option><option value="Tulum">Tulum</option><option>Cozumel</option></select></label>
+ <label class="select">Min. umbral magnitude<select id="mag"><option value="0">Any umbral</option><option>0.01</option><option>0.05</option><option>0.10</option><option>0.25</option><option>0.50</option></select></label>
+ <label class="select">Horizon<select id="height"><option value="0">0°</option><option value="3">3°</option><option value="8">8°</option></select></label>
+ <label class="toggle"><input type="checkbox" id="peak">Require altitude at greatest eclipse</label></div>
+ <figure>
+ <div class="plate-head"><span>Lunar opportunities after conjunction</span><span>Core hits</span></div>
+ <div id="lunar"></div>
+ <figcaption class="key"><span><i class="on"></i>Meets test</span><span><i></i>Fails test</span><span>First and last circles are the flanks</span></figcaption>
+ </figure>
+ <p id="lunarNote" aria-live="polite"></p>
+ <p class="hint">The five central positions in each row are the proposed warnings. The test uses NASA rotation and requires the center of the Moon above the chosen horizon at one of five samples unless restricted. Magnitude measures the fraction of the lunar diameter immersed in the umbra. These are opportunities, with no evidence of a contemporary observer.</p>
+ <p><button type="button" id="jump">Try 755 with the reference solar list ↑</button> &nbsp; <a href="FIVE_LUNAR.md">Read the test and the 1048 constraint</a></p>
+ <details id="cosmos"><summary>Do the fives at 76 and 211 recur worldwide?</summary>
+ <p>Require all ten lunar eclipses and no umbral eclipse on the four flanks. Include only origins with a full 405-month span and enough follow-up. Shift each origin once and check the ten interiors, then the four flanks. This is a geometry test. It never replays an alert list.</p>
+ <label class="select">Catalog interval<select id="era"><option value="all">Full catalog · −1999 to 3000</option><option value="central">301–1900</option><option value="early">−1999 to 300</option><option value="late">1901–3000</option></select></label>
+ <table><thead><tr><th>Shift</th><th>Origins</th><th>Ten interiors</th><th>Exact pair</th></tr></thead><tbody id="returns"></tbody></table>
+ <p>In 301–1900, none of the 37 origins also has a lunar eclipse at 23. Extending to five millennia reveals two exceptions out of 120, one 223-month return apart. Related origins are dependent. <a href="results/five/catalog_exceptions.csv">Check both</a>.</p>
+ </details>
+</section>
+<footer>
+ <p class="kicker">The Maya Sky &nbsp; / &nbsp; 27 December 2026</p>
+ <p>Historical evidence, proposed readings and simulated forecasts have different roles. No independent text reviewed here requires a bounded run of five six-month warnings.</p>
+ <p><a href="FIVES.md">Findings</a> · <a href="FIVE_SOURCES.md">Evidence and sources</a> · <a href="FIVE_METHODS.md">Reproduction</a> · <a href="Five-Brief.pdf">PDF brief</a></p>
+ <p class="external">Online sources &nbsp; <a href="https://digital.slub-dresden.de/id280742827/56">D53a at SLUB</a> · <a href="https://doi.org/10.1126/sciadv.adt9039">Justeson &amp; Lowry</a> · <a href="https://articles.adsabs.harvard.edu/pdf/1997JHAS...28...17B#page=15">Madrid 1997</a> · <a href="https://doi.org/10.1017/S0956536117000189">Milbrath</a> · <a href="https://www.latinamericanstudies.org/maya/maya-astronomical-tables.pdf#page=2">Xultun</a></p>
+</footer>
+</main>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>{{JS}}</script>
+</body>
+</html>

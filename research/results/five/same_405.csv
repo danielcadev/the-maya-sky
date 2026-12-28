@@ -1,0 +1,159 @@
+k1,date1,k2,date2,day_gap,label1,label2,equal,same_site,same_site25,sites,sites25
+-20998,0302-04-14,-20593,0335-01-11,11960,7 Kan,7 Kan,1,1,0,Chichen Cozumel Tulum Uxmal,
+-20875,0312-03-24,-20470,0344-12-21,11960,12 Cib,12 Cib,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-20646,0330-09-29,-20241,0363-06-27,11960,1 Eznab,1 Eznab,1,1,0,Chichen Cozumel Tulum Uxmal,
+-20634,0331-09-18,-20229,0364-06-16,11960,5 Ben,5 Ben,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-20564,0337-05-16,-20159,0370-02-12,11960,5 Ahau,5 Ahau,1,1,0,Chichen Cozumel Tulum Uxmal,
+-20329,0356-05-16,-19924,0389-02-12,11960,3 Ahau,3 Ahau,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-20241,0363-06-27,-19836,0396-03-25,11960,1 Eznab,1 Eznab,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-19660,0410-06-18,-19255,0443-03-17,11960,12 Cib,12 Cib,1,1,0,Chichen Cozumel Tulum Uxmal,
+-19572,0417-07-29,-19167,0450-04-27,11960,10 Ix,10 Ix,1,1,0,Chichen Cozumel Tulum Uxmal,
+-19302,0439-05-28,-18897,0472-02-25,11960,1 Manik,1 Manik,1,1,0,Chichen Tulum Uxmal,
+-19249,0443-09-09,-18844,0476-06-07,11960,6 Eb,6 Eb,1,1,0,Chichen Cozumel Tulum Uxmal,
+-19167,0450-04-27,-18762,0483-01-24,11960,10 Ix,10 Ix,1,1,0,Tulum Uxmal,
+-19161,0450-10-21,-18756,0483-07-20,11960,5 Chuen,5 Chuen,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-18897,0472-02-25,-18492,0504-11-22,11960,1 Manik,1 Manik,1,1,0,Chichen Tulum Uxmal,
+-18821,0478-04-18,-18416,0511-01-15,11960,10 Eb,10 Eb,1,1,0,Chichen Cozumel Tulum,
+-18668,0490-08-31,-18263,0523-05-30,11960,4 Oc,4 Oc,1,1,0,Chichen Cozumel Tulum Uxmal,
+-18633,0493-06-29,-18228,0526-03-28,11960,10 Akbal,10 Akbal,1,1,0,Chichen Cozumel Tulum Uxmal,
+-18492,0504-11-22,-18087,0537-08-21,11960,1 Manik,1 Manik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-18263,0523-05-30,-17858,0556-02-26,11960,4 Oc,4 Oc,1,1,0,Chichen Cozumel Tulum Uxmal,
+-17999,0544-10-02,-17594,0577-07-01,11960,13 Cimi,13 Cimi,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-17829,0558-07-01,-17424,0591-03-30,11960,2 Cimi,2 Cimi,1,1,0,Chichen Cozumel Tulum Uxmal,
+-17811,0559-12-14,-17406,0592-09-11,11960,13 Caban,13 Caban,1,1,0,Chichen Cozumel Tulum Uxmal,
+-17694,0569-05-31,-17289,0602-02-27,11960,11 Ben,11 Ben,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-17594,0577-07-01,-17189,0610-03-30,11960,13 Cimi,13 Cimi,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-17195,0609-10-03,-16790,0642-07-02,11960,4 Lamat,4 Lamat,1,1,0,Chichen Cozumel Tulum Uxmal,
+-16925,0631-08-03,-16520,0664-05-01,11960,9 Ik,9 Ik,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-16837,0638-09-13,-16432,0671-06-12,11960,7 Ahau,7 Ahau,1,1,0,Chichen Cozumel Tulum Uxmal,
+-16737,0646-10-14,-16332,0679-07-13,11960,9 Ben,9 Ben,1,1,0,Cozumel Tulum,
+-16661,0652-12-06,-16256,0685-09-04,11960,5 Eznab,5 Eznab,1,1,0,Chichen Cozumel Tulum Uxmal,
+-16526,0663-11-05,-16121,0696-08-03,11960,13 Kan,13 Kan,1,1,0,Chichen Cozumel Tulum Uxmal,
+-16432,0671-06-12,-16027,0704-03-10,11960,7 Ahau,7 Ahau,1,1,0,Chichen Cozumel Tulum Uxmal,
+-16256,0685-09-04,-15851,0718-06-03,11960,5 Eznab,5 Eznab,1,1,0,Chichen Cozumel Tulum Uxmal,
+-16033,0703-09-15,-15628,0736-06-13,11960,12 Akbal,12 Akbal,1,1,0,Chichen Tulum Uxmal,
+-15857,0717-12-07,-15452,0750-09-05,11960,9 Ahau,9 Ahau,1,1,0,Chichen Cozumel Tulum Uxmal,
+-15728,0728-05-13,-15323,0761-02-09,11960,10 Oc,10 Oc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-15593,0739-04-12,-15188,0772-01-09,11960,5 Cib,5 Cib,1,1,1,Chichen Cozumel Tulum Uxmal,Cozumel Tulum
+-15540,0743-07-25,-15135,0776-04-22,11960,10 Imix,10 Imix,1,1,0,Chichen Cozumel Tulum Uxmal,
+-15452,0750-09-05,-15047,0783-06-04,11960,9 Ahau,9 Ahau,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-15364,0757-10-17,-14959,0790-07-16,11960,8 Cauac,8 Cauac,1,1,0,Chichen Cozumel Tulum Uxmal,
+-15323,0761-02-09,-14918,0793-11-08,11960,10 Oc,10 Oc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-14959,0790-07-16,-14554,0823-04-14,11960,8 Cauac,8 Cauac,1,1,0,Chichen Cozumel Tulum Uxmal,
+-14924,0793-05-14,-14519,0826-02-10,11960,1 Eb,1 Eb,1,1,0,Chichen Cozumel Tulum Uxmal,
+-14871,0797-08-26,-14466,0830-05-25,11960,6 Caban,6 Caban,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-14695,0811-11-19,-14290,0844-08-17,11960,4 Men,4 Men,1,1,0,Chichen Uxmal,
+-14654,0815-03-14,-14249,0847-12-11,11960,6 Cimi,6 Cimi,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-14554,0823-04-14,-14149,0856-01-11,11960,8 Cauac,8 Cauac,1,1,0,Chichen Cozumel Tulum Uxmal,
+-14378,0837-07-06,-13973,0870-04-04,11960,5 Cib,5 Cib,1,1,0,Chichen Cozumel Tulum Uxmal,
+-14290,0844-08-17,-13885,0877-05-16,11960,4 Men,4 Men,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-14202,0851-09-28,-13797,0884-06-26,11960,2 Ben,2 Ben,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-14102,0859-10-29,-13697,0892-07-27,11960,4 Cimi,4 Cimi,1,1,0,Chichen Cozumel Tulum Uxmal,
+-13985,0869-04-15,-13580,0902-01-12,11960,2 Ik,2 Ik,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-13885,0877-05-16,-13480,0910-02-12,11960,4 Men,4 Men,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-13797,0884-06-26,-13392,0917-03-25,11960,2 Ben,2 Ben,1,1,0,Chichen Cozumel Tulum Uxmal,
+-13621,0898-09-19,-13216,0931-06-18,11960,13 Chuen,13 Chuen,1,1,0,Chichen Cozumel Tulum Uxmal,
+-13533,0905-10-30,-13128,0938-07-29,11960,11 Muluc,11 Muluc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-13486,0909-08-18,-13081,0942-05-17,11960,8 Caban,8 Caban,1,1,0,Uxmal,
+-13216,0931-06-18,-12811,0964-03-16,11960,13 Chuen,13 Chuen,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-13128,0938-07-29,-12723,0971-04-27,11960,11 Muluc,11 Muluc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-12547,0985-07-20,-12142,1018-04-18,11960,9 Manik,9 Manik,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-12459,0992-08-30,-12054,1025-05-29,11960,7 Chicchan,7 Chicchan,1,1,0,Chichen Cozumel Tulum Uxmal,
+-12271,1007-11-12,-11866,1040-08-10,11960,8 Caban,8 Caban,1,1,0,Chichen Cozumel Tulum Uxmal,
+-11831,1043-06-09,-11426,1076-03-07,11960,1 Oc,1 Oc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-11655,1057-09-01,-11250,1090-05-31,11960,12 Lamat,12 Lamat,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-11602,1061-12-14,-11197,1094-09-12,11960,4 Ben,4 Ben,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-11555,1065-10-02,-11150,1098-07-01,11960,1 Imix,1 Imix,1,1,0,Chichen Cozumel Tulum Uxmal,
+-11426,1076-03-07,-11021,1108-12-04,11960,1 Oc,1 Oc,1,1,0,Chichen Cozumel Tulum Uxmal,
+-11338,1083-04-19,-10933,1116-01-16,11960,13 Muluc,13 Muluc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-11250,1090-05-31,-10845,1123-02-27,11960,12 Lamat,12 Lamat,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-11197,1094-09-12,-10792,1127-06-11,11960,4 Ben,4 Ben,1,1,0,Chichen Cozumel Tulum Uxmal,
+-11162,1097-07-11,-10757,1130-04-09,11960,10 Cimi,10 Cimi,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-11150,1098-07-01,-10745,1131-03-30,11960,1 Imix,1 Imix,1,1,0,Chichen Cozumel Tulum Uxmal,
+-11062,1105-08-11,-10657,1138-05-10,11960,12 Cauac,12 Cauac,1,1,0,Uxmal,
+-10986,1111-10-04,-10581,1144-07-02,11960,8 Kan,8 Kan,1,1,0,Chichen Cozumel Tulum Uxmal,
+-10933,1116-01-16,-10528,1148-10-14,11960,13 Muluc,13 Muluc,1,1,0,Chichen Cozumel Tulum Uxmal,
+-10669,1137-05-21,-10264,1170-02-17,11960,9 Chicchan,9 Chicchan,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-10657,1138-05-10,-10252,1171-02-06,11960,12 Cauac,12 Cauac,1,1,0,Uxmal,
+-10581,1144-07-02,-10176,1177-03-31,11960,8 Kan,8 Kan,1,1,0,Chichen Cozumel Tulum Uxmal,
+-10528,1148-10-14,-10123,1181-07-13,11960,13 Muluc,13 Muluc,1,1,0,Chichen Cozumel Tulum Uxmal,
+-10493,1151-08-13,-10088,1184-05-11,11960,6 Ik,6 Ik,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-10481,1152-08-02,-10076,1185-05-01,11960,10 Caban,10 Caban,1,1,0,Chichen Cozumel Tulum Uxmal,
+-10393,1159-09-13,-9988,1192-06-11,11960,8 Men,8 Men,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-9988,1192-06-11,-9583,1225-03-10,11960,8 Men,8 Men,1,1,0,Chichen Cozumel Tulum Uxmal,
+-9824,1205-09-14,-9419,1238-06-13,11960,2 Eznab,2 Eznab,1,1,0,Chichen Cozumel Tulum Uxmal,
+-9724,1213-10-15,-9319,1246-07-14,11960,4 Chuen,4 Chuen,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-9636,1220-11-26,-9231,1253-08-25,11960,3 Oc,3 Oc,1,1,0,Chichen Cozumel Tulum Uxmal,
+-9419,1238-06-13,-9014,1271-03-12,11960,2 Eznab,2 Eznab,1,1,0,Chichen Cozumel Tulum Uxmal,
+-9319,1246-07-14,-8914,1279-04-12,11960,4 Chuen,4 Chuen,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-9049,1268-05-13,-8644,1301-02-09,11960,9 Chicchan,9 Chicchan,1,1,0,Chichen Cozumel Tulum Uxmal,
+-8967,1274-12-29,-8562,1307-09-27,11960,12 Cimi,12 Cimi,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Tulum Uxmal
+-8703,1296-05-03,-8298,1329-01-30,11960,8 Ik,8 Ik,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-8562,1307-09-27,-8157,1340-06-25,11960,12 Cimi,12 Cimi,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Tulum Uxmal
+-8515,1311-07-16,-8110,1344-04-13,11960,9 Ix,9 Ix,1,1,0,Cozumel Tulum,
+-8427,1318-08-26,-8022,1351-05-25,11960,7 Eb,7 Eb,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-8298,1329-01-30,-7893,1361-10-29,11960,8 Ik,8 Ik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-7893,1361-10-29,-7488,1394-07-28,11960,8 Ik,8 Ik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-7881,1362-10-18,-7476,1395-07-17,11960,11 Cib,11 Cib,1,1,0,Chichen Cozumel Tulum Uxmal,
+-7846,1365-08-17,-7441,1398-05-16,11960,5 Oc,5 Oc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-7758,1372-09-27,-7353,1405-06-26,11960,3 Lamat,3 Lamat,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-7523,1391-09-28,-7118,1424-06-26,11960,1 Lamat,1 Lamat,1,1,0,Chichen Cozumel Tulum Uxmal,
+-7488,1394-07-28,-7083,1427-04-26,11960,8 Ik,8 Ik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-7441,1398-05-16,-7036,1431-02-12,11960,5 Oc,5 Oc,1,1,0,Chichen Cozumel Tulum Uxmal,
+-7353,1405-06-26,-6948,1438-03-25,11960,3 Lamat,3 Lamat,1,1,0,Chichen Cozumel Tulum Uxmal,
+-7177,1419-09-19,-6772,1452-06-17,11960,1 Cimi,1 Cimi,1,1,0,Chichen Cozumel Tulum Uxmal,
+-7089,1426-10-30,-6684,1459-07-29,11960,12 Kan,12 Kan,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-6989,1434-11-30,-6584,1467-08-29,11960,1 Caban,1 Caban,1,1,0,Chichen Uxmal,
+-6948,1438-03-25,-6543,1470-12-22,11960,3 Lamat,3 Lamat,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6872,1444-05-17,-6467,1477-02-13,11960,12 Ben,12 Ben,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6784,1451-06-28,-6379,1484-03-26,11960,10 Chuen,10 Chuen,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-6772,1452-06-17,-6367,1485-03-16,11960,1 Cimi,1 Cimi,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6684,1459-07-29,-6279,1492-04-26,11960,12 Kan,12 Kan,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-6596,1466-09-09,-6191,1499-06-08,11960,11 Akbal,11 Akbal,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6549,1470-06-28,-6144,1503-03-27,11960,8 Chuen,8 Chuen,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6420,1480-12-01,-6015,1513-08-30,11960,8 Ahau,8 Ahau,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6379,1484-03-26,-5974,1516-12-23,11960,10 Chuen,10 Chuen,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-6332,1488-01-13,-5927,1520-10-11,11960,7 Cauac,7 Cauac,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6279,1492-04-26,-5874,1525-01-23,11960,12 Kan,12 Kan,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6115,1505-07-30,-5710,1538-04-28,11960,6 Manik,6 Manik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6103,1506-07-20,-5698,1539-04-18,11960,10 Ik,10 Ik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6050,1510-11-01,-5645,1543-07-31,11960,2 Manik,2 Manik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-6015,1513-08-30,-5610,1546-05-29,11960,8 Ahau,8 Ahau,1,1,0,Chichen Cozumel Tulum Uxmal,
+-5927,1520-10-11,-5522,1553-07-10,11960,7 Cauac,7 Cauac,1,1,0,Chichen Cozumel Tulum Uxmal,
+-5915,1521-09-30,-5510,1554-06-29,11960,10 Ben,10 Ben,1,1,0,Chichen Cozumel Tulum Uxmal,
+-5880,1524-07-30,-5475,1557-04-28,11960,4 Manik,4 Manik,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-5710,1538-04-28,-5305,1571-01-25,11960,6 Manik,6 Manik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-5663,1542-02-14,-5258,1574-11-13,11960,3 Men,3 Men,1,1,0,Chichen Cozumel Tulum Uxmal,
+-5610,1546-05-29,-5205,1579-02-25,11960,8 Ahau,8 Ahau,1,1,0,Chichen Cozumel Tulum Uxmal,
+-5381,1564-12-03,-4976,1597-09-11,11960,11 Akbal,11 Akbal,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-5258,1574-11-13,-4853,1607-08-22,11960,3 Men,3 Men,1,1,0,Chichen Cozumel Tulum Uxmal,
+-5246,1575-11-02,-4841,1608-08-10,11960,6 Muluc,6 Muluc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-5211,1578-09-01,-4806,1611-06-10,11960,13 Akbal,13 Akbal,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-4994,1596-03-28,-4589,1628-12-25,11960,12 Chuen,12 Chuen,1,1,0,Chichen Cozumel Tulum Uxmal,
+-4888,1604-10-22,-4483,1637-07-21,11960,9 Imix,9 Imix,1,1,0,Chichen Cozumel Tulum Uxmal,
+-4853,1607-08-22,-4448,1640-05-20,11960,3 Men,3 Men,1,1,0,Chichen Cozumel Tulum Uxmal,
+-4806,1611-06-10,-4401,1644-03-08,11960,13 Akbal,13 Akbal,1,1,0,Cozumel Tulum,
+-4718,1618-07-21,-4313,1651-04-19,11960,11 Imix,11 Imix,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-4712,1619-01-15,-4307,1651-10-14,11960,7 Cauac,7 Cauac,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-4542,1632-10-13,-4137,1665-07-12,11960,9 Cauac,9 Cauac,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-4448,1640-05-20,-4043,1673-02-16,11960,3 Men,3 Men,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-4307,1651-10-14,-3902,1684-07-12,11960,7 Cauac,7 Cauac,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-4137,1665-07-12,-3732,1698-04-10,11960,9 Cauac,9 Cauac,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-4049,1672-08-22,-3644,1705-05-22,11960,7 Caban,7 Caban,1,1,0,Chichen Cozumel Tulum Uxmal,
+-4043,1673-02-16,-3638,1705-11-16,11960,3 Men,3 Men,1,1,0,Chichen Cozumel Tulum Uxmal,
+-3814,1691-08-23,-3409,1724-05-22,11960,5 Caban,5 Caban,1,1,0,Chichen Cozumel Tulum Uxmal,
+-3779,1694-06-22,-3374,1727-03-22,11960,12 Chuen,12 Chuen,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-3644,1705-05-22,-3239,1738-02-18,11960,7 Caban,7 Caban,1,1,0,Chichen Cozumel Tulum Uxmal,
+-3374,1727-03-22,-2969,1759-12-19,11960,12 Chuen,12 Chuen,1,1,0,Chichen Cozumel Tulum Uxmal,
+-3145,1745-09-25,-2740,1778-06-24,11960,1 Ben,1 Ben,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-2975,1759-06-24,-2570,1792-03-22,11960,3 Ben,3 Ben,1,1,1,Chichen Cozumel Tulum Uxmal,Tulum
+-2746,1777-12-29,-2341,1810-09-28,11960,6 Cib,6 Cib,1,1,0,Chichen Uxmal,
+-2705,1781-04-23,-2300,1814-01-21,11960,8 Manik,8 Manik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-2476,1799-10-28,-2071,1832-07-27,11960,10 Muluc,10 Muluc,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-2341,1810-09-28,-1936,1843-06-27,11960,6 Cib,6 Cib,1,1,0,Chichen Cozumel Tulum Uxmal,
+-2206,1821-08-27,-1801,1854-05-26,11960,1 Ik,1 Ik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-2171,1824-06-26,-1766,1857-03-25,11960,8 Cib,8 Cib,1,1,0,Uxmal,
+-2153,1825-12-09,-1748,1858-09-07,11960,6 Manik,6 Manik,1,1,0,Chichen Cozumel Tulum Uxmal,
+-2077,1832-02-01,-1672,1864-10-30,11960,2 Eb,2 Eb,1,1,0,Chichen Cozumel Tulum Uxmal,
+-1813,1853-06-06,-1408,1886-03-05,11960,11 Lamat,11 Lamat,1,1,1,Chichen Cozumel Tulum Uxmal,Chichen Cozumel Tulum Uxmal
+-1672,1864-10-30,-1267,1897-07-29,11960,2 Eb,2 Eb,1,1,0,Chichen Cozumel Tulum Uxmal,

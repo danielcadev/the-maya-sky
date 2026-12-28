@@ -1,0 +1,8 @@
+# How many corrections would a chronology need?
+
+Exploratory extension after the six-date and transfer diagnostics, 27 December 2026. The 1116 M5 calendar can be repaired at a single step on six dates, but a constant sunset-based rule fails additional dates at the same common shift. Now allow a separate length at every step and count the minimum number of changes from 6,585 / 10,572.
+
+Use the previous transfer dates, the six cases, their union and the three large cases combined with the 51 robust transfer events. Also check the strict set plus all six. Keep the pure 77-event test separate from the strict sample, since M5 has an unconditional month miss in the former. Compare the five periodic sequences at 1116 and 1083 and the earlier family with the same budget and order free. No monthly change in the 55 stations. Retain both tables. Use the Figure 1 and Guthe day columns. A station triggering the next origin takes its selected step duration. Use the S2 support for permissible durations. Accept a common shift consistent with the target date of the endpoint to within one day. Separately remove the endpoint date constraint, retaining only its lunation. Document any additional assumptions.
+
+Treat each target as satisfied by any active intended warning within one day. Count the minimum changed steps over the entire sequence including previously unconstrained intervals. Record a minimizing example and independently recompute its alerts. Report which failures already occur without calendar days and distinguish them from conditional calendar conflicts. A flexible fitted history is a bound on feasibility, not a proposed ancient algorithm.
+

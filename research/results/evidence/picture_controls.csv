@@ -1,0 +1,5 @@
+origin,control,starts,orders,score_1048,max_score,starts_ge_1048,starts_at_max,ge_1048_fixed,ge_1048_any,ge_original_max,ge_original_count
+base,permute,525,45360,5,5,8,8,710,26805,26805,6875
+base,dihedral,525,18,5,5,8,8,1,11,11,6
+picture1,permute,525,45360,0,5,525,12,45360,45360,18654,45360
+picture1,dihedral,525,18,0,5,525,12,18,18,6,18

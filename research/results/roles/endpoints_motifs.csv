@@ -1,0 +1,131 @@
+selection,side,length,gaps,occurrences
+base55,first,1,41,43
+base55,first,1,47,23
+base55,first,3,41 47 41,2
+base55,first,3,41 47 47,4
+base55,first,3,47 41 47,4
+base55,first,3,47 47 41,6
+base55,first,3,47 47 47,0
+base55,first,9,41 47 41 47 47 47 41 47 47,0
+base55,first,9,41 47 47 41 47 41 47 47 47,0
+base55,first,9,41 47 47 47 41 47 47 41 47,0
+base55,first,9,47 41 47 41 47 47 47 41 47,0
+base55,first,9,47 41 47 47 41 47 41 47 47,0
+base55,first,9,47 41 47 47 47 41 47 47 41,0
+base55,first,9,47 47 41 47 41 47 47 47 41,0
+base55,first,9,47 47 41 47 47 41 47 41 47,0
+base55,first,9,47 47 47 41 47 47 41 47 41,0
+base55,last,1,41,43
+base55,last,1,47,23
+base55,last,3,41 47 47,4
+base55,last,3,47 41 47,4
+base55,last,3,47 47 41,6
+base55,last,9,41 47 47 41 47 47 41 47 47,0
+base55,last,9,47 41 47 47 41 47 47 41 47,0
+base55,last,9,47 47 41 47 47 41 47 47 41,0
+band5,first,1,35,16
+band5,first,1,41,43
+band5,first,1,47,23
+band5,first,1,53,21
+band5,first,3,35 47 47,2
+band5,first,3,41 41 53,6
+band5,first,3,41 47 53,1
+band5,first,3,41 53 35,1
+band5,first,3,47 41 47,4
+band5,first,3,47 47 41,6
+band5,first,3,47 53 41,0
+band5,first,3,53 35 47,2
+band5,first,3,53 41 41,9
+band5,first,9,35 47 47 41 47 53 41 41 53,0
+band5,first,9,41 41 53 35 47 47 41 47 53,1
+band5,first,9,41 47 53 41 41 53 35 47 47,0
+band5,first,9,41 53 35 47 47 41 47 53 41,0
+band5,first,9,47 41 47 53 41 41 53 35 47,0
+band5,first,9,47 47 41 47 53 41 41 53 35,0
+band5,first,9,47 53 41 41 53 35 47 47 41,0
+band5,first,9,53 35 47 47 41 47 53 41 41,0
+band5,first,9,53 41 41 53 35 47 47 41 47,1
+band5,last,1,41,43
+band5,last,1,47,23
+band5,last,3,41 47 41,2
+band5,last,3,41 47 47,4
+band5,last,3,47 41 47,4
+band5,last,3,47 47 41,6
+band5,last,3,47 47 47,0
+band5,last,9,41 47 41 47 47 41 47 47 47,0
+band5,last,9,41 47 47 41 47 47 47 41 47,0
+band5,last,9,41 47 47 47 41 47 41 47 47,0
+band5,last,9,47 41 47 41 47 47 41 47 47,0
+band5,last,9,47 41 47 47 41 47 47 47 41,0
+band5,last,9,47 41 47 47 47 41 47 41 47,0
+band5,last,9,47 47 41 47 41 47 47 41 47,0
+band5,last,9,47 47 41 47 47 47 41 47 41,0
+band5,last,9,47 47 47 41 47 41 47 47 41,0
+band6,first,1,35,16
+band6,first,1,41,43
+band6,first,1,47,23
+band6,first,1,53,21
+band6,first,3,35 47 47,2
+band6,first,3,35 47 53,0
+band6,first,3,41 47 53,1
+band6,first,3,47 41 47,4
+band6,first,3,47 47 41,6
+band6,first,3,47 53 35,1
+band6,first,3,53 35 47,2
+band6,first,9,35 47 47 41 47 53 35 47 53,0
+band6,first,9,35 47 53 35 47 47 41 47 53,0
+band6,first,9,41 47 53 35 47 53 35 47 47,0
+band6,first,9,47 41 47 53 35 47 53 35 47,0
+band6,first,9,47 47 41 47 53 35 47 53 35,0
+band6,first,9,47 53 35 47 47 41 47 53 35,0
+band6,first,9,47 53 35 47 53 35 47 47 41,0
+band6,first,9,53 35 47 47 41 47 53 35 47,0
+band6,first,9,53 35 47 53 35 47 47 41 47,0
+band6,last,1,41,43
+band6,last,1,47,23
+band6,last,3,41 47 47,4
+band6,last,3,47 41 47,4
+band6,last,3,47 47 41,6
+band6,last,9,41 47 47 41 47 47 41 47 47,0
+band6,last,9,47 41 47 47 41 47 47 41 47,0
+band6,last,9,47 47 41 47 47 41 47 47 41,0
+all69,first,1,35,16
+all69,first,1,41,43
+all69,first,1,53,21
+all69,first,1,59,13
+all69,first,3,35 41 53,5
+all69,first,3,35 41 59,1
+all69,first,3,41 41 59,4
+all69,first,3,41 53 41,9
+all69,first,3,41 59 35,4
+all69,first,3,53 41 41,9
+all69,first,3,59 35 41,6
+all69,first,9,35 41 53 41 41 59 35 41 59,0
+all69,first,9,35 41 59 35 41 53 41 41 59,0
+all69,first,9,41 41 59 35 41 59 35 41 53,1
+all69,first,9,41 53 41 41 59 35 41 59 35,1
+all69,first,9,41 59 35 41 53 41 41 59 35,0
+all69,first,9,41 59 35 41 59 35 41 53 41,0
+all69,first,9,53 41 41 59 35 41 59 35 41,1
+all69,first,9,59 35 41 53 41 41 59 35 41,1
+all69,first,9,59 35 41 59 35 41 53 41 41,0
+all69,last,1,35,16
+all69,last,1,41,43
+all69,last,1,53,21
+all69,last,1,59,13
+all69,last,3,35 41 53,5
+all69,last,3,35 41 59,1
+all69,last,3,41 41 59,4
+all69,last,3,41 53 41,9
+all69,last,3,41 59 35,4
+all69,last,3,53 41 41,9
+all69,last,3,59 35 41,6
+all69,last,9,35 41 53 41 41 59 35 41 59,0
+all69,last,9,35 41 59 35 41 53 41 41 59,0
+all69,last,9,41 41 59 35 41 59 35 41 53,1
+all69,last,9,41 53 41 41 59 35 41 59 35,1
+all69,last,9,41 59 35 41 53 41 41 59 35,0
+all69,last,9,41 59 35 41 59 35 41 53 41,0
+all69,last,9,53 41 41 59 35 41 59 35 41,1
+all69,last,9,59 35 41 53 41 41 59 35 41,1
+all69,last,9,59 35 41 59 35 41 53 41 41,0

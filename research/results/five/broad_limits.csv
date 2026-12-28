@@ -1,0 +1,7 @@
+clock,screen,windows,distinct,min6,max6,min36,max36,max_phase_change,core_pairs,exact_pairs,windows_exact
+ut_date,arcs102,19753,60,176,179,1062,1064,24,1098616,0,0
+ut_date,solar111,19753,60,176,179,1062,1064,24,1279939,0,0
+monte_alban_s2,arcs102,8016,74,176,179,1062,1064,24,445808,0,0
+monte_alban_s2,solar111,8016,74,176,179,1062,1064,24,519405,0,0
+49,arcs102,49,7,177,178,1063,1064,24,2734,0,0
+49,solar111,49,7,177,178,1063,1064,24,3175,0,0

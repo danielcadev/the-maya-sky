@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The eclipse of 1048 | The Maya Sky</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header>
+ <div class="wrap mast">
+  <a class="brand" href="#eclipse"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="18" cy="21" r="16" fill="#ffd17c"/><circle cx="24" cy="16" r="14" fill="#10283f" stroke="#9be5d4" stroke-width="1.2"/></svg>The Maya Sky</a>
+  <nav aria-label="Sections"><a href="#eight">Eight months</a><a href="#orders">Order test</a><a href="#days">Day test</a><a href="#three">Three dates</a><a href="#pictures">Pictures</a><a href="#reading">Sources</a></nav>
+ </div>
+</header>
+<main>
+<section id="eclipse" class="planet">
+ <div class="wrap apparatus">
+  <div class="scene">
+   <svg viewBox="0 0 482 356" role="img" id="disks" aria-labelledby="diskTitle diskDesc">
+    <title id="diskTitle">Apparent solar and lunar disks</title>
+    <desc id="diskDesc">Topocentric projection from the selected site. Up points toward the zenith. The dashed line marks the path of the Moon’s center.</desc>
+    <defs>
+     <radialGradient id="surface" cx=".47" cy=".47" r=".55"><stop stop-color="#fff2b1"/><stop offset=".68" stop-color="#ffd17c"/><stop offset=".93" stop-color="#f9bd62"/><stop offset="1" stop-color="#db8e43"/></radialGradient>
+     <clipPath id="inSun"><circle cx="238" cy="181" r="124"/></clipPath>
+     <clipPath id="frame"><rect x="0" y="-24" width="482" height="380" rx="10"/></clipPath>
+    </defs>
+    <g clip-path="url(#frame)">
+     <g id="ticks"></g>
+     <circle cx="238" cy="181" r="124" fill="url(#surface)"/>
+     <circle cx="238" cy="181" r="124" fill="none" stroke="#fbeac1" stroke-width=".8"/>
+     <circle id="moon" fill="#10283f" stroke="#7695a7" stroke-width=".9"/>
+     <path id="path" stroke="#9be5d4" stroke-width="1.1" stroke-dasharray="4 5" fill="none"/>
+     <path id="insidePath" stroke="#796031" clip-path="url(#inSun)" stroke-width="1.2" stroke-dasharray="4 5" fill="none"/>
+     <circle id="center" r="3.5" fill="#b6fff4" stroke="#0a5a5b"/>
+     <path d="M40 65V30m-4 5 4-5 4 5" fill="none" stroke="currentColor"/>
+     <text x="29" y="21">Up</text>
+     <text x="30" y="338" id="timeLabel"></text>
+     <text x="452" y="338" text-anchor="end" id="skySite"></text>
+    </g>
+   </svg>
+   <div class="timeline">
+    <svg viewBox="0 0 480 59" preserveAspectRatio="none" id="plot" aria-hidden="true">
+     <path d="M0 7H480" stroke="#87a9ba" stroke-dasharray="2 5" fill="none"/>
+     <path id="ribbon" fill="#324e60"/>
+     <path id="curve" stroke="#ffd17c" stroke-width="2" fill="none"/>
+     <path id="cursor" stroke="#c2f6ed" stroke-width="1.1"/>
+     <circle id="dot" fill="#a8f4ea" r="3.2"/>
+    </svg>
+    <label class="sr" for="minute">Local mean solar time within the visible interval</label>
+    <input type="range" min="0" max="144" step="1" id="minute" value="0">
+    <div class="ends"><span id="start"></span><button type="button" id="peak">Go to peak</button><span id="end"></span></div>
+   </div>
+  </div>
+  <div class="readout">
+   <h1>The eclipse of 1048</h1>
+   <p>On 10 September, the Moon crossed the Sun late in the day. Could a repeating table have warned of it?</p>
+   <div class="measure"><strong id="area"></strong><span>of the Sun’s area covered</span></div>
+   <dl><div><dt>Local mean time</dt><dd id="time"></dd></div><div><dt>Sun altitude</dt><dd id="alt"></dd></div><div><dt>Azimuth</dt><dd id="az"></dd></div></dl>
+   <div class="controls skyControls">
+    <label>Observation point<select id="site"></select></label>
+    <label>Earth rotation<select id="rotation" data-sync="rotation"></select></label>
+    <label>Horizon<select id="horizon" data-sync="horizon"></select></label>
+   </div>
+   <p class="note" id="duration"></p>
+   <p class="note">Move the time slider to trace the Moon. The dashed line follows its center. The curve shows solar area covered, with a guide at 50%.</p>
+  </div>
+ </div>
+</section>
+<div class="wrap">
+ <p class="caption">Modern simulation using JPL DE441 and an airless horizon at sea level. Dates are Julian. Geometry cannot establish what anyone observed.</p>
+ <section id="eight" class="chapter">
+  <h2>Eight months separate five schedules</h2>
+  <p>Each cycle has four long steps of 358 lunations and one short step of 223. In M1 the short step comes first. In M5 it comes last. Only eight months in 1,655 change their warning status when the short step moves.</p>
+  <div class="controls choices">
+   <label>Candidate base<select id="anchor" data-sync="anchor"></select></label>
+   <label>Previous table<select id="policy" data-sync="policy"></select></label>
+   <label>Period<select id="period"></select></label>
+   <label>What counts as an eclipse<select id="test"></select></label>
+   <label>Earth rotation<select id="clock2" data-sync="rotation"></select></label>
+   <label>Horizon<select id="h2" data-sync="horizon"></select></label>
+  </div>
+  <p class="caption">The test counts an event once across Chichén Itzá, Uxmal, Tulum and Cozumel. The time slider above uses a single site. All schedules use the 55 intended stations from the 2025 reconstruction. The 18-month option keeps the old table through 18 months after the next start.</p>
+  <p id="criteria" class="caption"></p>
+  <div class="phaseResult" aria-live="polite">
+   <h3 id="phaseTitle"></h3><p id="common"></p>
+  </div>
+  <div class="matrix" id="matrix">
+    <div><table aria-label="Warnings by phase and events by month"><thead><tr><th>Month</th><th>M1</th><th>M2</th><th>M3</th><th>M4</th><th>M5</th><th>Events</th></tr></thead><tbody id="phaseRows"></tbody></table>
+    <p class="caption">A filled dot means a warning. Select a month to inspect the dates and the stations behind each dot.</p></div>
+    <div class="trace">
+     <h3 id="traceTitle"></h3><p id="traceDates"></p>
+     <div id="tracePhases"></div>
+     <p class="caption">Numbers are months within active tables. I marks an intended station, C an additional station. A gap has no corresponding column.</p>
+    </div>
+  </div>
+  <h3 id="sepTitle"></h3>
+  <div id="sepPhases"></div><p id="sepText"></p>
+ </section>
+ <section id="orders" class="chapter">
+  <h2>Which orders could cover those dates?</h2>
+  <p>Allow any arrangement of 20 long and five short steps up to the chosen base. A warning needs a station in an active table. A restart fixes the first month of a new table. Try each requirement separately.</p>
+  <div class="controls paired">
+   <label>End of the 25 steps<select id="anchor2" data-sync="anchor"></select></label>
+   <label>Previous table<select id="policy2" data-sync="policy"></select></label>
+  </div>
+  <div class="orderGrid">
+   <div class="requirements">
+    <fieldset><legend>Require a warning in</legend><div id="dates"></div></fieldset>
+    <fieldset><legend>Require a restart in</legend><div id="launches"></div></fieldset>
+    <button type="button" id="reset">Clear all dates</button>
+   </div>
+   <div class="constraint">
+    <h3 id="remaining" aria-live="polite"></h3>
+    <div id="formula"></div>
+    <p id="impossible"></p>
+    <div id="bars"></div>
+    <p class="caption">Each row gives the possible number of long steps before that short step after all selected conditions are applied. The numbers cannot decrease from one row to the next.</p>
+    <div class="clue">
+     <h3>Where month 1,450 matters</h3>
+     <p>From June 931 to September 1048 there are exactly 1,450 lunations. Only three 358-month steps followed by station 376 work with the 55 intended stations. That places a restart in April 1018.</p>
+     <button id="try931" type="button">Test 931 and 1048 from 1083</button>
+     <a href="ORIGINS.md">Check the argument</a>
+    </div>
+   </div>
+  </div>
+  <p class="caption">The dates are hypothetical requirements. The inscription associated with 790 records no restart or forecast. The 1034 case has no modeled daylight overlap in the tested latitude band. The count uses months only. A selected restart need not be the table supplying a selected warning.</p>
+ </section>
+ <section id="days" class="chapter">
+  <h2>What changes with one extra day?</h2>
+  <p>All five phases cover these six months from 1116. The day counts differ. Compare changing one step in M5 with using the same 49-month calendar at every restart. A warning counts if it falls within one day of the eclipse.</p>
+  <div class="controls extra">
+   <label>Phase and day rule<select id="dayRule" data-local>
+    <option value="M5">M5 · fixed 6,585</option><option value="exception">M5 · one extra day in step 20</option>
+    <option value="lunar">M5 · repeating 49-month calendar</option>
+    <option value="literal">M5 · fixed 6,586</option><option value="sunset">M5 · conjunction at sunset boundary</option>
+    <option value="midnight">M5 · conjunction at midnight boundary</option><option value="JL_signed">M5 · first crescent, Lowry</option>
+    <option value="Yallop_A">M5 · first crescent, Yallop A</option><option value="Odeh_A">M5 · first crescent, Odeh A</option>
+    <option value="M1">M1 · fixed 6,585</option><option value="M2">M2 · fixed 6,585</option>
+    <option value="M3">M3 · fixed 6,585</option><option value="M4">M4 · fixed 6,585</option>
+   </select></label>
+   <label>Station days<select id="dayReading" data-local><option value="figure">Figure 1, 2025</option><option value="Guthe">Guthe, Table II</option></select></label>
+   <label>Shift all dates<select id="shift" data-local><option value="-2">2 days earlier</option><option value="-1">1 day earlier</option><option value="0" selected>No shift</option><option value="1">1 day later</option><option value="2">2 days later</option></select></label>
+  </div>
+  <div class="intercepts" id="cycleControl" hidden>
+    <label for="cycleB">49-month calendar &nbsp; · &nbsp; b = <output id="cycleLabel" for="cycleB">8</output></label>
+    <input type="range" id="cycleB" min="0" max="48" step="1" value="8" aria-describedby="cycleNote">
+    <p class="caption" id="cycleNote">Move the starting point of a repeating 1,447-day calendar. Positions 0–4 match the 11,959-day table. Positions 8–23 give the extra day in step 20. <a href="LUNAR_MODELS.md">See the arithmetic</a>.</p>
+  </div>
+  <p class="caption" id="dayInfo"></p>
+  <div class="dayGrid">
+    <div><table class="dated" aria-label="Nearest warning day minus local eclipse day"><thead><tr><th>Julian date</th><th>Month</th><th>Days off</th><th>Within ±1</th></tr></thead><tbody id="dayRows"></tbody></table>
+    <p class="caption">Early warnings have a minus sign. Months are offsets in the 1,655-month cycle. The first and third dates are three cycles apart.</p></div>
+    <div class="trace" aria-live="polite">
+      <h3 id="dayTitle"></h3>
+      <div id="dayBars"></div>
+      <p id="dayAdvice"></p>
+    </div>
+  </div>
+  <p class="caption">This section fixes the endpoint at 1116 and keeps overlapping warnings. The 51 additional events pass 50% solar coverage at all four points in all 18 clock and horizon settings and appear in both published lists. The 90 include the six, the 51 and other targets, with duplicates removed. <a href="DAY_RESULTS.md">Read the interval test</a>.</p>
+ </section>
+ <section id="three" class="chapter">
+  <h2>Can three earlier dates give the day in 1048?</h2>
+  <p>Take the target lunation as given. Use a constant mean month between 29 and 30 days and round down after adding a fixed fraction of a day. Choose three northern eclipses to constrain that calendar. No Dresden station enters this calculation.</p>
+  <div class="triplePresets">
+    <button id="trioBase" type="button">931, 1018 and 1022</button>
+    <button id="trioFixed" type="button">Oldest, middle and latest</button>
+    <button id="trioMiss" type="button">One day early</button>
+    <button id="trioFail" type="button">Conflicting dates</button>
+  </div>
+  <div class="controls trioInputs">
+    <label>Eclipse A<select id="trioA" data-local></select></label>
+    <label>Eclipse B<select id="trioB" data-local></select></label>
+    <label>Eclipse C<select id="trioC" data-local></select></label>
+    <label>Earlier date uncertainty<select data-local id="trioSlack"><option value="0">Exact dates</option><option value="1">Allow ±1 day each</option></select></label>
+  </div>
+  <div class="trioGrid">
+    <div class="trioRead" aria-live="polite">
+      <h3 id="trioTitle"></h3>
+      <div id="trioRange" aria-hidden="true"></div>
+      <p id="trioResult"></p>
+    </div>
+    <div class="trioLegend">
+      <h3>All 5,984 choices at exact dates</h3>
+      <div><span>Force 10 September</span><b>94</b></div>
+      <div><span>Force another day</span><b>30</b></div>
+      <div><span>Leave several possible days</span><b>5,778</b></div>
+      <div><span>No common calendar</span><b>82</b></div>
+    </div>
+  </div>
+  <p class="caption">The 34 choices span 329 to 1,450 lunations before the event, using S5, a 3° horizon and any overlap at the four northern sites. The three starting selections were chosen with the answer in view. These dates are calendar references. The 1018 and 1022 eclipses are only 47 months apart, so they cannot both start tables in the mixed schedule. <a href="DATE_TEST.md">See the proof and the 127 later tests</a>.</p>
+ </section>
+ <section id="pictures" class="chapter">
+  <h2>Is 1048 the first picture or the base?</h2>
+  <p>A study from Guatemala names 1048 among eight candidate years. Test the same ten picture dates at 18° N, 90.5° W. Keep the starting eclipse separate from the later matches.</p>
+  <div class="controls extra pictureChoices">
+   <label>Starting eclipse<select id="seed" data-local></select></label>
+   <label>Where to begin<select id="pictureMode" data-local><option value="base">502 days before picture 1</option><option value="picture1">At picture 1</option></select></label>
+  </div>
+  <h3 id="pictureTitle" aria-live="polite"></h3>
+  <div id="picturesList"></div>
+  <p class="caption">Each tile shows a picture number, a delay in days and a local result within ±1 day. Select one to inspect its table column and catalog date.</p>
+  <div class="pictureNote" id="pictureDetail" aria-live="polite"></div>
+  <p id="pictureTest"></p>
+  <p class="caption">NASA Solar Eclipse Explorer, UTC−6 and 2017 intervals. The base version recovers seven of eight published years, replacing 350 with 1156. <a href="results/evidence/picture_events.csv">Inspect the date matches</a> or <a href="EVIDENCE.md">read the control experiment</a>.</p>
+ </section>
+ <section id="reading" class="chapter">
+  <h2>What survives on the page?</h2>
+  <div class="reading">
+    <div><h3>One manuscript</h3><p>The lower interval in column 26 reads 177 days. The cumulative count and the first calendar row both give 148. Moving month 152 to 153 would resolve one discrepancy while introducing others. <a href="https://digital.slub-dresden.de/id280742827/60">Inspect D57a at SLUB</a>.</p></div>
+    <div><h3>A separate inscription</h3><p>Stela 3 at Santa Elena Poco Uinic has been linked to 16 July 790. It does not say that an eclipse table was reset or that a warning was issued. <a href="https://mayadecipherment.com/2024/04/05/the-solar-eclipse-record-from-santa-elena-poco-uinic/">Read Stuart’s discussion</a>.</p></div>
+    <div><h3>Two modern calculations</h3><p>JPL and NASA both place September 1048 below 49% solar area covered across 14°–21° N in the modeled daylight windows, even when Earth’s orientation is free. The bound depends on latitude. <a href="EVIDENCE.md">Read the research note</a>.</p></div>
+  </div>
+ </section>
+</div>
+</main>
+<footer><div class="wrap"><a href="Research-Brief.pdf">Research brief</a><a href="explore.html">Earlier explorer</a><a href="EVIDENCE_SOURCES.md">Sources</a><a href="EVIDENCE_METHODS.md">Reproduction</a><a href="results/evidence/phase_catalog.csv">Month catalog</a><a href="results/evidence/order_cases.csv">Order checks</a></div></footer>
+<noscript>Enable local JavaScript to use the controls or open EVIDENCE.md for the findings.</noscript>
+<script>const DATA=/* DATA */;
+/* SCRIPT */</script>
+</body>
+</html>

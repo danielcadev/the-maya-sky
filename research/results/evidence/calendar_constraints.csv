@@ -1,0 +1,8 @@
+band,evidence,min_conflicts,optimal_gap_patterns,ambiguous_columns,ambiguous_column_ids,fig1_possible_by_column,extra_18,extra_153,extra_288
+wide,day,1,1,0,,1,1,1,1
+narrow,day,1,1,0,,1,1,1,1
+stress,day,1,2,1,18,1,1,1,1
+wide,inferred,1,1,0,,1,1,1,1
+wide,upper,5,2,1,12,1,1,1,1
+wide,lower,1,1,0,,0,2,0,0
+wide,joint,8,1,0,,1,4,2,3

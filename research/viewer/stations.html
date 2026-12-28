@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fourteen stations | The Maya Sky</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<a class="brand" href="#read"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="18" cy="21" r="16" fill="#ffd17c"/><circle cx="24" cy="16" r="14" fill="#10283f" stroke="#9be5d4" stroke-width="1.3"/></svg>The Maya Sky</a>
+<nav aria-label="Sections"><a href="#read">Manuscript</a><a href="#compare">Compare</a><a href="#cases">Cases</a><a href="#calendar">Day names</a><a href="#copan">Copán</a><a href="#sources">Sources</a></nav>
+</div></header>
+<main>
+<section class="night" id="read"><div class="wrap reading">
+<div>
+<div class="inspect">
+<button type="button" id="prev" aria-label="Previous connecting station">‹</button>
+<select id="focus" aria-label="Inspect one station"></select>
+<button type="button" id="next" aria-label="Next connecting station">›</button>
+<a id="scan" target="_blank" rel="noopener">Open scan</a>
+</div>
+<h1 id="question">Was month 23 a warning?</h1>
+<p id="caption" class="caption"></p>
+<p id="context"></p>
+<details><summary>Check the dates and the sky</summary><div id="more"></div></details>
+</div>
+<figure>
+<svg id="numerals" viewBox="0 0 460 272" role="img" aria-labelledby="numericTitle"></svg>
+<figcaption id="legend">Modern numerical diagrams. Each bar is five and each dot is one. The empty oval marks zero.</figcaption>
+</figure>
+</div></section>
+<section class="wrap lab" id="compare">
+<div class="heading"><h2>How many eclipses does each rule cover?</h2><button id="reset">Reset choices</button></div>
+<p>Choose a reading for all models over 1151–1500. Restart intervals are in lunations. Each month counts once, even if two tables issue it.</p>
+<div class="inputs">
+<label>Table start<select id="year"><option>1043</option><option>1076</option><option>1083</option><option selected>1116</option></select></label>
+<label>Solar target<select id="target">
+<option value="north">Four sites · any overlap</option>
+<option value="area25">Four sites · 25% or more</option>
+<option value="area50">Four sites · 50% or more</option>
+<option value="region">Rectangle · any overlap</option>
+<option value="region25">Rectangle · 25% or more</option>
+<option value="region50">Rectangle · 50% or more</option>
+<option value="world">Worldwide · any solar eclipse</option>
+</select></label>
+<label>Older table<select id="lifetime"><option value="retain">Finish all 405 months</option><option value="through18">Keep 18 more months</option><option value="replace">End at restart</option></select></label>
+<label>Station reading<select id="preset">
+<option value="base55">55 reference positions</option>
+<option value="plus_linked6">Add six with 88-month links</option>
+<option value="plus_other8">Add the other eight</option>
+<option value="plus_first3">Add first three successors</option>
+<option value="plus_before">Add those before pictures</option>
+<option value="plus_after">Add those after pictures</option>
+<option value="all69">All 69 positions</option>
+<option value="swap23">Use 23 in place of 376</option>
+<option value="shift_two">Use 23 and 111 for 376 and 59</option>
+<option value="triple23">Swap the 23, 158, 293 group</option>
+<option value="triple111">Swap the 111, 246, 381 group</option>
+<option value="triple_both">Swap both groups</option>
+<option value="band5">Swap five using the day names</option>
+<option value="band6">Swap six using the day names</option>
+<option value="open111_147">Use 111 in place of 147</option>
+<option value="open111_340">Use 111 in place of 340</option>
+<option value="open111_376">Use 111 in place of 376</option>
+<option value="linear60">All 60 linked positions</option>
+<option value="listed52">52 listed in the text</option>
+<option value="custom" disabled>Custom selection</option>
+</select></label>
+</div>
+<div class="switchhead"><h3>Include a connecting station</h3><span id="count"></span></div>
+<div id="switches" role="group" aria-label="Include or remove connecting stations"></div>
+<p id="notes" class="fine"></p>
+<div class="results" aria-live="polite" aria-atomic="true">
+<div id="targetNote"></div>
+<table id="scores"><thead><tr><th scope="col">Restart</th><th scope="col">Hits</th><th scope="col">Missed</th><th scope="col">Warnings</th><th scope="col">Unmatched</th><th scope="col">Hits per 100</th></tr></thead><tbody id="fixed"></tbody><tbody id="mixed" hidden></tbody></table>
+</div>
+<div class="actions"><button id="showmixed" aria-expanded="false" aria-controls="mixed">Show five mixed phases</button><button id="csv">Save comparison as CSV</button></div>
+<p class="fine" id="mixednote" hidden>M1 through M5 repeat one step of 223 and four of 358. The number gives the place of the short step. The same phase extends backward for the earlier case dates.</p>
+<div class="audit">
+<div><h3>What changed from 55?</h3><label for="detail" class="fine">Inspect a restart rule</label>
+<select id="detail"><option>223</option><option selected>358</option><option>405</option><option>M1</option><option>M2</option><option>M3</option><option>M4</option><option>M5</option></select>
+<p id="delta"></p><div id="changed"></div></div>
+<div><h3 id="aliasTitle">One month, two issuers</h3>
+<div class="equation" id="equation"></div><p id="explain"></p>
+<button id="demo">Try the overlapping pair</button></div>
+</div>
+</section>
+<section id="cases"><div class="wrap">
+<h2>Two eclipse dates put the reading to a test</h2>
+<p>In each row, the numbers show every possible source position in the reconstructed table, even when it is switched off. Both dates stay in view when you change the solar target.</p>
+<div id="caseHead"></div>
+<table class="cases"><thead><tr><th scope="col">Solar eclipse</th><th scope="col">223</th><th scope="col">358</th><th scope="col">405</th></tr></thead><tbody id="casesBody"></tbody></table>
+<p class="fine">A filled label means the position is active. An outlined label means it is available but inactive. A dash means the rule cannot place that date on any of the 69 positions. Earlier dates use a backward projection.</p>
+</div></section>
+<section class="wrap lab" id="calendar">
+<h2>Which positions fit the same calendar?</h2>
+<p>Start with the first named day in each column. Subtract one mean half eclipse year per column and place the results on the 260-day cycle. Can 55 positions fit inside one window, wherever it starts? This test uses no eclipse dates.</p>
+<div class="inputs calinputs">
+<label>Month<select id="bandMonth"></select></label>
+<label>Day labels<select id="bandReading">
+<option value="raw">Leave four incomplete labels open</option>
+<option value="bridge" selected>Restore columns 18 and 19</option>
+<option value="edited">Use all of Guthe’s edits</option>
+</select></label>
+<label>Window width in days<select id="bandWidth">
+<option value="23.55">23.55 · published limit</option>
+<option value="24.55">24.55 · one extra day</option>
+<option value="25.55">25.55 · two extra days</option>
+<option value="30.0">30 · wider control</option>
+</select></label>
+<label>Spacing in days<select id="bandH">
+<option value="173.30906">173.30906</option><option value="173.31">173.31 · rounded</option>
+</select></label>
+</div>
+<div class="calendarOut" aria-live="polite" aria-atomic="true">
+<div class="countgrid">
+<div><p>Any 55 positions</p><strong id="dayCount"></strong><p class="fine" id="dayFree"></p></div>
+<div><p>Six or seven per group</p><strong id="dayGroup"></strong><p class="fine" id="dayShape"></p></div>
+</div>
+<p id="dayRead"></p>
+</div>
+<p class="fine">Each count is the number of selections that include the chosen month, out of all selections that fit. The second test keeps one consecutive run of six positions in eight groups and seven in the ninth. Unread first names are unconstrained. Counts are not probabilities.</p>
+<div class="audit">
+<div><h3>Two labels on D53</h3>
+<div class="equation" id="separation"></div>
+<p id="arcExplain"></p>
+<p>1 Cimi at month 23 and 4 Kan at month 241 lie 37 columns apart. Their nearest compatible gap to the expected interval is 6,438 days. Both months must fit if both are warnings under one unchanged rule.</p>
+</div>
+<div><h3>7 Mar 973 and 10 Sep 1048</h3>
+<div class="equation" id="acceptance"></div>
+<p id="pairExplain"></p>
+<p>The two eclipses were 934 lunations apart. This separate test checks only the two issuing positions, with any order of 223 and 358. The 973 eclipse covered less than 2% at the four sites. No record of either warning is known here.</p></div>
+</div>
+<details><summary>Compare the three readings that fit after the local repairs</summary>
+<p>At 23.55 days and a spacing of 173.30906 days, two alternatives keep 55 positions by allowing groups of five. Both replace months 106, 194, 241, 329 and 376 with 23, 158, 246, 293 and 381. The last also replaces 59 with 111. Try each in the restart comparison.</p>
+<div class="links"><button data-test="base55">Reference 55</button><button data-test="band5">Swap five</button><button data-test="band6">Swap six</button></div>
+</details>
+<div id="phase">
+<h3>What if the list can be shorter than 55?</h3>
+<p>The same window can select every first day inside it. Move the center in days relative to 11 Manik, keeping that proposed base inside. The labels, width and spacing above apply. The solar scores here always use the four sites in 1151–1500 and complete retention.</p>
+<div class="links">
+<button data-short="55">55 positions · 1083</button>
+<button data-short="50">50 positions · 1083</button>
+<button data-short="45">45 positions · 1116</button>
+</div>
+<div class="phaseControls">
+<div><label for="center">Window center in days</label><div class="phaseLine"><input type="range" min="-1177500" max="1177500" step="1" value="-267000" id="center"><output for="center" id="centerValue"></output></div></div>
+<label>Solar start<select id="phaseYear"><option>1083</option><option>1116</option></select></label>
+</div>
+<div id="freeDays"><span>Include incomplete labels</span><div id="freeButtons"></div></div>
+<div id="phaseResult" aria-live="polite" aria-atomic="true">
+<p id="phaseTitle"></p>
+<div id="phaseMonths" aria-label="The fourteen connecting positions"></div>
+<p id="phaseTest"></p>
+<table id="phaseTable"><thead><tr><th scope="col">Restart</th><th scope="col">Hits</th><th scope="col">Warnings</th><th scope="col">Hits per 100</th></tr></thead><tbody id="phaseRows"></tbody></table>
+</div>
+<div class="links"><button id="applyPhase">Use this list in the solar comparison</button><a href="CAPACITY.md">Check the 14 limits</a></div>
+<p class="fine">Filled numbers are active. The two rows group positions by which side of the node their edited labels imply. With the edits, even the closest pair across the two rows needs 25.94496 days at the more precise spacing. Unedited 65 is an outlier. A missing part of a name leaves the position optional in this test.</p>
+</div>
+</section>
+<section class="wrap lab" id="copan">
+<h2>What changes at Copán?</h2>
+<p>Take the first date in <a href="https://camjol.info/index.php/CE/article/download/17083/20356#page=11">Iwaniszewski’s lunar example</a> or any of 249 other local lunar eclipses. Each leaves a complete 405-month window before 601. These are modern tests. No historical table start is known here.</p>
+<div class="inputs cpinputs">
+<label>Local lunar date<select id="cpOrigin"></select></label>
+<label>Later target<select id="cpKind"><option value="lunar">601–802 · lunar</option><option value="solar">601–802 · solar</option><option value="endpoints">601–802 · Table 7</option><option value="0803-1150">803–1150 · lunar</option><option value="1151-1500">1151–1500 · lunar</option><option value="1501-1900">1501–1900 · lunar</option></select></label>
+<label>Shift the start only<select id="cpOffset"><option value="0">Keep the same index</option><option value="-1">One month earlier</option><option value="1">One month later</option></select></label>
+</div>
+<div class="links"><button data-epoch="0">9 May 301</button><button data-epoch="135">7 Apr 312</button><button data-epoch="669">11 Jun 355</button><button data-epoch="2500">25 Jun 503</button></div>
+<div class="results" aria-live="polite" aria-atomic="true">
+<div id="cpNote"></div>
+<table id="cpScores"><thead><tr><th scope="col">Restart</th><th scope="col">Hits</th><th scope="col">Missed</th><th scope="col">Warnings</th><th scope="col">Unmatched</th><th scope="col">Hits per 100</th></tr></thead><tbody id="cpRows"></tbody></table>
+<p id="cpCompare"></p>
+</div>
+<div class="links"><button id="cpBase">Use the reference 55</button><button id="cp65">Use the 55 plus month 65</button><a href="#compare">Change stations above</a></div>
+<div class="audit">
+<div><h3>The first 405 months</h3>
+<p id="cpEarly"></p>
+<p id="cpCase"></p></div>
+<div><h3>What counts as a match?</h3>
+<p>The same station selection applies above and here. Copán keeps the older table to month 405. Each full moon uses the index of its preceding new moon. The solar control uses the new moon itself.</p>
+<p>Any of five lunar samples above 0° qualifies. The solar test requires disk overlap above the horizon. Both use the NASA rotation estimate. <a href="COPAN.md">Read the tests and limits</a>.</p>
+</div></div>
+<div id="case503">
+<h3>Why test 25 June 503?</h3>
+<p>Two overlapping sequences in <a href="https://camjol.info/index.php/CE/article/download/17083/20356#page=13">Table 7</a> suggest the same start for the five substitutions. Compare all three readings. Each button also sets the controls above to the 503 start and the 601–802 lunar target.</p>
+<div class="links"><button data-503="base55">Reference 55</button><button data-503="band5">Swap five</button><button data-503="band6">Swap six</button></div>
+<div aria-live="polite" aria-atomic="true">
+<p id="cp503note"></p>
+<div id="cp503heads" aria-label="First month in each of the nine groups"></div>
+<p id="cp503test"></p>
+</div>
+<p class="fine">A filled number marks a group whose first position coincides with a local lunar eclipse. The joint test requires all nine starts and coverage of all 36 opportunities. Month 23 falls on 3 May 505 locally, 678 days after the base. Its day name fails the fixed-calendar test.</p>
+<p class="fine">The later comparison spans 1,018 overlapping windows at Copán in 803–1900. The two later reference matches are 669 lunations apart. A match does not date the manuscript. <a href="COPAN.md">Inspect the evidence and counterexamples</a>.</p>
+</div>
+</section>
+</main>
+<footer class="wrap" id="sources">
+<h2>How to read this experiment</h2>
+<p>The 55 positions follow Justeson and Lowry’s Figure 1. Calling a month a warning is a hypothesis about its use. A simulated match cannot establish observation or an advance prediction. The remaining 14 positions can have a calendrical role even when they add no eclipse matches.</p>
+<p>Month numbers count lunations from a table start. The upper numbers count days. Solar eclipse dates use Julian calendar labels for the instant of greatest eclipse in dynamical time. Copán lunar dates use local mean solar time. The comparison window uses UT new moons. The model assumes each restart follows its chosen interval even if the previous table is still running.</p>
+<p>Read the <a href="ROLES.md">results</a>, <a href="results/roles/station_index.csv">14-station CSV</a>, <a href="ROLE_SOURCES.md">source audit</a> and <a href="ROLE_METHODS.md">calculation notes</a>. Explore <a href="evidence.html">September 1048</a> or the <a href="explore.html">earlier restart study</a>.</p>
+<p>Check the <a href="https://digital.slub-dresden.de/id280742827/56">Dresden manuscript</a>, <a href="https://www.gutenberg.org/files/42346/42346-h/42346-h.htm#table_2">Guthe’s Table II</a>, <a href="https://revistas.unlp.edu.ar/cosmovisiones/article/download/16911/19149/90812#page=6">Iwaniszewski’s Table 1</a> and <a href="https://doi.org/10.1126/sciadv.adt9039">Justeson and Lowry</a>.</p>
+</footer>
+<script>const DATA = /* DATA */;</script>
+<script>/* SCRIPT */</script>
+</body>
+</html>
