@@ -108,11 +108,15 @@ sha256sum --quiet -c outputs.sha256
 
 Open `research/explore.html` locally for the restart experiments and station 65. The other viewers are `evidence.html`, `stations.html` and `five.html` in the same folder. Optional browser tests in `research/viewer/` use Playwright and Chrome.
 
+## Licenses
+
+Daniel Castrillón licenses the original **source code** under the [MIT License](LICENSE) and the original **documentation, reports, figures and research results** under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). For pages that combine both, MIT covers the code and CC BY 4.0 covers the original content.
+
+Third-party material retains its own terms. See the source credits below for the article, input data, manuscript scans and fonts.
+
 ## Sources and preservation
 
 The [source notes](research/REPRODUCE.md) and [restart audit](research/RESTART_SOURCES.md) identify the numerical extracts, transformations and rights information.
-
-This archive is based on [commit c4e38e6](https://github.com/danielcadev/the-maya-sky/tree/c4e38e67ed25c91ccd3fb7d3814991214b32129b). It corrects the article credit in this README and the website, and updates their checksums. All research files and results are unchanged.
 
 **Source credit.** John Justeson and Justin Lowry, [*The design and reconstructible history of the Mayan eclipse table of the Dresden Codex*](https://doi.org/10.1126/sciadv.adt9039), *Science Advances* 11 (2025), eadt9039. The [article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13141895/) states [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This supersedes the article license label in the archived `research/REPRODUCE.md`. That file documents the numerical extracts and transformations, including those from supplementary Tables S1 and S2. The [2026 correction](https://doi.org/10.1126/sciadv.aem8465) concerns Figure 7. Each source retains its own terms.
 
